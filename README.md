@@ -1,17 +1,266 @@
 ﻿# ITGMania Backup
 
-#### Last backup: Dec 1, 2026 at 3:02 AM
+#### Last backup: Dec 2, 2026 at 3:02 AM
 
-#### Next backup: Dec 2, 2026 at 3:00 AM
+#### Next backup: Dec 3, 2026 at 3:00 AM
 
 ## 30-day digest
 
 ### 30-day play time (in songs)
 
-- **KYLE** 7h 0m 40s
-- **LIZY** 2h 44m 39s
+- **KYLE** 6h 56m 22s
+- **LIZY** 2h 40m 41s
 - **Player** 2m 2s
 - **SAM!** 2h 7m 50s
+
+#### Dec 2, 2026 at 3:02 AM
+
+<details>
+<summary>Pack and song changes</summary>
+
+#### Pack and song changes
+
+**Added**
+- **Dr. Ulator's RxSteps - 2nd Dose**
+-- 10percent
+-- 1348
+-- 99percent
+-- ADDICTED 2 MONSTER GIRLS
+-- ahh bby
+-- ALL THE TIME
+-- Angel
+-- Azizam
+-- Bad For Me
+-- BBFL
+-- Berghain (Ninajirachi Remix)
+-- BFF
+-- Black Swan
+-- blame
+-- Blueprint
+-- BRAT (Chrissy Chlapecka)
+-- Brat (Delilah Bon)
+-- Breakfast Club
+-- burger
+-- Butterflies
+-- CANADIAN IDOL
+-- CARDIAC
+-- Chaos exe
+-- Chase the Sun
+-- CHERRY PEPSI
+-- Cicada
+-- COPYCAT
+-- CUTE
+-- Derre
+-- Designer Sadness
+-- DIAMOND CUTS
+-- Different
+-- Don't Go
+-- Dont Stop Girlypop
+-- emotion engine
+-- ENERGY
+-- Everybody Wants To Fly
+-- Everybodys Dead Inside
+-- Experiment
+-- FaceTime
+-- Fangfoot Stomp
+-- FILTH
+-- FIRESTARTER
+-- Fly Away
+-- Following You
+-- Fuji Opener
+-- Gabriela
+-- Gangrene
+-- get nAWty
+-- Goals
+-- Guts (Remix)
+-- HARDCODED
+-- HATE YOUR GUTS
+-- Headless Lounge
+-- Heels broke = died
+-- Herald of Darkness (Video Edit) Chorus Practice
+-- Herald of Darkness (Video Edit) Part 1
+-- Herald of Darkness (Video Edit) Part 2
+-- Herald of Darkness (Video Edit) Part 3
+-- Herald of Darkness (Video Edit) Part 4
+-- Hidden Land
+-- Hiding In Plain Sight
+-- honk!
+-- Hot Mess
+-- HOTLINE
+-- Hypnosis
+-- I Just Might
+-- I Like You Best (Cloud 9 Version)
+-- Ice Cream
+-- IRONIC
+-- Its so fine
+-- jupiter
+-- KILLSWITCH
+-- Kiss Kiss Kiss
+-- Knife Dance (Extended Metal Mix)
+-- Knucklepuck
+-- Leave Me In The Dust
+-- Leech
+-- LET ME COOK
+-- Lights (Rain Paris Rock Cover)
+-- LOG OFF (Levia Remix)
+-- Lost Call
+-- Lotus
+-- Love Me Like a Friend
+-- Loverman
+-- Lovin On Me
+-- Magic Show
+-- MAMMAMIA
+-- Met my match
+-- Miss Delicious
+-- Miss You (Venjent Bootleg)
+-- MO
+-- Monica Lewinsky
+-- Mumbai Power
+-- My Ordinary Life (Bits and Bops Remix)
+-- my way (Olivia Rodrigo)
+-- My Way (Timbaland)
+-- NICE TO MEET YA
+-- None of My Business
+-- Nothing To Lose
+-- nuh uh
+-- obsessed (Olivia Rodrigo)
+-- Obsessed (Sonic Rain)
+-- Obvious
+-- OLD TECHNOLOGY
+-- PEPSI MAN
+-- Perfect Pinterest Garden (Ninajirachi and underscores Remix)
+-- perfect self
+-- petal
+-- PLAY (Initiate Remix)
+-- Polly
+-- Pomegranate (Ninajirachi Remix)
+-- Pretty and Depressed
+-- Pur Love
+-- Revival
+-- RUNWAY
+-- SERVE
+-- Setting Sun
+-- Shoninyokkyu (Ninajirachi Remix)
+-- Show Off
+-- Slide
+-- Snap My Finger
+-- So Damn Dangerous
+-- Soma
+-- SOMEWHEREIBELONG
+-- Spectator
+-- Splash
+-- Stateside + Zara Larsson
+-- steve
+-- Sticky Fingers
+-- SUPERMAN
+-- SWIM
+-- Tailor Swif
+-- Tears
+-- temporary cure
+-- Think About Us
+-- Three Words Away
+-- True Romance
+-- TtyL
+-- Ugly and Rotten
+-- Ultrasound
+-- Von dutch
+-- Vultures
+-- WannaCry
+-- WATCH ME
+-- Ways to be Wicked
+-- We Invented Love
+-- What You Waiting For
+-- When Did You Get Hot
+-- Wifey Riddim
+-- Woah!!
+-- Work
+-- You 2
+- **Dr. Ulator's RxSteps - Spooky Symptoms**
+-- A Million Gruesome Ways To Die
+-- CORPSE KISS
+-- Dark
+-- Demon
+-- Demon Mode
+-- Dolls
+-- Dracula (feat. JENNIE)
+-- FOREVER
+-- madhouse
+-- Schizophrenic
+-- SHADOW
+-- Sympathy
+-- THE DEVIL WEARS PRADA
+-- Voodoo
+-- whisper
+-- Your Reality (Sleeping Forest Version)
+-- Zydrate Anatomy
+- **Kerpa's Simfiles Playlist 5**
+-- ABDUCTION
+-- Ballad
+-- Dance Me
+-- Digital Dreamcore
+-- Dopamine
+-- Emergency
+-- Fast Cars Superstars
+-- Found You
+-- I Wanna See You Move
+-- Jako
+-- Larking in the City
+-- MONSTA
+-- Movin to the Sun
+-- My Body
+-- Particles
+-- Piece of You
+-- REACHOUT
+-- ROCK THE PARTY
+-- Rrrakateka
+-- Senses
+-- Takatuka
+-- Trickster
+- **The Ace Of Charts 2**
+-- 24s
+-- Blue (Da Ba Dee)
+-- Deafening
+-- DNA
+-- FREEF4LL
+-- Hot Pink Cotton Candy
+-- I'mpossible
+-- In My Head
+-- LAMENTE
+-- Long Way Down
+-- Lost Angels
+-- Move Your Body
+-- Need U
+-- Queen of the Red
+-- Rain
+-- Rizz
+-- Roots Below V2
+-- Stellar
+-- The Mysterious Mare-Do-Well
+-- Vector
+- **Zeskky's Bubbly Tech 2**
+-- Arianrhod
+-- Black Rover
+-- BOOM
+-- Boss Theme Remix (KRtD)
+-- Bubble Bobble Theme (Remix)
+-- Chocolate Scramble
+-- Death By Glamour (VGR Remix)
+-- Flaklypa
+-- Futile Ambition
+-- Hibiscus
+-- ILY
+-- Mirage
+-- NINAO
+-- Nock Em
+-- Overthinker
+-- Paradigm Shift
+-- Sekai Tsunagare
+-- Shanimuni Hanabi
+-- Take Me To The Beach
+-- YARARARA
+
+
+</details>
 
 #### Aug 22, 2026 at 3:02 AM
 
@@ -2432,17 +2681,6 @@ Time in songs this run: **KYLE** 3m 13s.
 - Whiskey Cola Tequila - 0 Songs
 - You are the Miserable - 0 Songs
 
-#### Feb 17, 2026 at 9:43 PM
-
-Time in songs this run: **KYLE** 4m 18s.
-Time in songs this run: **LIZY** 3m 58s.
-
-- **KYLE** set a new score for **PUT YOUR FAITH IN ME** (DDR 2nd Mix) - Beginner (3), dance-single - 0.00% DP on 2026-02-17.
-- **KYLE** set a new score for **SP-TRIP MACHINE~JUNGLE MIX~** (DDR 2nd Mix) - ,  - 0.00% DP on 2026-02-17.
-- **KYLE** set a new score for **Smoke** (DDR 2nd Mix) - Beginner (2), dance-single - 47.87% DP on 2026-02-17.
-- **LIZY** set a new score for **Are You With Me** (Ben Speirs&apos; SPEIRMIX GALAXY) - Beginner, dance-single - 0.00% DP on 2026-02-17.
-- **LIZY** set a new score for **Back 2 U** (Ben Speirs&apos; SPEIRMIX GALAXY) - Beginner, dance-single - 52.81% DP on 2026-02-17.
-
 <details>
 <summary><strong>Pack and song changes (last 30 days)</strong></summary>
 
@@ -2815,6 +3053,188 @@ Time in songs this run: **LIZY** 3m 58s.
 </details>
 
 <details>
+<summary>Dr. Ulator's RxSteps - 2nd Dose</summary>
+
+-- 10percent
+-- 1348
+-- 99percent
+-- ADDICTED 2 MONSTER GIRLS
+-- ahh bby
+-- ALL THE TIME
+-- Angel
+-- Azizam
+-- Bad For Me
+-- BBFL
+-- Berghain (Ninajirachi Remix)
+-- BFF
+-- Black Swan
+-- blame
+-- Blueprint
+-- BRAT (Chrissy Chlapecka)
+-- Brat (Delilah Bon)
+-- Breakfast Club
+-- burger
+-- Butterflies
+-- CANADIAN IDOL
+-- CARDIAC
+-- Chaos exe
+-- Chase the Sun
+-- CHERRY PEPSI
+-- Cicada
+-- COPYCAT
+-- CUTE
+-- Derre
+-- Designer Sadness
+-- DIAMOND CUTS
+-- Different
+-- Don't Go
+-- Dont Stop Girlypop
+-- emotion engine
+-- ENERGY
+-- Everybody Wants To Fly
+-- Everybodys Dead Inside
+-- Experiment
+-- FaceTime
+-- Fangfoot Stomp
+-- FILTH
+-- FIRESTARTER
+-- Fly Away
+-- Following You
+-- Fuji Opener
+-- Gabriela
+-- Gangrene
+-- get nAWty
+-- Goals
+-- Guts (Remix)
+-- HARDCODED
+-- HATE YOUR GUTS
+-- Headless Lounge
+-- Heels broke = died
+-- Herald of Darkness (Video Edit) Chorus Practice
+-- Herald of Darkness (Video Edit) Part 1
+-- Herald of Darkness (Video Edit) Part 2
+-- Herald of Darkness (Video Edit) Part 3
+-- Herald of Darkness (Video Edit) Part 4
+-- Hidden Land
+-- Hiding In Plain Sight
+-- honk!
+-- Hot Mess
+-- HOTLINE
+-- Hypnosis
+-- I Just Might
+-- I Like You Best (Cloud 9 Version)
+-- Ice Cream
+-- IRONIC
+-- Its so fine
+-- jupiter
+-- KILLSWITCH
+-- Kiss Kiss Kiss
+-- Knife Dance (Extended Metal Mix)
+-- Knucklepuck
+-- Leave Me In The Dust
+-- Leech
+-- LET ME COOK
+-- Lights (Rain Paris Rock Cover)
+-- LOG OFF (Levia Remix)
+-- Lost Call
+-- Lotus
+-- Love Me Like a Friend
+-- Loverman
+-- Lovin On Me
+-- Magic Show
+-- MAMMAMIA
+-- Met my match
+-- Miss Delicious
+-- Miss You (Venjent Bootleg)
+-- MO
+-- Monica Lewinsky
+-- Mumbai Power
+-- My Ordinary Life (Bits and Bops Remix)
+-- my way (Olivia Rodrigo)
+-- My Way (Timbaland)
+-- NICE TO MEET YA
+-- None of My Business
+-- Nothing To Lose
+-- nuh uh
+-- obsessed (Olivia Rodrigo)
+-- Obsessed (Sonic Rain)
+-- Obvious
+-- OLD TECHNOLOGY
+-- PEPSI MAN
+-- Perfect Pinterest Garden (Ninajirachi and underscores Remix)
+-- perfect self
+-- petal
+-- PLAY (Initiate Remix)
+-- Polly
+-- Pomegranate (Ninajirachi Remix)
+-- Pretty and Depressed
+-- Pur Love
+-- Revival
+-- RUNWAY
+-- SERVE
+-- Setting Sun
+-- Shoninyokkyu (Ninajirachi Remix)
+-- Show Off
+-- Slide
+-- Snap My Finger
+-- So Damn Dangerous
+-- Soma
+-- SOMEWHEREIBELONG
+-- Spectator
+-- Splash
+-- Stateside + Zara Larsson
+-- steve
+-- Sticky Fingers
+-- SUPERMAN
+-- SWIM
+-- Tailor Swif
+-- Tears
+-- temporary cure
+-- Think About Us
+-- Three Words Away
+-- True Romance
+-- TtyL
+-- Ugly and Rotten
+-- Ultrasound
+-- Von dutch
+-- Vultures
+-- WannaCry
+-- WATCH ME
+-- Ways to be Wicked
+-- We Invented Love
+-- What You Waiting For
+-- When Did You Get Hot
+-- Wifey Riddim
+-- Woah!!
+-- Work
+-- You 2
+
+</details>
+
+<details>
+<summary>Dr. Ulator's RxSteps - Spooky Symptoms</summary>
+
+-- A Million Gruesome Ways To Die
+-- CORPSE KISS
+-- Dark
+-- Demon
+-- Demon Mode
+-- Dolls
+-- Dracula (feat. JENNIE)
+-- FOREVER
+-- madhouse
+-- Schizophrenic
+-- SHADOW
+-- Sympathy
+-- THE DEVIL WEARS PRADA
+-- Voodoo
+-- whisper
+-- Your Reality (Sleeping Forest Version)
+-- Zydrate Anatomy
+
+</details>
+
+<details>
 <summary>Easy As Pie 6</summary>
 
 -- 365
@@ -2998,6 +3418,34 @@ Time in songs this run: **LIZY** 3m 58s.
 -- Venetian Spirit
 -- Walking Down Waterfalls
 -- z reboot
+
+</details>
+
+<details>
+<summary>Kerpa's Simfiles Playlist 5</summary>
+
+-- ABDUCTION
+-- Ballad
+-- Dance Me
+-- Digital Dreamcore
+-- Dopamine
+-- Emergency
+-- Fast Cars Superstars
+-- Found You
+-- I Wanna See You Move
+-- Jako
+-- Larking in the City
+-- MONSTA
+-- Movin to the Sun
+-- My Body
+-- Particles
+-- Piece of You
+-- REACHOUT
+-- ROCK THE PARTY
+-- Rrrakateka
+-- Senses
+-- Takatuka
+-- Trickster
 
 </details>
 
@@ -3204,6 +3652,32 @@ Time in songs this run: **LIZY** 3m 58s.
 </details>
 
 <details>
+<summary>The Ace Of Charts 2</summary>
+
+-- 24s
+-- Blue (Da Ba Dee)
+-- Deafening
+-- DNA
+-- FREEF4LL
+-- Hot Pink Cotton Candy
+-- I'mpossible
+-- In My Head
+-- LAMENTE
+-- Long Way Down
+-- Lost Angels
+-- Move Your Body
+-- Need U
+-- Queen of the Red
+-- Rain
+-- Rizz
+-- Roots Below V2
+-- Stellar
+-- The Mysterious Mare-Do-Well
+-- Vector
+
+</details>
+
+<details>
 <summary>The Classics Pack Vol 1</summary>
 
 -- 2 Gether 4 Ever - [TheCosmicPope]
@@ -3372,6 +3846,32 @@ Time in songs this run: **LIZY** 3m 58s.
 -- Thirst Trap
 -- TRUST!
 -- U WON'T!
+
+</details>
+
+<details>
+<summary>Zeskky's Bubbly Tech 2</summary>
+
+-- Arianrhod
+-- Black Rover
+-- BOOM
+-- Boss Theme Remix (KRtD)
+-- Bubble Bobble Theme (Remix)
+-- Chocolate Scramble
+-- Death By Glamour (VGR Remix)
+-- Flaklypa
+-- Futile Ambition
+-- Hibiscus
+-- ILY
+-- Mirage
+-- NINAO
+-- Nock Em
+-- Overthinker
+-- Paradigm Shift
+-- Sekai Tsunagare
+-- Shanimuni Hanabi
+-- Take Me To The Beach
+-- YARARARA
 
 </details>
 
@@ -3565,4 +4065,1539 @@ Time in songs this run: **LIZY** 3m 58s.
 </details>
 
 ## Changes since last backup
+
+### ITGMania/PACK_LIST.md
+
+Manifest of Songs folder structure (filenames only).
+
+```diff
+diff --git a/ITGMania/PACK_LIST.md b/ITGMania/PACK_LIST.md
+index 130308f..faf538c 100644
+--- a/ITGMania/PACK_LIST.md
++++ b/ITGMania/PACK_LIST.md
+@@ -1,6 +1,6 @@
+ # Pack list
+ 
+-Generated from InstallPath on 2026-12-01 03:01. Filenames only; contents not backed up.
++Generated from InstallPath on 2026-12-02 03:01. Filenames only; contents not backed up.
+ 
+ ## Songs
+ 
+@@ -17497,6 +17497,1041 @@ Generated from InstallPath on 2026-12-01 03:01. Filenames only; contents not bac
+   - bn.png
+   - full credits - omid.gg(slash)d3credits
+   - Pack.ini
++- **Dr. Ulator's RxSteps - 2nd Dose**
++  - **10percent**
++    - 10percent.ogg
++    - 10percent.png
++    - 10percent.sm
++    - 10percent-bg.png
++    - cdtitle.png
++  - **1348**
++    - 1348.ogg
++    - 1348.png
++    - 1348.sm
++    - 1348-bg.png
++    - cdtitle.png
++  - **99percent**
++    - 99percent.ogg
++    - 99percent.png
++    - 99percent.sm
++    - 99percent-bg.png
++    - cdtitle.png
++  - **ADDICTED 2 MONSTER GIRLS**
++    - ADDICTED 2 MONSTER GIRLS.ogg
++    - ADDICTED 2 MONSTER GIRLS.png
++    - ADDICTED 2 MONSTER GIRLS.sm
++    - ADDICTED 2 MONSTER GIRLS-bg.png
++    - cdtitle.png
++  - **ahh bby**
++    - ahh bby.ogg
++    - ahh bby.png
++    - ahh bby.sm
++    - ahh bby-bg.png
++    - cdtitle.png
++  - **ALL THE TIME**
++    - ALL THE TIME.ogg
++    - ALL THE TIME.png
++    - ALL THE TIME.sm
++    - ALL THE TIME-bg.png
++    - cdtitle.png
++  - **Angel**
++    - Angel.ogg
++    - Angel.png
++    - Angel.sm
++    - Angel-bg.png
++    - cdtitle.png
++  - **Azizam**
++    - Azizam.ogg
++    - Azizam.png
++    - Azizam.sm
++    - Azizam-bg.png
++    - cdtitle.png
++  - **Bad For Me**
++    - Bad For Me.ogg
++    - Bad For Me.png
++    - Bad For Me.sm
++    - Bad For Me-bg.png
++    - cdtitle.png
++  - **BBFL**
++    - BBFL.ogg
++    - BBFL.png
++    - BBFL.sm
++    - BBFL-bg.png
++    - cdtitle.png
++  - **Berghain (Ninajirachi Remix)**
++    - Berghain (Ninajirachi Remix).ogg
++    - Berghain (Ninajirachi Remix).png
++    - Berghain (Ninajirachi Remix).sm
++    - Berghain (Ninajirachi Remix)-bg.png
++    - cdtitle.png
++  - **BFF**
++    - BFF.ogg
++    - BFF.png
++    - BFF.sm
++    - BFF-bg.png
++    - cdtitle.png
++  - **Black Swan**
++    - Black Swan.ogg
++    - Black Swan.png
++    - Black Swan.sm
++    - Black Swan-bg.png
++    - cdtitle.png
++  - **blame**
++    - blame.ogg
++    - blame.png
++    - blame.sm
++    - blame-bg.png
++    - cdtitle.png
++  - **Blueprint**
++    - Blueprint.ogg
++    - Blueprint.png
++    - Blueprint.sm
++    - Blueprint-bg.png
++  - **BRAT (Chrissy Chlapecka)**
++    - BRAT (Chrissy Chlapecka).ogg
++    - BRAT (Chrissy Chlapecka).png
++    - BRAT (Chrissy Chlapecka).sm
++    - BRAT (Chrissy Chlapecka)-bg.png
++    - cdtitle.png
++  - **Brat (Delilah Bon)**
++    - Brat (Delilah Bon).ogg
++    - Brat (Delilah Bon).png
++    - Brat (Delilah Bon).sm
++    - Brat (Delilah Bon)-bg.png
++    - cdtitle.png
++  - **Breakfast Club**
++    - Breakfast Club.ogg
++    - Breakfast Club.png
++    - Breakfast Club.sm
++    - Breakfast Club-bg.png
++    - cdtitle.png
++  - **burger**
++    - burger.ogg
++    - burger.png
++    - burger.sm
++    - burger-bg.png
++    - cdtitle.png
++  - **Butterflies**
++    - Butterflies.ogg
++    - Butterflies.png
++    - Butterflies.sm
++    - Butterflies-bg.png
++    - cdtitle.png
++  - **CANADIAN IDOL**
++    - CANADIAN IDOL.ogg
++    - CANADIAN IDOL.png
++    - CANADIAN IDOL.sm
++    - CANADIAN IDOL-bg.png
++    - cdtitle.png
++  - **CARDIAC**
++    - CARDIAC.ogg
++    - CARDIAC.png
++    - CARDIAC.sm
++    - CARDIAC-bg.png
++    - cdtitle.png
++  - **Chaos exe**
++    - cdtitle.png
++    - Chaos exe.avi
++    - Chaos exe.ogg
++    - Chaos exe.png
++    - Chaos exe.sm
++    - Chaos exe-bg.png
++  - **Chase the Sun**
++    - cdtitle.png
++    - Chase the Sun.ogg
++    - Chase the Sun.png
++    - Chase the Sun.sm
++    - Chase the Sun-bg.png
++  - **CHERRY PEPSI**
++    - cdtitle.png
++    - CHERRY PEPSI.ogg
++    - CHERRY PEPSI.png
++    - CHERRY PEPSI.sm
++    - CHERRY PEPSI-bg.png
++  - **Cicada**
++    - cdtitle.png
++    - Cicada.ogg
++    - Cicada.png
++    - Cicada.sm
++    - Cicada-bg.png
++  - **COPYCAT**
++    - cdtitle.png
++    - COPYCAT.ogg
++    - COPYCAT.png
++    - COPYCAT.sm
++    - COPYCAT-bg.png
++  - **CUTE**
++    - cdtitle.png
++    - CUTE.ogg
++    - CUTE.png
++    - CUTE.sm
++    - CUTE-bg.png
++  - **Derre**
++    - cdtitle.png
++    - Derre.ogg
++    - Derre.png
++    - Derre.sm
++    - Derre-bg.png
++  - **Designer Sadness**
++    - cdtitle.png
++    - Designer Sadness.ogg
++    - Designer Sadness.png
++    - Designer Sadness.sm
++    - Designer Sadness-bg.png
++  - **DIAMOND CUTS**
++    - cdtitle.png
++    - DIAMOND CUTS.ogg
++    - DIAMOND CUTS.png
++    - DIAMOND CUTS.sm
++    - DIAMOND CUTS-bg.png
++  - **Different**
++    - cdtitle.png
++    - Different.ogg
++    - Different.png
++    - Different.sm
++    - Different-bg.png
++  - **Don't Go**
++    - cdtitle.png
++    - Don't Go.ogg
++    - Don't Go.png
++    - Don't Go.sm
++    - Don't Go-bg.png
++  - **Dont Stop Girlypop**
++    - cdtitle.png
++    - Dont Stop Girlypop.ogg
++    - Don't Stop Girlypop.ogg
++    - Dont Stop Girlypop.png
++    - Dont Stop Girlypop.sm
++    - Dont Stop Girlypop-bg.png
++  - **emotion engine**
++    - cdtitle.png
++    - emotion engine.ogg
++    - emotion engine.png
++    - emotion engine.sm
++    - emotion engine-bg.png
++  - **ENERGY**
++    - cdtitle.png
++    - ENERGY.ogg
++    - ENERGY.png
++    - ENERGY.sm
++    - ENERGY-bg.png
++  - **Everybody Wants To Fly**
++    - cdtitle.png
++    - Everybody Wants To Fly.ogg
++    - Everybody Wants To Fly.png
++    - Everybody Wants To Fly.sm
++    - Everybody Wants To Fly-bg.png
++  - **Everybodys Dead Inside**
++    - cdtitle.png
++    - Everybodys Dead Inside.ogg
++    - Everybodys Dead Inside.png
++    - Everybodys Dead Inside.sm
++    - Everybodys Dead Inside-bg.png
++  - **Experiment**
++    - cdtitle.png
++    - Experiment.ogg
++    - Experiment.png
++    - Experiment.sm
++    - Experiment-bg.png
++  - **FaceTime**
++    - cdtitle.png
++    - FaceTime.ogg
++    - FaceTime.png
++    - FaceTime.sm
++    - FaceTime-bg.png
++  - **Fangfoot Stomp**
++    - cdtitle.png
++    - Fangfoot Stomp.ogg
++    - Fangfoot Stomp.png
++    - Fangfoot Stomp.sm
++    - Fangfoot Stomp-bg.png
++  - **FILTH**
++    - cdtitle.png
++    - FILTH.ogg
++    - FILTH.png
++    - FILTH.sm
++    - FILTH-bg.png
++  - **FIRESTARTER**
++    - cdtitle.png
++    - FIRESTARTER.ogg
++    - FIRESTARTER.png
++    - FIRESTARTER.sm
++    - FIRESTARTER-bg.png
++  - **Fly Away**
++    - cdtitle.png
++    - Fly Away.ogg
++    - Fly Away.png
++    - Fly Away.sm
++    - Fly Away-bg.png
++  - **Following You**
++    - cdtitle.png
++    - Following You.ogg
++    - Following You.png
++    - Following You.sm
++    - Following You-bg.png
++  - **Fuji Opener**
++    - cdtitle.png
++    - Fuji Opener.ogg
++    - Fuji Opener.png
++    - Fuji Opener.sm
++    - Fuji Opener-bg.png
++  - **Gabriela**
++    - cdtitle.png
++    - Gabriela.ogg
++    - Gabriela.png
++    - Gabriela.sm
++    - Gabriela-bg.png
++  - **Gangrene**
++    - cdtitle.png
++    - Gangrene.ogg
++    - Gangrene.png
++    - Gangrene.sm
++    - Gangrene-bg.png
++  - **get nAWty**
++    - cdtitle.png
++    - get nAWty.ogg
++    - get nAWty.png
++    - get nAWty.sm
++    - get nAWty-bg.png
++  - **Goals**
++    - cdtitle.png
++    - Goals.ogg
++    - Goals.png
++    - Goals.sm
++    - Goals-bg.png
++  - **Guts (Remix)**
++    - cdtitle.png
++    - Guts (Remix).ogg
++    - Guts (Remix).png
++    - Guts (Remix).sm
++    - Guts (Remix)-bg.png
++  - **HARDCODED**
++    - cdtitle.png
++    - HARDCODED.ogg
++    - HARDCODED.png
++    - HARDCODED.sm
++    - HARDCODED-bg.png
++  - **HATE YOUR GUTS**
++    - cdtitle.png
++    - HATE YOUR GUTS.ogg
++    - HATE YOUR GUTS.png
++    - HATE YOUR GUTS.sm
++    - HATE YOUR GUTS-bg.png
++  - **Headless Lounge**
++    - cdtitle.png
++    - Headless Lounge.ogg
++    - Headless Lounge.png
++    - Headless Lounge.sm
++    - Headless Lounge-bg.png
++  - **Heels broke = died**
++    - cdtitle.png
++    - Heels broke = died.ogg
++    - Heels broke = died.png
++    - Heels broke = died.sm
++    - Heels broke = died-bg.png
++  - **Herald of Darkness (Video Edit) Chorus Practice**
++    - cdtitle.png
++    - Herald of Darkness (Video Edit) Chorus Practice.avi
++    - Herald of Darkness (Video Edit) Chorus Practice.ogg
++    - Herald of Darkness (Video Edit) Chorus Practice.png
++    - Herald of Darkness (Video Edit) Chorus Practice.sm
++    - Herald of Darkness (Video Edit) Chorus Practice-bg.png
++  - **Herald of Darkness (Video Edit) Part 1**
++    - cdtitle.png
++    - Herald of Darkness (Video Edit) Part 1.avi
++    - Herald of Darkness (Video Edit) Part 1.ogg
++    - Herald of Darkness (Video Edit) Part 1.png
++    - Herald of Darkness (Video Edit) Part 1.sm
++    - Herald of Darkness (Video Edit) Part 1-bg.png
++  - **Herald of Darkness (Video Edit) Part 2**
++    - cdtitle.png
++    - Herald of Darkness (Video Edit) Part 2.avi
++    - Herald of Darkness (Video Edit) Part 2.ogg
++    - Herald of Darkness (Video Edit) Part 2.png
++    - Herald of Darkness (Video Edit) Part 2.sm
++    - Herald of Darkness (Video Edit) Part 2-bg.png
++  - **Herald of Darkness (Video Edit) Part 3**
++    - cdtitle.png
++    - Herald of Darkness (Video Edit) Part 3.avi
++    - Herald of Darkness (Video Edit) Part 3.ogg
++    - Herald of Darkness (Video Edit) Part 3.png
++    - Herald of Darkness (Video Edit) Part 3.sm
++    - Herald of Darkness (Video Edit) Part 3-bg.png
++  - **Herald of Darkness (Video Edit) Part 4**
++    - cdtitle.png
++    - Herald of Darkness (Video Edit) Part 4.avi
++    - Herald of Darkness (Video Edit) Part 4.ogg
++    - Herald of Darkness (Video Edit) Part 4.png
++    - Herald of Darkness (Video Edit) Part 4.sm
++    - Herald of Darkness (Video Edit) Part 4-bg.png
++  - **Hidden Land**
++    - cdtitle.png
++    - Hidden Land.ogg
++    - Hidden Land.png
++    - Hidden Land.sm
++    - Hidden Land-bg.png
++  - **Hiding In Plain Sight**
++    - cdtitle.png
++    - Hiding In Plain Sight.ogg
++    - Hiding In Plain Sight.png
++    - Hiding In Plain Sight.sm
++    - Hiding In Plain Sight-bg.png
++  - **honk!**
++    - cdtitle.png
++    - honk!.ogg
++    - honk!.png
++    - honk!.sm
++    - honk!-bg.png
++  - **Hot Mess**
++    - cdtitle.png
++    - Hot Mess.ogg
++    - Hot Mess.png
++    - Hot Mess.sm
++    - Hot Mess-bg.png
++  - **HOTLINE**
++    - cdtitle.png
++    - HOTLINE.ogg
++    - HOTLINE.png
++    - HOTLINE.sm
++    - HOTLINE-bg.png
++  - **Hypnosis**
++    - cdtitle.png
++    - Hypnosis.ogg
++    - Hypnosis.png
++    - Hypnosis.sm
++    - Hypnosis-bg.png
++  - **I Just Might**
++    - cdtitle.png
++    - I Just Might.ogg
++    - I Just Might.png
++    - I Just Might.sm
++    - I Just Might-bg.png
++  - **I Like You Best (Cloud 9 Version)**
++    - cdtitle.png
++    - I Like You Best (Cloud 9 Version).ogg
++    - I Like You Best (Cloud 9 Version).png
++    - I Like You Best (Cloud 9 Version).sm
++    - I Like You Best (Cloud 9 Version)-bg.png
++  - **Ice Cream**
++    - cdtitle.png
++    - Ice Cream.ogg
++    - Ice Cream.png
++    - Ice Cream.sm
++    - Ice Cream-bg.png
++  - **IRONIC**
++    - cdtitle.png
++    - IRONIC.ogg
++    - IRONIC.png
++    - IRONIC.sm
++    - IRONIC-bg.png
++  - **Its so fine**
++    - cdtitle.png
++    - Its so fine.ogg
++    - Its so fine.png
++    - Its so fine.sm
++    - Its so fine-bg.png
++  - **jupiter**
++    - cdtitle.png
++    - jupiter.ogg
++    - jupiter.png
++    - jupiter.sm
++    - jupiter-bg.png
++  - **KILLSWITCH**
++    - cdtitle.png
++    - KILLSWITCH.ogg
++    - KILLSWITCH.png
++    - KILLSWITCH.sm
++    - KILLSWITCH-bg.png
++  - **Kiss Kiss Kiss**
++    - cdtitle.png
++    - Kiss Kiss Kiss.ogg
++    - Kiss Kiss Kiss.png
++    - Kiss Kiss Kiss.sm
++    - Kiss Kiss Kiss-bg.png
++  - **Knife Dance (Extended Metal Mix)**
++    - cdtitle.png
++    - Knife Dance (Extended Metal Mix).avi
++    - Knife Dance (Extended Metal Mix).ogg
++    - Knife Dance (Extended Metal Mix).png
++    - Knife Dance (Extended Metal Mix).sm
++    - Knife Dance (Extended Metal Mix)-bg.png
++  - **Knucklepuck**
++    - cdtitle.png
++    - Knucklepuck.ogg
++    - Knucklepuck.png
++    - Knucklepuck.sm
++    - Knucklepuck-bg.png
++  - **Leave Me In The Dust**
++    - cdtitle.png
++    - Leave Me In The Dust.ogg
++    - Leave Me In The Dust.png
++    - Leave Me In The Dust.sm
++    - Leave Me In The Dust-bg.png
++  - **Leech**
++    - cdtitle.png
++    - Leech.ogg
++    - Leech.png
++    - Leech.sm
++    - Leech-bg.png
++  - **LET ME COOK**
++    - cdtitle.png
++    - LET ME COOK.ogg
++    - LET ME COOK.png
++    - LET ME COOK.sm
++    - LET ME COOK-bg.png
++  - **Lights (Rain Paris Rock Cover)**
++    - cdtitle.png
++    - Lights (Rain Paris Rock Cover).ogg
++    - Lights (Rain Paris Rock Cover).png
++    - Lights (Rain Paris Rock Cover).sm
++    - Lights (Rain Paris Rock Cover)-bg.png
++  - **LOG OFF (Levia Remix)**
++    - cdtitle.png
++    - LOG OFF (Levia Remix).ogg
++    - LOG OFF (Levia Remix).png
++    - LOG OFF (Levia Remix).sm
++    - LOG OFF (Levia Remix)-bg.png
++  - **Lost Call**
++    - cdtitle.png
++    - Lost Call.ogg
++    - Lost Call.png
++    - Lost Call.sm
++    - Lost Call-bg.png
++  - **Lotus**
++    - cdtitle.png
++    - Lotus.ogg
++    - Lotus.png
++    - Lotus.sm
++    - Lotus-bg.png
++  - **Love Me Like a Friend**
++    - cdtitle.png
++    - Love Me Like a Friend.ogg
++    - Love Me Like a Friend.png
++    - Love Me Like a Friend.sm
++    - Love Me Like a Friend-bg.png
++  - **Loverman**
++    - cdtitle.png
++    - Loverman.ogg
++    - Loverman.png
++    - Loverman.sm
++    - Loverman-bg.png
++  - **Lovin On Me**
++    - cdtitle.png
++    - Lovin On Me.ogg
++    - Lovin On Me.png
++    - Lovin On Me.sm
++    - Lovin On Me-bg.png
++  - **Magic Show**
++    - cdtitle.png
++    - Magic Show.ogg
++    - Magic Show.png
++    - Magic Show.sm
++    - Magic Show-bg.png
++  - **MAMMAMIA**
++    - cdtitle.png
++    - MAMMAMIA.ogg
++    - MAMMAMIA.png
++    - MAMMAMIA.sm
++    - MAMMAMIA-bg.png
++  - **Met my match**
++    - cdtitle.png
++    - Met my match.ogg
++    - Met my match.png
++    - Met my match.sm
++    - Met my match-bg.png
++  - **Miss Delicious**
++    - cdtitle.png
++    - Miss Delicious.ogg
++    - Miss Delicious.png
++    - Miss Delicious.sm
++    - Miss Delicious-bg.png
++  - **Miss You (Venjent Bootleg)**
++    - cdtitle.png
++    - Miss You (Venjent Bootleg).ogg
++    - Miss You (Venjent Bootleg).png
++    - Miss You (Venjent Bootleg).sm
++    - Miss You (Venjent Bootleg)-bg.png
++  - **MO**
++    - cdtitle.png
++    - MO.ogg
++    - MO.png
++    - MO.sm
++    - MO-bg.png
++  - **Monica Lewinsky**
++    - cdtitle.png
++    - Monica Lewinsky.ogg
++    - Monica Lewinsky.png
++    - Monica Lewinsky.sm
++    - Monica Lewinsky-bg.png
++  - **Mumbai Power**
++    - cdtitle.png
++    - Mumbai Power.ogg
++    - Mumbai Power.png
++    - Mumbai Power.sm
++    - Mumbai Power-bg.png
++  - **My Ordinary Life (Bits and Bops Remix)**
++    - cdtitle.png
++    - My Ordinary Life (Bits and Bops Remix).avi
++    - My Ordinary Life (Bits and Bops Remix).ogg
++    - My Ordinary Life (Bits and Bops Remix).png
++    - My Ordinary Life (Bits and Bops Remix).sm
++    - My Ordinary Life (Bits and Bops Remix)-bg.png
++  - **my way (Olivia Rodrigo)**
++    - cdtitle.png
++    - my way (Olivia Rodrigo).ogg
++    - my way (Olivia Rodrigo).png
++    - my way (Olivia Rodrigo).sm
++    - my way (Olivia Rodrigo)-bg.png
++  - **My Way (Timbaland)**
++    - cdtitle.png
++    - My Way (Timbaland).ogg
++    - My Way (Timbaland).png
++    - My Way (Timbaland).sm
++    - My Way (Timbaland)-bg.png
++  - **NICE TO MEET YA**
++    - cdtitle.png
++    - NICE TO MEET YA.ogg
++    - NICE TO MEET YA.png
++    - NICE TO MEET YA.sm
++    - NICE TO MEET YA-bg.png
++  - **None of My Business**
++    - cdtitle.png
++    - None of My Business.ogg
++    - None of My Business.png
++    - None of My Business.sm
++    - None of My Business-bg.png
++  - **Nothing To Lose**
++    - cdtitle.png
++    - Nothing To Lose.ogg
++    - Nothing To Lose.png
++    - Nothing To Lose.sm
++    - Nothing To Lose-bg.png
++  - **nuh uh**
++    - cdtitle.png
++    - nuh uh.ogg
++    - nuh uh.png
++    - nuh uh.sm
++    - nuh uh-bg.png
++  - **obsessed (Olivia Rodrigo)**
++    - cdtitle.png
++    - obsessed (Olivia Rodrigo).ogg
++    - obsessed (Olivia Rodrigo).png
++    - obsessed (Olivia Rodrigo).sm
++    - obsessed (Olivia Rodrigo)-bg.png
++  - **Obsessed (Sonic Rain)**
++    - cdtitle.png
++    - Obsessed (Sonic Rain).ogg
++    - Obsessed (Sonic Rain).png
++    - Obsessed (Sonic Rain).sm
++    - Obsessed (Sonic Rain)-bg.png
++  - **Obvious**
++    - cdtitle.png
++    - Obvious.ogg
++    - Obvious.png
++    - Obvious.sm
++    - Obvious-bg.png
++  - **OLD TECHNOLOGY**
++    - cdtitle.png
++    - OLD TECHNOLOGY.ogg
++    - OLD TECHNOLOGY.png
++    - OLD TECHNOLOGY.sm
++    - OLD TECHNOLOGY-bg.png
++  - **PEPSI MAN**
++    - cdtitle.png
++    - PEPSI MAN.ogg
++    - PEPSI MAN.png
++    - PEPSI MAN.sm
++    - PEPSI MAN-bg.png
++  - **Perfect Pinterest Garden (Ninajirachi and underscores Remix)**
++    - cdtitle.png
++    - Perfect Pinterest Garden (Ninajirachi and underscores Remix).avi
++    - Perfect Pinterest Garden (Ninajirachi and underscores Remix).ogg
++    - Perfect Pinterest Garden (Ninajirachi and underscores Remix).png
++    - Perfect Pinterest Garden (Ninajirachi and underscores Remix).sm
++    - Perfect Pinterest Garden (Ninajirachi and underscores Remix)-bg.png
++  - **perfect self**
++    - cdtitle.png
++    - perfect self.ogg
++    - perfect self.png
++    - perfect self.sm
++    - perfect self-bg.png
++  - **petal**
++    - cdtitle.png
++    - petal.ogg
++    - petal.png
++    - petal.sm
++    - petal-bg.png
++  - **PLAY (Initiate Remix)**
++    - cdtitle.png
++    - PLAY (Initiate Remix).ogg
++    - PLAY (Initiate Remix).png
++    - PLAY (Initiate Remix).sm
++    - PLAY (Initiate Remix)-bg.png
++  - **Polly**
++    - cdtitle.png
++    - Polly.ogg
++    - Polly.png
++    - Polly.sm
++    - Polly-bg.png
++  - **Pomegranate (Ninajirachi Remix)**
++    - cdtitle.png
++    - Pomegranate (Ninajirachi Remix).ogg
++    - Pomegranate (Ninajirachi Remix).png
++    - Pomegranate (Ninajirachi Remix).sm
++    - Pomegranate (Ninajirachi Remix)-bg.png
++  - **Pretty and Depressed**
++    - cdtitle.png
++    - Pretty and Depressed.ogg
++    - Pretty and Depressed.png
++    - Pretty and Depressed.sm
++    - Pretty and Depressed-bg.png
++  - **Pur Love**
++    - cdtitle.png
++    - Pur Love.ogg
++    - Pur Love.png
++    - Pur Love.sm
++    - Pur Love-bg.png
++  - **Revival**
++    - cdtitle.png
++    - Revival.ogg
++    - Revival.png
++    - Revival.sm
++    - Revival-bg.png
++  - **RUNWAY**
++    - cdtitle.png
++    - RUNWAY.ogg
++    - RUNWAY.png
++    - RUNWAY.sm
++    - RUNWAY-bg.png
++  - **SERVE**
++    - cdtitle.png
++    - SERVE.ogg
++    - SERVE.png
++    - SERVE.sm
++    - SERVE-bg.png
++  - **Setting Sun**
++    - cdtitle.png
++    - Setting Sun.ogg
++    - Setting Sun.png
++    - Setting Sun.sm
++    - Setting Sun-bg.png
++  - **Shoninyokkyu (Ninajirachi Remix)**
++    - cdtitle.png
++    - Shoninyokkyu (Ninajirachi Remix).ogg
++    - Shoninyokkyu (Ninajirachi Remix).png
++    - Shoninyokkyu (Ninajirachi Remix).sm
++    - Shoninyokkyu (Ninajirachi Remix)-bg.png
++  - **Show Off**
++    - cdtitle.png
++    - Show Off.ogg
++    - Show Off.png
++    - Show Off.sm
++    - Show Off-bg.png
++  - **Slide**
++    - cdtitle.png
++    - Slide.ogg
++    - Slide.png
++    - Slide.sm
++    - Slide-bg.png
++  - **Snap My Finger**
++    - cdtitle.png
++    - Snap My Finger.ogg
++    - Snap My Finger.png
++    - Snap My Finger.sm
++    - Snap My Finger-bg.png
++  - **So Damn Dangerous**
++    - cdtitle.png
++    - So Damn Dangerous.ogg
++    - So Damn Dangerous.png
++    - So Damn Dangerous.sm
++    - So Damn Dangerous-bg.png
++  - **Soma**
++    - cdtitle.png
++    - Soma.ogg
++    - Soma.png
++    - Soma.sm
++    - Soma-bg.png
++  - **SOMEWHEREIBELONG**
++    - cdtitle.png
++    - SOMEWHEREIBELONG.ogg
++    - SOMEWHEREIBELONG.png
++    - SOMEWHEREIBELONG.sm
++    - SOMEWHEREIBELONG-bg.png
++  - **Spectator**
++    - cdtitle.png
++    - Spectator.ogg
++    - Spectator.png
++    - Spectator.sm
++    - Spectator-bg.png
++  - **Splash**
++    - cdtitle.png
++    - Splash.ogg
++    - Splash.png
++    - Splash.sm
++    - Splash-bg.png
++  - **Stateside + Zara Larsson**
++    - cdtitle.png
++    - Stateside + Zara Larsson.ogg
++    - Stateside + Zara Larsson.png
++    - Stateside + Zara Larsson.sm
++    - Stateside + Zara Larsson-bg.png
++  - **steve**
++    - cdtitle.png
++    - steve.ogg
++    - steve.png
++    - steve.sm
++    - steve-bg.png
++  - **Sticky Fingers**
++    - cdtitle.png
++    - Sticky Fingers.ogg
++    - Sticky Fingers.png
++    - Sticky Fingers.sm
++    - Sticky Fingers-bg.png
++  - **SUPERMAN**
++    - cdtitle.png
++    - SUPERMAN.ogg
++    - SUPERMAN.png
++    - SUPERMAN.sm
++    - SUPERMAN-bg.png
++  - **SWIM**
++    - cdtitle.png
++    - SWIM.ogg
++    - SWIM.png
++    - SWIM.sm
++    - SWIM-bg.png
++  - **Tailor Swif**
++    - cdtitle.png
++    - Tailor Swif.avi
++    - Tailor Swif.ogg
++    - Tailor Swif.png
++    - Tailor Swif.sm
++    - Tailor Swif-bg.png
++  - **Tears**
++    - cdtitle.png
++    - Tears.ogg
++    - Tears.png
++    - Tears.sm
++    - Tears-bg.png
++  - **temporary cure**
++    - cdtitle.png
++    - temporary cure.ogg
++    - temporary cure.png
++    - temporary cure.sm
++    - temporary cure-bg.png
++  - **Think About Us**
++    - cdtitle.png
++    - Think About Us.ogg
++    - Think About Us.png
++    - Think About Us.sm
++    - Think About Us-bg.png
++  - **Three Words Away**
++    - cdtitle.png
++    - Three Words Away.ogg
++    - Three Words Away.png
++    - Three Words Away.sm
++    - Three Words Away-bg.png
++  - **True Romance**
++    - cdtitle.png
++    - True Romance.ogg
++    - True Romance.png
++    - True Romance.sm
++    - True Romance-bg.png
++  - **TtyL**
++    - cdtitle.png
++    - TtyL.ogg
++    - TtyL.png
++    - TtyL.sm
++    - TtyL-bg.png
++  - **Ugly and Rotten**
++    - cdtitle.png
++    - Ugly and Rotten.ogg
++    - Ugly and Rotten.png
++    - Ugly and Rotten.sm
++    - Ugly and Rotten-bg.png
++  - **Ultrasound**
++    - cdtitle.png
++    - Ultrasound.ogg
++    - Ultrasound.png
++    - Ultrasound.sm
++    - Ultrasound-bg.png
++  - **Von dutch**
++    - cdtitle.png
++    - Von dutch.ogg
++    - Von dutch.png
++    - Von dutch.sm
++    - Von dutch-bg.png
++  - **Vultures**
++    - cdtitle.png
++    - Vultures.ogg
++    - Vultures.png
++    - Vultures.sm
++    - Vultures-bg.png
++  - **WannaCry**
++    - cdtitle.png
++    - WannaCry.ogg
++    - WannaCry.png
++    - WannaCry.sm
++    - WannaCry-bg.png
++  - **WATCH ME**
++    - cdtitle.png
++    - WATCH ME.ogg
++    - WATCH ME.png
++    - WATCH ME.sm
++    - WATCH ME-bg.png
++  - **Ways to be Wicked**
++    - cdtitle.png
++    - Ways to be Wicked.ogg
++    - Ways to be Wicked.png
++    - Ways to be Wicked.sm
++    - Ways to be Wicked-bg.png
++  - **We Invented Love**
++    - cdtitle.png
++    - We Invented Love.ogg
++    - We Invented Love.png
++    - We Invented Love.sm
++    - We Invented Love-bg.png
++  - **What You Waiting For**
++    - cdtitle.png
++    - What You Waiting For.ogg
++    - What You Waiting For.png
++    - What You Waiting For.sm
++    - What You Waiting For-bg.png
++  - **When Did You Get Hot**
++    - cdtitle.png
++    - When Did You Get Hot.ogg
++    - When Did You Get Hot.png
++    - When Did You Get Hot.sm
++    - When Did You Get Hot-bg.png
++  - **Wifey Riddim**
++    - cdtitle.png
++    - Wifey Riddim.ogg
++    - Wifey Riddim.png
++    - Wifey Riddim.sm
++    - Wifey Riddim-bg.png
++  - **Woah!!**
++    - cdtitle.png
++    - Woah!!.ogg
++    - Woah!!.png
++    - Woah!!.sm
++    - Woah!!-bg.png
++  - **Work**
++    - cdtitle.png
++    - Work.ogg
++    - Work.png
++    - Work.sm
++    - Work-bg.png
++  - **You 2**
++    - cdtitle.png
++    - You 2.ogg
++    - You 2.png
++    - You 2.sm
++    - You 2-bg.png
++  - Dr. Ulator's RxSteps - 2nd Dose.png
++- **Dr. Ulator's RxSteps - Spooky Symptoms**
++  - **A Million Gruesome Ways To Die**
++    - A Million Gruesome Ways To Die.ogg
++    - A Million Gruesome Ways To Die.png
++    - A Million Gruesome Ways To Die.sm
++    - A Million Gruesome Ways To Die-bg.png
++    - cdtitle.png
++  - **CORPSE KISS**
++    - cdtitle.png
++    - CORPSE KISS.ogg
++    - CORPSE KISS.png
++    - CORPSE KISS.sm
++    - CORPSE KISS-bg.png
++  - **Dark**
++    - cdtitle.png
++    - Dark.ogg
++    - Dark.png
++    - Dark.sm
++    - Dark-bg.png
++  - **Demon**
++    - cdtitle.png
++    - Demon.ogg
++    - Demon.png
++    - Demon.sm
++    - Demon-bg.png
++  - **Demon Mode**
++    - cdtitle.png
++    - Demon Mode.ogg
++    - Demon Mode.png
++    - Demon Mode.sm
++    - Demon Mode-bg.png
++  - **Dolls**
++    - cdtitle.png
++    - Dolls.ogg
++    - Dolls.png
++    - Dolls.sm
++    - Dolls-bg.png
++  - **Dracula (feat. JENNIE)**
++    - cdtitle.png
++    - Dracula (feat. JENNIE).ogg
++    - Dracula (feat. JENNIE).png
++    - Dracula (feat. JENNIE).sm
++    - Dracula (feat. JENNIE)-bg.png
++  - **FOREVER**
++    - cdtitle.png
++    - FOREVER.avi
++    - FOREVER.ogg
++    - FOREVER.png
++    - FOREVER.sm
++    - FOREVER-bg.png
++  - **madhouse**
++    - cdtitle.png
++    - madhouse.ogg
++    - madhouse.png
++    - madhouse.sm
++    - madhouse-bg.png
++  - **Schizophrenic**
++    - cdtitle.png
++    - Schizophrenic.ogg
++    - Schizophrenic.png
++    - Schizophrenic.sm
++    - Schizophrenic-bg.png
++  - **SHADOW**
++    - cdtitle.png
++    - SHADOW.ogg
++    - SHADOW.png
++    - SHADOW.sm
++    - SHADOW-bg.png
++  - **Sympathy**
++    - cdtitle.png
++    - Sympathy.ogg
++    - Sympathy.png
++    - Sympathy.sm
++    - Sympathy-bg.png
++  - **THE DEVIL WEARS PRADA**
++    - cdtitle.png
++    - THE DEVIL WEARS PRADA.ogg
++    - THE DEVIL WEARS PRADA.png
++    - THE DEVIL WEARS PRADA.sm
++    - THE DEVIL WEARS PRADA-bg.png
++  - **Voodoo**
++    - cdtitle.png
++    - Voodoo.ogg
++    - Voodoo.png
++    - Voodoo.sm
++    - Voodoo-bg.png
++  - **whisper**
++    - cdtitle.png
++    - whisper.ogg
++    - whisper.png
++    - whisper.sm
++    - whisper-bg.png
++  - **Your Reality (Sleeping Forest Version)**
++    - cdtitle.png
++    - Your Reality (Sleeping Forest Version).ogg
++    - Your Reality (Sleeping Forest Version).png
++    - Your Reality (Sleeping Forest Version).sm
++    - Your Reality (Sleeping Forest Version)-bg.png
++  - **Zydrate Anatomy**
++    - cdtitle.png
++    - Zydrate Anatomy.ogg
++    - Zydrate Anatomy.png
++    - Zydrate Anatomy.sm
++    - Zydrate Anatomy-bg.png
++  - Dr. Ulator's RxSteps - Spooky Symptoms.png
+ - **Easy As Pie 6**
+   - **365**
+     - 365.dwi
+@@ -26797,6 +27832,141 @@ Generated from InstallPath on 2026-12-01 03:01. Filenames only; contents not bac
+     - Yum.sm
+   - Group-BN.png
+   - Pack.ini
++- **Kerpa's Simfiles Playlist 5**
++  - **ABDUCTION**
++    - abduction.ogg
++    - abduction.ssc
++    - abduction-bg.png
++    - abduction-bn.png
++    - kerpa-cd.png
++  - **Ballad**
++    - Ballad.ogg
++    - Ballad.ssc
++    - Ballad-bg.png
++    - Ballad-bn.png
++    - kerpa-cd.png
++  - **Dance Me**
++    - ck-cd.png
++    - danceme.ogg
++    - danceme.ssc
++    - danceme-bg.png
++    - danceme-bn.png
++  - **Digital Dreamcore**
++    - Digital Dreamcore.ogg
++    - Digital Dreamcore.ssc
++    - digitaldreamcore-bg.png
++    - digitaldreamcore-bn.png
++    - kerpa-cd.png
++  - **Dopamine**
++    - Dopamine.ogg
++    - Dopamine.ssc
++    - dopamine-bg.png
++    - dopamine-bn.png
++    - kerpa-cd.png
++  - **Emergency**
++    - emergency.ogg
++    - emergency.ssc
++    - emergency-bg.png
++    - emergency-bn.png
++    - kerpa-cd.png
++  - **Fast Cars Superstars**
++    - fastcars.ogg
++    - fastcars.ssc
++    - fastcars-bg.png
++    - fastcars-bn.png
++    - kerpa-cd.png
++  - **Found You**
++    - found you.ogg
++    - found you.ssc
++    - foundyou-bg.png
++    - foundyou-bn.png
++    - kerpa-cd.png
++  - **I Wanna See You Move**
++    - i wanna see you move.ogg
++    - i wanna see you move.ssc
++    - i wanna see you move-bg.png
++    - i wanna see you move-bn.png
++    - kerpa-cd.png
++  - **Jako**
++    - JAKO.ogg
++    - JAKO.ssc
++    - jako-bg.png
++    - jako-bn.png
++    - kerpa-cd.png
++  - **Larking in the City**
++    - kerpa-cd.png
++    - larking in the city.ogg
++    - larking in the city.ssc
++    - larking-bg.png
++    - larking-bn.png
++  - **MONSTA**
++    - kerpa-cd.png
++    - MONSTA.ogg
++    - MONSTA.ssc
++    - MONSTA-bg.png
++    - MONSTA-bn.png
++  - **Movin to the Sun**
++    - kerpa-cd.png
++    - movin to the sun.ogg
++    - movin to the sun.ssc
++    - movintothesun-bg.png
++    - movintothesun-bn.png
++  - **My Body**
++    - kerpa-cd.png
++    - my body.ogg
++    - my body.ssc
++    - mybody-bg.png
++    - mybody-bn.png
++  - **Particles**
++    - kerpa-cd.png
++    - particles.ogg
++    - particles.ssc
++    - particles-bg.png
++    - particles-bn.png
++  - **Piece of You**
++    - kerpa-cd.png
++    - piece of you.ogg
++    - piece of you.ssc
++    - piece of you-bg.png
++    - piece of you-bn.png
++  - **REACHOUT**
++    - kerpa-cd.png
++    - reachout.ogg
++    - reachout.ssc
++    - reachout-bg.jpg
++    - reachout-bn.png
++  - **ROCK THE PARTY**
++    - kerpa-cd.png
++    - ROCK THE PARTY.ogg
++    - ROCK THE PARTY.ssc
++    - rocktheparty-bg.png
++    - rocktheparty-bn.png
++  - **Rrrakateka**
++    - kerpa-cd.png
++    - Rrrakateka.ogg
++    - Rrrakateka.ssc
++    - Rrrakateka-bg.png
++    - Rrrakateka-bn.png
++  - **Senses**
++    - kerpa-cd.png
++    - now we go.ogg
++    - senses.ssc
++    - senses-bg.png
++    - senses-bn.png
++  - **Takatuka**
++    - kerpa-cd.png
++    - takatuka.ogg
++    - takatukka.ssc
++    - takatukka-bg.png
++    - takatukka-bn.png
++  - **Trickster**
++    - kerpa-cd.png
++    - trickster.ogg
++    - trickster.ssc
++    - trickster-bg.png
++    - trickster-bn.png
++  - ksp5packbanner.png
++  - pack.ini
+ - **K-Pop Demon Hunters**
+   - **Free**
+     - free.ogg
+@@ -31499,6 +32669,130 @@ Generated from InstallPath on 2026-12-01 03:01. Filenames only; contents not bac
+   - Pack.ini
+   - Tech-Bit Adventures 5 - 9ms.zip
+   - Tech-Bit Adventures 5 - NULL.zip
++- **The Ace Of Charts 2**
++  - **24s**
++    - 24's bg.png
++    - 24s bn.png
++    - Jacket.png
++    - T.I. - 24'S.ogg
++    - T.I. - 24'S.ssc
++  - **Blue (Da Ba Dee)**
++    - Blue (Da Ba Dee).ssc
++    - Blue-bg.jpg
++    - Blue-bn.png
++    - jacket.png
++    - The Browning - Blue (Da Ba Dee) V2.ogg
++  - **Deafening**
++    - BG.png
++    - BN.png
++    - Deafening.ssc
++    - jacket.png
++    - Solence - DEAFENING V3.ogg
++  - **DNA**
++    - bg.png
++    - bn.png
++    - DNA.ssc
++    - jacket.png
++    - Kasane Teto, flower - DNA.ogg
++  - **FREEF4LL**
++    - FREEF4LL v2.ssc
++    - FREEF4LL-bg.png
++    - FREEF4LL-bn.png
++    - jacket.png
++    - YUKIYANAGI - FREEF4LL v2.ogg
++  - **Hot Pink Cotton Candy**
++    - Hot Pink Cotton Candy.ssc
++    - Hot Pink Cotton Candy-bg.png
++    - Hot Pink Cotton Candy-bn.png
++    - jacket.png
++    - vividlance - Hot Pink Cotton Candy (Vernias Outro) V3.ogg
++  - **I'mpossible**
++    - I'mpossible-bg.png
++    - I'mpossible-bn.png
++    - I'mpossible-jacket.png
++    - The Blizzard - I'mpossible.ogg
++    - The Blizzard - I'mpossible.ssc
++  - **In My Head**
++    - BG.png
++    - bn.png
++    - IN MY HEAD.ssc
++    - jacket.png
++    - SFRNG, SOVAGI, Aizu - IN MY HEAD V2.ogg
++  - **LAMENTE**
++    - jacket.png
++    - LAMENTE.ssc
++    - LAMENTE-bg.png
++    - LAMENTE-bn.png
++    - Skybreak - LAMENTE V3.ogg
++  - **Long Way Down**
++    - jacket.png
++    - Long Way Down bg.png
++    - Long Way Down bn.png
++    - Long Way Down.ssc
++    - W&W x Darren Styles feat. Giin - Long Way Down.ogg
++  - **Lost Angels**
++    - bg.png
++    - bn.png
++    - jacket.png
++    - Lost Angels.ssc
++    - Paul van Dyk, Delta One - Lost Angels.ogg
++  - **Move Your Body**
++    - bg.png
++    - bn.png
++    - jacket.png
++    - Move Your Body.ssc
++    - RayRay - Move Your Body.ogg
++  - **Need U**
++    - Henry Dark - Need U V4.ogg
++    - jacket.png
++    - Need U bg.png
++    - Need U bn.png
++    - Need U.ssc
++  - **Queen of the Red**
++    - ETIA. - Queen Of The Red.ogg
++    - jacket.png
++    - Queen bg.png
++    - Queen bn.png
++    - Queen of the Red.ssc
++  - **Rain**
++    - Craig Connelly - Rain v2.ogg
++    - Rain bg.png
++    - Rain BN.png
++    - Rain jacket.png
++    - Rain.ssc
++  - **Rizz**
++    - jacket.png
++    - Rizz.ssc
++    - Rizz-bg.png
++    - Rizz-bn2.png
++    - XLOV - Rizz.ogg
++  - **Roots Below V2**
++    - AS I LAY DYING - Roots Below V2.ogg
++    - Roots Below jacket.png
++    - Roots Below V2.ssc
++    - Roots Below-bg.jpg
++    - Roots Below-bn.png
++  - **Stellar**
++    - bg.png
++    - bn.png
++    - jacket.png
++    - M2U x NICODE - Stellar.ogg
++    - Stellar.ssc
++  - **The Mysterious Mare-Do-Well**
++    - bg2.png
++    - bn2.png
++    - jacket.png
++    - Omnipony - The Mysterious Mare-Do-Well.ogg
++    - The Mysterious Mare-Do-Well.ssc
++  - **Vector**
++    - bg.png
++    - bn.png
++    - jacket.png
++    - Vector.ssc
++    - Vector.ssc.old
++    - Zekk - Vector.ogg
++  - The Ace Of Charts 2 by Acegik.txt
++  - The Ace Of Charts 2.png
+ - **The Classics Pack Vol 1**
+   - **2 Gether 4 Ever - [TheCosmicPope]**
+     - 08 - 2 Gether 4 Ever (Clubraiders Edit).ogg
+@@ -33212,6 +34506,113 @@ Generated from InstallPath on 2026-12-01 03:01. Filenames only; contents not bac
+     - Woman.sm
+     - Woman-bg.png
+   - Pack.ini
++- **Zeskky's Bubbly Tech 2**
++  - **Arianrhod**
++    - Arianrhod.ogg
++    - Arianrhod.ssc
++    - Arianrhod-bg.png
++    - Arianrhod-bn.png
++  - **Black Rover**
++    - Black Rover.ogg
++    - Black Rover.ssc
++    - Black Rover-bg.png
++    - Black Rover-bgv.mp4
++    - Black Rover-bn.png
++  - **BOOM**
++    - BOOM.ogg
++    - BOOM.ssc
++    - BOOM-bg.png
++    - BOOM-bn.png
++  - **Boss Theme Remix (KRtD)**
++    - Boss Theme Remix (KRtD).ogg
++    - Boss Theme Remix (KRtD).ssc
++    - Boss Theme Remix (KRtD)-bg.png
++    - Boss Theme Remix (KRtD)-bn.png
++  - **Bubble Bobble Theme (Remix)**
++    - Bubble Bobble Theme (Remix).ogg
++    - Bubble Bobble Theme (Remix).ssc
++    - Bubble Bobble Theme (Remix)-bg.png
++    - Bubble Bobble Theme (Remix)-bn.png
++  - **Chocolate Scramble**
++    - Chocolate Scramble.ogg
++    - Chocolate Scramble.ssc
++    - Chocolate Scramble-bg.png
++    - Chocolate Scramble-bn.png
++  - **Death By Glamour (VGR Remix)**
++    - Death By Glamour (VGR Remix).ogg
++    - Death By Glamour (VGR Remix).ssc
++    - Death by Glamour (VGR Remix)-bg.png
++    - Death by Glamour (VGR Remix)-bn.png
++  - **Flaklypa**
++    - credit.txt
++    - Flaklypa.ogg
++    - Flaklypa.ssc
++    - Flaklypa-bg.png
++    - Flaklypa-bn.png
++  - **Futile Ambition**
++    - Futile Ambition.ogg
++    - Futile Ambition.ssc
++    - Futile Ambition-bg.png
++    - Futile Ambition-bn.png
++  - **Hibiscus**
++    - Hibiscus.ogg
++    - Hibiscus.ssc
++    - Hibiscus-bg.png
++    - Hibiscus-bn.png
++  - **ILY**
++    - ILY.ogg
++    - ILY.ssc
++    - ILY-bg.png
++    - ILY-bn.png
++  - **Mirage**
++    - Mirage.ogg
++    - Mirage.ssc
++    - Mirage-bg.png
++    - Mirage-bgv.mp4
++    - Mirage-bn.png
++  - **NINAO**
++    - NINAO.ogg
++    - NINAO.ssc
++    - NINAO-bg.png
++    - NINAO-bn.png
++  - **Nock Em**
++    - Nock Em.ogg
++    - Nock Em.ssc
++    - Nock Em-bg.png
++    - Nock Em-bn.png
++  - **Overthinker**
++    - Overthinker.ogg
++    - Overthinker.ssc
++    - Overthinker-bg.png
++    - Overthinker-bn.png
++  - **Paradigm Shift**
++    - Paradigm Shift.ogg
++    - Paradigm Shift.ssc
++    - Paradigm Shift-bg.png
++    - Paradigm Shift-bn.png
++  - **Sekai Tsunagare**
++    - Sekai Tsunagare.ogg
++    - Sekai Tsunagare.ssc
++    - Sekai Tsunagare-bgv.mp4
++    - Sekai Tsunagare-bn.png
++  - **Shanimuni Hanabi**
++    - Shanimuni Hanabi.ogg
++    - Shanimuni Hanabi.ssc
++    - Shanimuni Hanabi-bg.png
++    - Shanimuni Hanabi-bn.png
++  - **Take Me To The Beach**
++    - Take Me To The Beach.ogg
++    - Take Me To The Beach.ssc
++    - Take Me To The Beach-bg.png
++    - Take Me To The Beach-bn.png
++  - **YARARARA**
++    - YARARARA.ogg
++    - YARARARA.ssc
++    - YARARARA-bg.png
++    - YARARARA-bn.png
++  - banner.png
++  - cdtitle.png
++  - Pack.ini
+ - instructions.txt
+ - parsec-windows.exe
+ 
+```
+
+### ITGMania/SaveAppData/MachineProfile/Stats.xml
+
+Machine-level profile and stats.
+
+```diff
+diff --git a/ITGMania/SaveAppData/MachineProfile/Stats.xml b/ITGMania/SaveAppData/MachineProfile/Stats.xml
+index 7723821..c34e776 100644
+--- a/ITGMania/SaveAppData/MachineProfile/Stats.xml
++++ b/ITGMania/SaveAppData/MachineProfile/Stats.xml
+@@ -18,7 +18,7 @@
+ <Song Dir=''/>
+ <Course/>
+ <CurrentCombo>0</CurrentCombo>
+-<TotalSessions>2822</TotalSessions>
++<TotalSessions>2823</TotalSessions>
+ <TotalSessionSeconds>1178179</TotalSessionSeconds>
+ <TotalGameplaySeconds>581891</TotalGameplaySeconds>
+ <TotalCaloriesBurned>212649.687500</TotalCaloriesBurned>
+@@ -26,7 +26,7 @@
+ <GoalCalories>0</GoalCalories>
+ <GoalSeconds>0</GoalSeconds>
+ <LastPlayedMachineGuid>403d15c592378cca</LastPlayedMachineGuid>
+-<LastPlayedDate>2026-09-23</LastPlayedDate>
++<LastPlayedDate>2026-12-01</LastPlayedDate>
+ <TotalDancePoints>8296154</TotalDancePoints>
+ <NumExtraStagesPassed>0</NumExtraStagesPassed>
+ <NumExtraStagesFailed>0</NumExtraStagesFailed>
+@@ -134249,30 +134249,30 @@
+ <Week25Ago>0</Week25Ago>
+ <Week26Ago>0</Week26Ago>
+ <Week27Ago>0</Week27Ago>
+-<Week28Ago>1</Week28Ago>
+-<Week29Ago>2</Week29Ago>
++<Week28Ago>0</Week28Ago>
++<Week29Ago>0</Week29Ago>
+ <Week30Ago>0</Week30Ago>
+-<Week31Ago>1</Week31Ago>
++<Week31Ago>0</Week31Ago>
+ <Week32Ago>0</Week32Ago>
+ <Week33Ago>0</Week33Ago>
+ <Week34Ago>0</Week34Ago>
+ <Week35Ago>0</Week35Ago>
+ <Week36Ago>0</Week36Ago>
+ <Week37Ago>0</Week37Ago>
+-<Week38Ago>0</Week38Ago>
+-<Week39Ago>0</Week39Ago>
++<Week38Ago>1</Week38Ago>
++<Week39Ago>2</Week39Ago>
+ <Week40Ago>0</Week40Ago>
+ <Week41Ago>0</Week41Ago>
+-<Week42Ago>0</Week42Ago>
++<Week42Ago>1</Week42Ago>
+ <Week43Ago>0</Week43Ago>
+ <Week44Ago>0</Week44Ago>
+ <Week45Ago>0</Week45Ago>
+-<Week46Ago>1</Week46Ago>
++<Week46Ago>0</Week46Ago>
+ <Week47Ago>0</Week47Ago>
+ <Week48Ago>0</Week48Ago>
+ <Week49Ago>0</Week49Ago>
+ <Week50Ago>0</Week50Ago>
+-<Week51Ago>1</Week51Ago>
++<Week51Ago>0</Week51Ago>
+ </LastWeeks>
+ <DayOfWeek>
+ <Sunday>6</Sunday>
+```
+
+### ITGMania/SaveAppData/MachineProfile/Type.ini
+
+Machine-level profile and stats.
+
+```diff
+diff --git a/ITGMania/SaveAppData/MachineProfile/Type.ini b/ITGMania/SaveAppData/MachineProfile/Type.ini
+index a740d87..de43a08 100644
+--- a/ITGMania/SaveAppData/MachineProfile/Type.ini
++++ b/ITGMania/SaveAppData/MachineProfile/Type.ini
+@@ -1,6 +1,6 @@
+ [ListPosition]
+ CreationTime=2026-08-01 16:41:41
+-LastPlayedDate=2026-09-23 08:34:40
++LastPlayedDate=2026-12-01 16:26:52
+ Priority=0
+ Type=Normal
+ 
+```
 
