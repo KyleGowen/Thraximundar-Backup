@@ -18,7 +18,7 @@
 <Song Dir=''/>
 <Course/>
 <CurrentCombo>0</CurrentCombo>
-<TotalSessions>2823</TotalSessions>
+<TotalSessions>2827</TotalSessions>
 <TotalSessionSeconds>1178179</TotalSessionSeconds>
 <TotalGameplaySeconds>581891</TotalGameplaySeconds>
 <TotalCaloriesBurned>212649.687500</TotalCaloriesBurned>
@@ -26,7 +26,7 @@
 <GoalCalories>0</GoalCalories>
 <GoalSeconds>0</GoalSeconds>
 <LastPlayedMachineGuid>403d15c592378cca</LastPlayedMachineGuid>
-<LastPlayedDate>2026-12-01</LastPlayedDate>
+<LastPlayedDate>2026-12-02</LastPlayedDate>
 <TotalDancePoints>8296154</TotalDancePoints>
 <NumExtraStagesPassed>0</NumExtraStagesPassed>
 <NumExtraStagesFailed>0</NumExtraStagesFailed>
@@ -43937,6 +43937,38 @@
 </HighScoreList>
 </Steps>
 </Song>
+<Song Dir='Songs/Dr. Ulator&apos;s RxSteps - 2nd Dose/Cicada/'>
+<Steps Difficulty='Hard' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-02</LastPlayed>
+</HighScoreList>
+</Steps>
+</Song>
+<Song Dir='Songs/Dr. Ulator&apos;s RxSteps - 2nd Dose/Goals/'>
+<Steps Difficulty='Medium' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-02</LastPlayed>
+</HighScoreList>
+</Steps>
+</Song>
+<Song Dir='Songs/Dr. Ulator&apos;s RxSteps - 2nd Dose/Hypnosis/'>
+<Steps Difficulty='Hard' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-02</LastPlayed>
+</HighScoreList>
+</Steps>
+</Song>
+<Song Dir='Songs/Dr. Ulator&apos;s RxSteps - 2nd Dose/Lights (Rain Paris Rock Cover)/'>
+<Steps Difficulty='Hard' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-02</LastPlayed>
+</HighScoreList>
+</Steps>
+</Song>
 <Song Dir='Songs/Dr. Ulator&apos;s RxSteps/Die In The Disco/'>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
@@ -77848,6 +77880,14 @@
 <LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
 <Disqualified>0</Disqualified>
 </HighScore>
+</HighScoreList>
+</Steps>
+</Song>
+<Song Dir='Songs/Kerpa&apos;s Simfiles Playlist 5/Trickster/'>
+<Steps Difficulty='Hard' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-02</LastPlayed>
 </HighScoreList>
 </Steps>
 </Song>
@@ -122131,6 +122171,14 @@
 </HighScoreList>
 </Steps>
 </Song>
+<Song Dir='Songs/The Classics Pack Vol 1/He&apos;s a Pirate - [Rynker]/'>
+<Steps Difficulty='Hard' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-02</LastPlayed>
+</HighScoreList>
+</Steps>
+</Song>
 <Song Dir='Songs/The Cosmic Pope/Baby Got Back/'>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
@@ -126950,6 +126998,14 @@
 <LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
 <Disqualified>0</Disqualified>
 </HighScore>
+</HighScoreList>
+</Steps>
+</Song>
+<Song Dir='Songs/Zeskky&apos;s Bubbly Tech 2/Bubble Bobble Theme (Remix)/'>
+<Steps Difficulty='Hard' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-02</LastPlayed>
 </HighScoreList>
 </Steps>
 </Song>
