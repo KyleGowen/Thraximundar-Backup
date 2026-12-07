@@ -16,27 +16,27 @@
 <LastDifficulty>Hard</LastDifficulty>
 <LastCourseDifficulty>Medium</LastCourseDifficulty>
 <LastStepsType>dance-single</LastStepsType>
-<Song Dir='Songs/jAAAmes Originals/Dance, Dance/'/>
+<Song Dir='Songs/80s Greatest Hits Volume 1/Kickstart My Heart/'/>
 <Course FullTitle='Ben Speirs&apos; SPEIRMIX 2+3 [DDR Rating] Random'/>
-<CurrentCombo>0</CurrentCombo>
+<CurrentCombo>124</CurrentCombo>
 <TotalSessions>0</TotalSessions>
-<TotalSessionSeconds>336993</TotalSessionSeconds>
-<TotalGameplaySeconds>198967</TotalGameplaySeconds>
-<TotalCaloriesBurned>111586.226562</TotalCaloriesBurned>
+<TotalSessionSeconds>338532</TotalSessionSeconds>
+<TotalGameplaySeconds>199904</TotalGameplaySeconds>
+<TotalCaloriesBurned>112172.734375</TotalCaloriesBurned>
 <GoalType>0</GoalType>
 <GoalCalories>0</GoalCalories>
 <GoalSeconds>0</GoalSeconds>
 <LastPlayedMachineGuid>403d15c592378cca</LastPlayedMachineGuid>
-<LastPlayedDate>2026-12-04</LastPlayedDate>
-<TotalDancePoints>3046409</TotalDancePoints>
+<LastPlayedDate>2026-12-06</LastPlayedDate>
+<TotalDancePoints>3060955</TotalDancePoints>
 <NumExtraStagesPassed>0</NumExtraStagesPassed>
 <NumExtraStagesFailed>0</NumExtraStagesFailed>
 <NumToasties>17</NumToasties>
-<TotalTapsAndHolds>666458</TotalTapsAndHolds>
-<TotalJumps>32800</TotalJumps>
-<TotalHolds>61762</TotalHolds>
+<TotalTapsAndHolds>669662</TotalTapsAndHolds>
+<TotalJumps>32934</TotalJumps>
+<TotalHolds>62034</TotalHolds>
 <TotalRolls>2815</TotalRolls>
-<TotalMines>8446</TotalMines>
+<TotalMines>8447</TotalMines>
 <TotalHands>497</TotalHands>
 <TotalLifts>0</TotalLifts>
 <DefaultModifiers>
@@ -44,18 +44,18 @@
 </DefaultModifiers>
 <Unlocks/>
 <NumSongsPlayedByPlayMode>
-<Regular>1474</Regular>
+<Regular>1481</Regular>
 </NumSongsPlayedByPlayMode>
 <NumSongsPlayedByStyle>
-<Style Game='dance' Style='single'>1454</Style>
+<Style Game='dance' Style='single'>1461</Style>
 <Style Game='dance' Style='versus'>20</Style>
 </NumSongsPlayedByStyle>
 <NumSongsPlayedByDifficulty>
 <Beginner>31</Beginner>
 <Easy>95</Easy>
-<Medium>187</Medium>
-<Hard>731</Hard>
-<Challenge>424</Challenge>
+<Medium>189</Medium>
+<Hard>735</Hard>
+<Challenge>425</Challenge>
 <Edit>6</Edit>
 </NumSongsPlayedByDifficulty>
 <NumSongsPlayedByMeter>
@@ -65,31 +65,31 @@
 <Meter4>6</Meter4>
 <Meter5>8</Meter5>
 <Meter6>23</Meter6>
-<Meter7>138</Meter7>
-<Meter8>440</Meter8>
-<Meter9>575</Meter9>
+<Meter7>139</Meter7>
+<Meter8>443</Meter8>
+<Meter9>578</Meter9>
 <Meter10>197</Meter10>
 <Meter11>28</Meter11>
 <Meter12>15</Meter12>
 <Meter13>10</Meter13>
 <Meter14>3</Meter14>
 </NumSongsPlayedByMeter>
-<NumTotalSongsPlayed>1474</NumTotalSongsPlayed>
+<NumTotalSongsPlayed>1481</NumTotalSongsPlayed>
 <NumStagesPassedByPlayMode>
-<Regular>1341</Regular>
+<Regular>1348</Regular>
 </NumStagesPassedByPlayMode>
 <NumStagesPassedByGrade>
 <Tier04>10</Tier04>
 <Tier05>47</Tier05>
 <Tier06>102</Tier06>
-<Tier07>213</Tier07>
-<Tier08>211</Tier08>
-<Tier09>194</Tier09>
-<Tier10>148</Tier10>
+<Tier07>215</Tier07>
+<Tier08>212</Tier08>
+<Tier09>195</Tier09>
+<Tier10>149</Tier10>
 <Tier11>156</Tier11>
 <Tier12>114</Tier12>
-<Tier13>66</Tier13>
-<Tier14>33</Tier14>
+<Tier13>67</Tier13>
+<Tier14>34</Tier14>
 <Tier15>21</Tier15>
 <Tier16>11</Tier16>
 <Tier17>15</Tier17>
@@ -2200,8 +2200,8 @@
 <Song Dir='Songs/80s Greatest Hits Volume 1/Kickstart My Heart/'>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>12</NumTimesPlayed>
-<LastPlayed>2026-04-26</LastPlayed>
+<NumTimesPlayed>13</NumTimesPlayed>
+<LastPlayed>2026-12-06</LastPlayed>
 <HighGrade>Tier05</HighGrade>
 <HighScore>
 <Name>KYLE</Name>
@@ -2533,8 +2533,8 @@
 <Song Dir='Songs/80s Greatest Hits Volume 1/Maneater/'>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>8</NumTimesPlayed>
-<LastPlayed>2026-06-27</LastPlayed>
+<NumTimesPlayed>9</NumTimesPlayed>
+<LastPlayed>2026-12-06</LastPlayed>
 <HighGrade>Tier08</HighGrade>
 <HighScore>
 <Name>KYLE</Name>
@@ -4069,8 +4069,8 @@
 <Song Dir='Songs/80s Greatest Hits Volume 1/Word Up/'>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>4</NumTimesPlayed>
-<LastPlayed>2026-06-27</LastPlayed>
+<NumTimesPlayed>5</NumTimesPlayed>
+<LastPlayed>2026-12-06</LastPlayed>
 <HighGrade>Tier05</HighGrade>
 <HighScore>
 <Name>KYLE</Name>
@@ -4174,15 +4174,15 @@
 </HighScore>
 <HighScore>
 <Name>KYLE</Name>
-<Grade>Tier08</Grade>
-<Score>65</Score>
-<PercentDP>0.886600</PercentDP>
-<SurviveSeconds>118.576057</SurviveSeconds>
-<MaxCombo>178</MaxCombo>
+<Grade>Tier07</Grade>
+<Score>58</Score>
+<PercentDP>0.908000</PercentDP>
+<SurviveSeconds>118.743034</SurviveSeconds>
+<MaxCombo>114</MaxCombo>
 <StageAward></StageAward>
 <PeakComboAward></PeakComboAward>
-<Modifiers>NoHideLights, C585, 10% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
-<DateTime>2025-11-24 16:58:51</DateTime>
+<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
+<DateTime>2026-12-06 12:53:31</DateTime>
 <PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
 <MachineGuid>403d15c592378cca</MachineGuid>
 <ProductID>1</ProductID>
@@ -4190,29 +4190,29 @@
 <HitMine>0</HitMine>
 <AvoidMine>0</AvoidMine>
 <CheckpointMiss>0</CheckpointMiss>
-<Miss>2</Miss>
+<Miss>1</Miss>
 <W5>0</W5>
-<W4>0</W4>
-<W3>34</W3>
-<W2>76</W2>
-<W1>209</W1>
+<W4>3</W4>
+<W3>27</W3>
+<W2>63</W2>
+<W1>227</W1>
 <CheckpointHit>0</CheckpointHit>
 </TapNoteScores>
 <HoldNoteScores>
-<LetGo>1</LetGo>
-<Held>61</Held>
+<LetGo>0</LetGo>
+<Held>62</Held>
 <MissedHold>0</MissedHold>
 </HoldNoteScores>
 <RadarValues>
-<Stream>0.890208</Stream>
-<Voltage>0.524233</Voltage>
-<Air>1.000000</Air>
-<Freeze>0.983871</Freeze>
-<Chaos>0.886684</Chaos>
-<Notes>335.000000</Notes>
-<TapsAndHolds>319</TapsAndHolds>
+<Stream>0.899110</Stream>
+<Voltage>0.329152</Voltage>
+<Air>0.875000</Air>
+<Freeze>1.000000</Freeze>
+<Chaos>0.908094</Chaos>
+<Notes>334.000000</Notes>
+<TapsAndHolds>320</TapsAndHolds>
 <Jumps>16</Jumps>
-<Holds>61</Holds>
+<Holds>62</Holds>
 <Mines>0</Mines>
 <Hands>0</Hands>
 <Rolls>0</Rolls>
@@ -24497,6 +24497,63 @@
 </Steps>
 </Song>
 <Song Dir='Songs/Everlasting Memories/Da Dip/'>
+<Steps Difficulty='Medium' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-06</LastPlayed>
+<HighGrade>Tier09</HighGrade>
+<HighScore>
+<Name>KYLE</Name>
+<Grade>Tier09</Grade>
+<Score>90</Score>
+<PercentDP>0.839300</PercentDP>
+<SurviveSeconds>135.849091</SurviveSeconds>
+<MaxCombo>135</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
+<DateTime>2026-12-06 12:11:01</DateTime>
+<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
+<MachineGuid>403d15c592378cca</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>6</Miss>
+<W5>4</W5>
+<W4>6</W4>
+<W3>46</W3>
+<W2>110</W2>
+<W1>351</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>0</LetGo>
+<Held>5</Held>
+<MissedHold>0</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.881679</Stream>
+<Voltage>0.257414</Voltage>
+<Air>1.000000</Air>
+<Freeze>1.000000</Freeze>
+<Chaos>0.839394</Chaos>
+<Notes>514.000000</Notes>
+<TapsAndHolds>513</TapsAndHolds>
+<Jumps>1</Jumps>
+<Holds>5</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>0</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
+</HighScoreList>
+</Steps>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
 <NumTimesPlayed>4</NumTimesPlayed>
@@ -24625,8 +24682,8 @@
 <Song Dir='Songs/Everlasting Memories/Kernkraft 400/'>
 <Steps Difficulty='Medium' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>2</NumTimesPlayed>
-<LastPlayed>2025-08-22</LastPlayed>
+<NumTimesPlayed>3</NumTimesPlayed>
+<LastPlayed>2026-12-06</LastPlayed>
 <HighGrade>Tier10</HighGrade>
 <HighScore>
 <Name>KYLE</Name>
@@ -24678,6 +24735,56 @@
 <LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
 <Disqualified>0</Disqualified>
 </HighScore>
+<HighScore>
+<Name>KYLE</Name>
+<Grade>Tier13</Grade>
+<Score>55</Score>
+<PercentDP>0.717800</PercentDP>
+<SurviveSeconds>107.607536</SurviveSeconds>
+<MaxCombo>82</MaxCombo>
+<StageAward></StageAward>
+<PeakComboAward></PeakComboAward>
+<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
+<DateTime>2026-12-06 12:13:26</DateTime>
+<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
+<MachineGuid>403d15c592378cca</MachineGuid>
+<ProductID>1</ProductID>
+<TapNoteScores>
+<HitMine>0</HitMine>
+<AvoidMine>0</AvoidMine>
+<CheckpointMiss>0</CheckpointMiss>
+<Miss>8</Miss>
+<W5>13</W5>
+<W4>17</W4>
+<W3>69</W3>
+<W2>118</W2>
+<W1>194</W1>
+<CheckpointHit>0</CheckpointHit>
+</TapNoteScores>
+<HoldNoteScores>
+<LetGo>1</LetGo>
+<Held>77</Held>
+<MissedHold>2</MissedHold>
+</HoldNoteScores>
+<RadarValues>
+<Stream>0.744630</Stream>
+<Voltage>0.225493</Voltage>
+<Air>0.000000</Air>
+<Freeze>0.962500</Freeze>
+<Chaos>0.717836</Chaos>
+<Notes>398.000000</Notes>
+<TapsAndHolds>398</TapsAndHolds>
+<Jumps>0</Jumps>
+<Holds>77</Holds>
+<Mines>0</Mines>
+<Hands>0</Hands>
+<Rolls>0</Rolls>
+<Lifts>0</Lifts>
+<Fakes>36</Fakes>
+</RadarValues>
+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+<Disqualified>0</Disqualified>
+</HighScore>
 </HighScoreList>
 </Steps>
 <Steps Difficulty='Hard' StepsType='dance-single'>
@@ -24690,6 +24797,14 @@
 <HighScoreList>
 <NumTimesPlayed>1</NumTimesPlayed>
 <LastPlayed>2025-10-07</LastPlayed>
+</HighScoreList>
+</Steps>
+</Song>
+<Song Dir='Songs/Everlasting Memories/Phonkcorn/'>
+<Steps Difficulty='Challenge' StepsType='dance-single'>
+<HighScoreList>
+<NumTimesPlayed>1</NumTimesPlayed>
+<LastPlayed>2026-12-06</LastPlayed>
 </HighScoreList>
 </Steps>
 </Song>
@@ -38040,8 +38155,8 @@
 </Steps>
 <Steps Difficulty='Challenge' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>10</NumTimesPlayed>
-<LastPlayed>2026-08-21</LastPlayed>
+<NumTimesPlayed>11</NumTimesPlayed>
+<LastPlayed>2026-12-06</LastPlayed>
 <HighGrade>Tier08</HighGrade>
 <HighScore>
 <Name>KYLE</Name>
@@ -45403,8 +45518,8 @@
 <Song Dir='Songs/Misc. Collected/Jealous (I Ain&apos;t With It)/'>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>9</NumTimesPlayed>
-<LastPlayed>2026-06-22</LastPlayed>
+<NumTimesPlayed>10</NumTimesPlayed>
+<LastPlayed>2026-12-06</LastPlayed>
 <HighGrade>Tier06</HighGrade>
 <HighScore>
 <Name>KYLE</Name>
@@ -70593,8 +70708,8 @@
 <Song Dir='Songs/jAAAmes Originals/Dance, Dance/'>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>1</NumTimesPlayed>
-<LastPlayed>2026-12-04</LastPlayed>
+<NumTimesPlayed>2</NumTimesPlayed>
+<LastPlayed>2026-12-06</LastPlayed>
 </HighScoreList>
 </Steps>
 <Steps Difficulty='Challenge' StepsType='dance-single'>
@@ -70938,5 +71053,6 @@
 <CaloriesBurned Date='2026-08-14'>1041.044067</CaloriesBurned>
 <CaloriesBurned Date='2026-08-21'>1059.333374</CaloriesBurned>
 <CaloriesBurned Date='2026-12-04'>501.043610</CaloriesBurned>
+<CaloriesBurned Date='2026-12-06'>586.502380</CaloriesBurned>
 </CalorieData>
 </Stats>
