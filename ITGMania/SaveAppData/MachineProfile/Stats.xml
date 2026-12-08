@@ -18,22 +18,22 @@
 <Song Dir=''/>
 <Course/>
 <CurrentCombo>0</CurrentCombo>
-<TotalSessions>2857</TotalSessions>
-<TotalSessionSeconds>1183892</TotalSessionSeconds>
-<TotalGameplaySeconds>585252</TotalGameplaySeconds>
-<TotalCaloriesBurned>213903.828125</TotalCaloriesBurned>
+<TotalSessions>2865</TotalSessions>
+<TotalSessionSeconds>1184410</TotalSessionSeconds>
+<TotalGameplaySeconds>585637</TotalGameplaySeconds>
+<TotalCaloriesBurned>214171.734375</TotalCaloriesBurned>
 <GoalType>0</GoalType>
 <GoalCalories>0</GoalCalories>
 <GoalSeconds>0</GoalSeconds>
 <LastPlayedMachineGuid>403d15c592378cca</LastPlayedMachineGuid>
-<LastPlayedDate>2026-12-06</LastPlayedDate>
-<TotalDancePoints>8330046</TotalDancePoints>
+<LastPlayedDate>2026-12-07</LastPlayedDate>
+<TotalDancePoints>8336657</TotalDancePoints>
 <NumExtraStagesPassed>0</NumExtraStagesPassed>
 <NumExtraStagesFailed>0</NumExtraStagesFailed>
 <NumToasties>880</NumToasties>
-<TotalTapsAndHolds>1804292</TotalTapsAndHolds>
-<TotalJumps>110259</TotalJumps>
-<TotalHolds>177061</TotalHolds>
+<TotalTapsAndHolds>1805669</TotalTapsAndHolds>
+<TotalJumps>110295</TotalJumps>
+<TotalHolds>177232</TotalHolds>
 <TotalRolls>7345</TotalRolls>
 <TotalMines>70062</TotalMines>
 <TotalHands>3466</TotalHands>
@@ -41,16 +41,16 @@
 <DefaultModifiers/>
 <Unlocks/>
 <NumSongsPlayedByPlayMode>
-<Regular>4320</Regular>
+<Regular>4323</Regular>
 </NumSongsPlayedByPlayMode>
 <NumSongsPlayedByStyle>
-<Style Game='dance' Style='single'>2725</Style>
+<Style Game='dance' Style='single'>2728</Style>
 </NumSongsPlayedByStyle>
 <NumSongsPlayedByDifficulty>
 <Beginner>362</Beginner>
 <Easy>707</Easy>
 <Medium>753</Medium>
-<Hard>1249</Hard>
+<Hard>1252</Hard>
 <Challenge>1243</Challenge>
 <Edit>6</Edit>
 </NumSongsPlayedByDifficulty>
@@ -62,7 +62,7 @@
 <Meter5>191</Meter5>
 <Meter6>327</Meter6>
 <Meter7>481</Meter7>
-<Meter8>581</Meter8>
+<Meter8>584</Meter8>
 <Meter9>942</Meter9>
 <Meter10>476</Meter10>
 <Meter11>219</Meter11>
@@ -71,9 +71,9 @@
 <Meter14>22</Meter14>
 <Meter15>1</Meter15>
 </NumSongsPlayedByMeter>
-<NumTotalSongsPlayed>4320</NumTotalSongsPlayed>
+<NumTotalSongsPlayed>4323</NumTotalSongsPlayed>
 <NumStagesPassedByPlayMode>
-<Regular>3553</Regular>
+<Regular>3556</Regular>
 </NumStagesPassedByPlayMode>
 <NumStagesPassedByGrade>
 <Tier01>2</Tier01>
@@ -82,11 +82,11 @@
 <Tier04>312</Tier04>
 <Tier05>191</Tier05>
 <Tier06>200</Tier06>
-<Tier07>325</Tier07>
+<Tier07>326</Tier07>
 <Tier08>327</Tier08>
-<Tier09>314</Tier09>
+<Tier09>315</Tier09>
 <Tier10>263</Tier10>
-<Tier11>308</Tier11>
+<Tier11>309</Tier11>
 <Tier12>275</Tier12>
 <Tier13>203</Tier13>
 <Tier14>121</Tier14>
@@ -4550,8 +4550,8 @@
 </Steps>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2025-11-24</LastPlayed>
+<NumTimesPlayed>4</NumTimesPlayed>
+<LastPlayed>2026-12-07</LastPlayed>
 <HighGrade>Tier07</HighGrade>
 <HighScore>
 <Name>KYLE</Name>
@@ -4674,8 +4674,8 @@
 <Song Dir='Songs/80s Greatest Hits Volume 1/Love Is A Battlefield/'>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>2</NumTimesPlayed>
-<LastPlayed>2025-10-06</LastPlayed>
+<NumTimesPlayed>3</NumTimesPlayed>
+<LastPlayed>2026-12-07</LastPlayed>
 <HighGrade>Tier06</HighGrade>
 <HighScore>
 <Name>KYLE</Name>
@@ -5439,8 +5439,8 @@
 <Song Dir='Songs/80s Greatest Hits Volume 1/Take On Me/'>
 <Steps Difficulty='Hard' StepsType='dance-single'>
 <HighScoreList>
-<NumTimesPlayed>3</NumTimesPlayed>
-<LastPlayed>2026-06-08</LastPlayed>
+<NumTimesPlayed>4</NumTimesPlayed>
+<LastPlayed>2026-12-07</LastPlayed>
 <HighGrade>Tier08</HighGrade>
 <HighScore>
 <Name>KYLE</Name>
@@ -135064,6 +135064,7 @@
 <CaloriesBurned Date='2026-08-21'>1402.500122</CaloriesBurned>
 <CaloriesBurned Date='2026-12-04'>501.043610</CaloriesBurned>
 <CaloriesBurned Date='2026-12-06'>753.055908</CaloriesBurned>
+<CaloriesBurned Date='2026-12-07'>267.895935</CaloriesBurned>
 </CalorieData>
 <CoinData>
 <LastDays>

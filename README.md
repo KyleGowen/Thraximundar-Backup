@@ -1,14 +1,14 @@
 ﻿# ITGMania Backup
 
-#### Last backup: Dec 7, 2026 at 3:02 AM
+#### Last backup: Dec 8, 2026 at 3:02 AM
 
-#### Next backup: Dec 8, 2026 at 3:00 AM
+#### Next backup: Dec 9, 2026 at 3:00 AM
 
 ## 30-day digest
 
 ### 30-day play time (in songs)
 
-- **KYLE** 7h 23m 19s
+- **KYLE** 7h 24m 59s
 
 | 8 | Total |
 | --- | --- |
@@ -22,6 +22,57 @@
 | 1 | 1 |
 
 - **SAM!** 2h 7m 50s
+
+#### Dec 8, 2026 at 3:02 AM
+
+Time in songs this run: **KYLE** 6m 25s.
+
+<details>
+<summary>Pack and song changes</summary>
+
+#### Pack and song changes
+
+**Removed**
+- **Zeskky's Bubbly Tech**
+-- 2PA2
+-- BRAVE GROOVE
+-- Carnage
+-- CORE (RoBTKA Remix)
+-- Dance Celebration
+-- Daten
+-- Disease
+-- Driftveil City (Remix)
+-- Espresso Macchiato
+-- House With Legs
+-- Lagtrain
+-- Miau
+-- Netemo Sametemo
+-- Shelter
+-- Tokihanate!
+-- ZOOM ZOOM
+- **Zeskky's Bubbly Tech 2**
+-- Arianrhod
+-- Black Rover
+-- BOOM
+-- Boss Theme Remix (KRtD)
+-- Bubble Bobble Theme (Remix)
+-- Chocolate Scramble
+-- Death By Glamour (VGR Remix)
+-- Flaklypa
+-- Futile Ambition
+-- Hibiscus
+-- ILY
+-- Mirage
+-- NINAO
+-- Nock Em
+-- Overthinker
+-- Paradigm Shift
+-- Sekai Tsunagare
+-- Shanimuni Hanabi
+-- Take Me To The Beach
+-- YARARARA
+
+</details>
 
 #### Dec 7, 2026 at 3:02 AM
 
@@ -3227,14 +3278,6 @@ Time in songs this run: **LIZY** 7m 29s.
 
 </details>
 
-#### Feb 18, 2026 at 3:01 AM
-
-Time in songs this run: **KYLE** 4m 45s.
-
-- **KYLE** set a new score for **MAKE A JAM!** (DDR 2nd Mix) - Beginner (2), dance-single - 0.00% DP on 2026-02-17.
-- **KYLE** set a new score for **MAKE IT BETTER (So-REAL Mix)** (DDR 2nd Mix) - Beginner (2), dance-single - 62.66% DP on 2026-02-17.
-- **KYLE** set a new score for **PARANOiA KCET ~clean mix~** (DDR 2nd Mix) - Beginner (4), dance-single - 68.38% DP on 2026-02-17.
-
 <details>
 <summary><strong>Pack and song changes (last 30 days)</strong></summary>
 
@@ -3765,54 +3808,6 @@ Time in songs this run: **KYLE** 4m 45s.
 
 </details>
 
-<details>
-<summary>Zeskky's Bubbly Tech</summary>
-
--- 2PA2
--- BRAVE GROOVE
--- Carnage
--- CORE (RoBTKA Remix)
--- Dance Celebration
--- Daten
--- Disease
--- Driftveil City (Remix)
--- Espresso Macchiato
--- House With Legs
--- Lagtrain
--- Miau
--- Netemo Sametemo
--- Shelter
--- Tokihanate!
--- ZOOM ZOOM
-
-</details>
-
-<details>
-<summary>Zeskky's Bubbly Tech 2</summary>
-
--- Arianrhod
--- Black Rover
--- BOOM
--- Boss Theme Remix (KRtD)
--- Bubble Bobble Theme (Remix)
--- Chocolate Scramble
--- Death By Glamour (VGR Remix)
--- Flaklypa
--- Futile Ambition
--- Hibiscus
--- ILY
--- Mirage
--- NINAO
--- Nock Em
--- Overthinker
--- Paradigm Shift
--- Sekai Tsunagare
--- Shanimuni Hanabi
--- Take Me To The Beach
--- YARARARA
-
-</details>
-
 **Removed**
 
 <details>
@@ -4079,337 +4074,219 @@ Manifest of Songs folder structure (filenames only).
 
 ```diff
 diff --git a/ITGMania/PACK_LIST.md b/ITGMania/PACK_LIST.md
-index 1297b2f..5254886 100644
+index 5254886..841bec8 100644
 --- a/ITGMania/PACK_LIST.md
 +++ b/ITGMania/PACK_LIST.md
 @@ -1,6 +1,6 @@
  # Pack list
  
--Generated from InstallPath on 2026-12-06 03:01. Filenames only; contents not backed up.
-+Generated from InstallPath on 2026-12-07 03:01. Filenames only; contents not backed up.
+-Generated from InstallPath on 2026-12-07 03:01. Filenames only; contents not backed up.
++Generated from InstallPath on 2026-12-08 03:01. Filenames only; contents not backed up.
  
  ## Songs
  
-@@ -21300,319 +21300,6 @@ Generated from InstallPath on 2026-12-06 03:01. Filenames only; contents not bac
-     - Z-Reboot-bn.png
-   - pack.ini
-   - Rebirth 2.png
--- **jAAAmes Originals**
--  - **94 Hours**
--    - 94 Hours.ogg
--    - 94 Hours.sm
--    - 94 Hours-banner.jpg
--    - 94 Hours-bg.jpg
--  - **All The Things She Said**
--    - All The Things She Said.ogg
--    - All The Things She Said.sm
--    - All The Things She Said-banner.jpg
--    - All The Things She Said-bg.jpg
--  - **Another Dumb Blonde**
--    - Another Dumb Blonde.ogg
--    - Another Dumb Blonde.sm
--    - Another Dumb Blonde-banner.jpg
--    - Another Dumb Blonde-bg.jpg
--  - **Bleeding Mascara**
--    - Bleeding Mascara.ogg
--    - Bleeding Mascara.sm
--    - Bleeding Mascara-banner.jpg
--    - Bleeding Mascara-bg.jpg
--  - **Confined**
--    - Confined.ogg
--    - Confined.sm
--    - Confined-banner.jpg
--    - Confined-bg.jpg
--  - **Cooking by the Book**
--    - CbtB-Video.mpg
--    - Cooking by the Book.ogg
--    - Cooking by the Book.sm
--    - Cooking by the Book-banner.jpg
--    - Cooking by the Book-bg.jpg
--  - **Dance Floor Anthem**
--    - Dance Floor Anthem.ogg
--    - Dance Floor Anthem.sm
--  - **Dance, Dance**
--    - Dance, Dance.ogg
--    - Dance, Dance.sm
--    - Dance, Dance-banner.jpg
--    - Dance, Dance-bg.jpg
--  - **Dance, Dance (Tommie Sunshine Remix)**
--    - Dance, Dance (Tommie Sunshine Remix).ogg
--    - Dance, Dance (Tommie Sunshine Remix).sm
--    - Dance, Dance (Tommie Sunshine Remix)-banner.jpg
--    - Dance, Dance (Tommie Sunshine Remix)-bg.jpg
--  - **detimilnU xxaM**
--    - detimilnU xxaM.ogg
--    - detimilnU xxaM.sm
--    - detimilnU xxaM-banner.PNG
--    - detimilnU xxaM-bg.PNG
--  - **Digital Get Down**
--    - Digital Get Down.ogg
--    - Digital Get Down.sm
--    - Digital Get Down-banner.jpg
--    - Digital Get Down-bg.jpg
--  - **Dirty Pop**
--    - Dirty Pop.ogg
--    - Dirty Pop.sm
--    - Dirty Pop-banner.jpg
--    - Dirty Pop-bg.jpg
--  - **DREAMS OF AN ABSOLUTION (LB vs JS Remix)**
--    - DREAMS OF AN ABSOLUTION (LB vs JS Remix).ogg
--    - DREAMS OF AN ABSOLUTION (LB vs JS Remix).sm
--    - DREAMS OF AN ABSOLUTION (LB vs JS Remix)-bg.jpg
--  - **Du Hast**
--    - Du Hast.ogg
--    - Du Hast.sm
--    - Du Hast-banner.jpg
--    - Du Hast-bg.jpg
--  - **Everytime We Touch**
--    - Everytime We Touch.ogg
--    - Everytime We Touch.sm
--    - Everytime We Touch-banner.jpg
--    - Everytime We Touch-bg.jpg
--  - **Face Down**
--    - Face Down.ogg
--    - Face Down.sm
--    - Face Down-banner.jpg
--    - Face Down-bg.jpg
--  - **Fade Away**
--    - Diecast - Fade_away.ogg
--    - Fade Away.sm
--    - Fade Away-banner.jpg
--    - Fade Away-bg.jpg
--  - **Faint**
--    - Faint.ogg
--    - Faint.sm
--    - Faint-banner.jpg
--    - Faint-bg.jpg
--  - **Fighters From Ninne**
--    - Fighters From Ninne.ogg
--    - Fighters From Ninne.sm
--    - Fighters From Ninne-banner.jpg
--    - Fighters From Ninne-bg.jpg
--  - **Girlfriend**
--    - 01 Girlfriend (Clean Edit).ogg
--    - Girlfriend.sm
--    - Girlfriend-banner.png
--    - Girlfriend-bg.png
--  - **Goosebumps Theme**
--    - banner.jpg
--    - bg.jpg
--    - Goosebumps Theme.ogg
--    - Goosebumps Theme.sm
--  - **Greatest Time Of Year**
--    - Greatest Time Of Year.ogg
--    - Greatest Time Of Year.sm
--  - **Hikari**
--    - Hikari.ogg
--    - Hikari.sm
--    - Hikari-banner.jpg
--    - Hikari-bg.jpg
--  - **Homesick at Spacecamp**
--    - Fallout Boy - Homesick at Spacecamp(cut).ogg
--    - Homesick at Spacecamp.sm
--    - Homesick At Spacecamp-banner.jpg
--    - Homesick At Spacecamp-bg.jpg
--  - **I Know**
--    - I Know.ogg
--    - I Know.sm
--    - I-Know-banner.jpg
--    - I-Know-bg.jpg
--  - **I Slept With Someone In Fall Out Boy And All I Got Was This Stupid Song Written About Me**
--    - bg.jpg
--    - bn.jpg
--    - ISLEPT.OGG
--    - ISLEPT~1.sm
--  - **Just Another Star**
--    - Just Another Star.ogg
--    - Just Another Star.sm
--    - Just Another Star-banner.jpg
--    - Just Another Star-bg.jpg
--  - **Larger Than Life**
--    - Larger Than Life.ogg
--    - Larger Than Life.sm
--    - Larger Than Life-banner.jpg
--    - Larger Than Life-bg.jpg
--  - **LOVE Tropicana**
--    - LOVE Tropicana.ogg
--    - LOVE Tropicana.sm
--  - **Meaning In Tragedy**
--    - Meaning In Tragedy.ogg
--    - Meaning In Tragedy.sm
--    - Meaning In Tragedy-banner.jpg
--    - Meaning In Tragedy-bg.jpg
--  - **Misery Business**
--    - Misery Business.ogg
--    - Misery Business.sm
--    - Misery Business-banner.jpg
--    - Misery Business-bg.jpg
--  - **Ms. New Booty**
--    - Bubba Sparxxx ft. Yin Yang Twins- Ms. New Booty.ogg
--    - Ms. New Booty.sm
--    - Ms. New Booty-banner.jpg
--    - Ms. New Booty-bg.jpg
--  - **Nerve**
--    - Nerve.ogg
--    - Nerve.sm
--    - Nerve-banner.jpg
--    - Nerve-bg.jpg
--  - **New Disease**
--    - New Disease.ogg
--    - New Disease.sm
--    - New Disease-banner.jpg
--    - New Disease-bg.jpg
--  - **Not Gonna Get Us**
--    - Not Gonna Get Us.ogg
--    - Not Gonna Get Us.sm
--    - Not Gonna Get Us-banner.jpg
--    - Not Gonna Get Us-bg.jpg
--  - **Pain**
--    - Pain.ogg
--    - Pain.sm
--    - Pain-banner.jpg
--    - Pain-bg.jpg
--  - **Papercut**
--    - Papercut.ogg
--    - Papercut.sm
--    - Papercut-banner.jpg
--    - Papercut-bg.jpg
--  - **PokeRAP**
--    - c0m37.jpg
--    - PokeRAP.ogg
--    - PokeRAP.sm
--  - **Ppr_Kut**
--    - Ppr_Kut.ogg
--    - Ppr_Kut.sm
--    - Ppr_Kut-banner.JPG
--    - Ppr_Kut-bg.JPG
--    - Reanimationcdtitle.png
--  - **Rebirth of the Temple**
--    - Rebirth of the Temple.ogg
--    - Rebirth of the Temple.sm
--    - rott-bnner.png
--  - **Simple & Clean (Planit b remix)**
--    - Simple & Clean (Planit b remix).ogg
--    - Simple & Clean (Planit b remix).sm
--    - Simple & Clean-banner.jpg
--    - Simple & Clean-bg.jpg
--    - Simple & Clean-video.avi
--  - **Slavery**
--    - Slavery.ogg
--    - Slavery.sm
--    - Slavery-banner.jpg
--    - Slavery-bg.jpg
--  - **Sleep in Your Grave**
--    - Sleep in Your Grave.ogg
--    - Sleep in Your Grave.sm
--    - Sleep in Your Grave-banner.jpg
--    - Sleep in Your Grave-bg.jpg
--  - **SOS (Rescue Me)**
--    - SOS (Rescue Me).ogg
--    - SOS (Rescue Me).sm
--    - SOS (Rescue-Me)-banner.jpg
--    - SOS (Rescue-Me)-bg.jpg
--  - **Spooky Song**
--    - Spooky Song.ogg
--    - Spooky Song.sm
--    - Spooky Song-banner.jpg
--    - Spooky Song-bg.jpg
--  - **Stronger**
--    - Stronger.mpg
--    - Stronger.ogg
--    - Stronger.sm
--    - Stronger-banner.jpg
--    - Stronger-bg.jpg
--  - **Stupid Motherfucker**
--    - Stupid Motherfucker.ogg
--    - Stupid Motherfucker.sm
--    - Stupid Motherfucker-banner.jpg
--    - Stupid Motherfucker-bg.jpg
--  - **Teknopathetic [e-pop 'n' Disco 80's Mix]**
--    - Teknopathetic [e-Pop 'n' Disco 80's Mix].ogg
--    - Teknopathetic [e-pop 'n' Disco 80's Mix].sm
--    - Teknopathetic [e-pop 'n' Disco 80's Mix]-banner.jpg
--    - Teknopathetic [e-pop 'n' Disco 80's Mix]-bg.jpg
--  - **The Darkest Nights**
--    - The Darkest Nights.ogg
--    - The Darkest Nights.sm
--    - The Darkest Nights-banner.jpg
--    - The Darkest Nights-bg.jpg
--  - **The Two Of Us**
--    - The Two Of Us.ogg
--    - The Two Of Us.sm
--  - **The Wax Walls Of An Empty Room**
--    - The Wax Walls Of An Empty Room.ogg
--    - The Wax Walls Of An Empty Room.sm
--    - The Wax Walls Of An Empty Room-banner.jpg
--    - The Wax Walls Of An Empty Room-bg.jpg
--  - **Theme from Jets'N'Guns**
--    - Theme from Jeta'N'Guns-banner.jpg
--    - Theme from Jeta'N'Guns-bg.jpg
--    - Theme from Jets'N'Guns.ogg
--    - Theme from Jets'N'Guns.sm
--  - **There's Always a Way**
--    - There's Always a Way.ogg
--    - There's Always a Way.sm
--    - There's Always a Way-banner.jpg
--    - There's Always a Way-bg.jpg
--  - **There's Always a Way (cut)**
--    - There's Always a Way.ogg
--    - There's Always a Way.sm
--    - There's Always a Way-banner.jpg
--    - There's Always a Way-bg.jpg
--  - **This Ain't a Scene, It's an Arms Race**
--    - This Ain't a Scene, It's an Arms Race.ogg
--    - This Ain't a Scene, It's an Arms Race.sm
--    - This Ain't s Scene, It's an Arms Race-banner.jpg
--    - This Ain't s Scene, It's an Arms Race-bg.jpg
--  - **This is Who We Are**
--    - This is Who We Are.ogg
--    - This is Who We Are.sm
--    - This is Who We Are-banner.jpg
--    - This is Who We Are-bg.jpg
--  - **Through Struggle**
--    - Through Struggle.ogg
--    - Through Struggle.sm
--    - Through Struggle-banner.jpg
--    - Through Struggle-bg.jpg
--  - **Transitions**
--    - Transitions.ogg
--    - Transitions.sm
--    - Transitions-banner.jpg
--    - Transitions-bg.jpg
--  - **VACATION**
--    - 11 Vacation.ogg
--    - pokemonCDTITLE.png
--    - vacation.sm
--    - Vacation-bg.jpg
--    - Vacation-bn.jpg
--  - **Voodoo People**
--    - Voodoo People.ogg
--    - Voodoo People.sm
--    - Voodoo People-banner.jpg
--    - Voodoo People-bg.jpg
--  - **Way Away**
--    - Way Away.ogg
--    - Way Away.sm
--    - Way Away-banner.jpg
--    - Way Away-bg.jpg
--  - **Whispers**
--    - Whispers.ogg
--    - Whispers.sm
--    - Whispers-banner.jpg
--    - Whispers-bg.jpg
--  - **XAM fo dnegel ehT**
--    - XAM fo dnegel ehT.ogg
--    - XAM fo dnegel ehT.sm
--    - XAM fo dnegel ehT-banner.PNG
--    - XAM fo dnegel ehT-bg.PNG
--    - XAM fo dnegel ehT-char.PNG
--  - jAAAmes originals (banner).jpg
--  - name revert.txt
- - **JBEAN Exclusives - 2011**
-   - **1001 Arabian Nights**
-     - 1001 Arabian Nights.mp3
+@@ -30951,201 +30951,6 @@ Generated from InstallPath on 2026-12-07 03:01. Filenames only; contents not bac
+     - Woman.sm
+     - Woman-bg.png
+   - Pack.ini
+-- **Zeskky's Bubbly Tech**
+-  - **2PA2**
+-    - 2PA2.ogg
+-    - 2PA2.ssc
+-    - 2PA2-bg.jpg
+-    - 2PA2-bn.jpg
+-  - **BRAVE GROOVE**
+-    - BRAVE GROOVE.ogg
+-    - BRAVE GROOVE.ssc
+-    - BRAVE GROOVE-bg.png
+-    - BRAVE GROOVE-bn.png
+-  - **Carnage**
+-    - Carnage.ogg
+-    - Carnage.ssc
+-    - Carnage-bg.png
+-    - Carnage-bn.png
+-  - **CORE (RoBTKA Remix)**
+-    - CORE (RoBKTA Remix).ogg
+-    - CORE (RoBKTA Remix).ssc
+-    - CORE (RoBKTA Remix)-bg.png
+-    - CORE (RoBKTA Remix)-bn.png
+-  - **Dance Celebration**
+-    - Dance Celebration.ogg
+-    - Dance Celebration.png
+-    - Dance Celebration.ssc
+-    - Dance Celebration-bg.png
+-    - Dance Celebration-jacket.png
+-  - **Daten**
+-    - Daten.ogg
+-    - Daten.ssc
+-    - Daten-bgv.mp4
+-    - Daten-bn.png
+-  - **Disease**
+-    - credit.txt
+-    - Disease.ogg
+-    - Disease.ssc
+-    - Disease-bg.png
+-    - Disease-bn.png
+-  - **Driftveil City (Remix)**
+-    - Driftveil City (Remix).ogg
+-    - Driftveil City (Remix).ssc
+-    - Driftveil City (Remix)-bg.jpg
+-    - Driftveil City (Remix)-bn.mp4
+-  - **Espresso Macchiato**
+-    - bgv.mp4
+-    - Espresso Macchiato.ogg
+-    - Espresso Macchiato.ssc
+-    - Espresso Macchiato-bg.png
+-    - Espresso Macchiato-bn.png
+-  - **House With Legs**
+-    - House With Legs.ogg
+-    - House With Legs.ssc
+-    - House With Legs-bg.png
+-    - House With Legs-bn.png
+-  - **Lagtrain**
+-    - Lagtrain.ogg
+-    - Lagtrain.ssc
+-    - Lagtrain-bgv.mp4
+-    - Lagtrain-bn.png
+-  - **Miau**
+-    - Miau.ogg
+-    - Miau.ssc
+-    - Miau-bg.png
+-    - Miau-bn.png
+-  - **Netemo Sametemo**
+-    - Netemo Sametemo.ogg
+-    - Netemo Sametemo.ssc
+-    - Netemo Sametemo-bg.png
+-    - Netemo Sametemo-bn.png
+-  - **Shelter**
+-    - bgv.mp4
+-    - Shelter.ogg
+-    - Shelter.ssc
+-    - Shelter-bg.png
+-    - Shelter-bn.png
+-  - **Tokihanate!**
+-    - Tokihanate!.ogg
+-    - Tokihanate!.ssc
+-    - Tokihanate!-bg.png
+-    - Tokihanate!-bn.png
+-  - **ZOOM ZOOM**
+-    - ZOOM ZOOM.ogg
+-    - ZOOM ZOOM.ssc
+-    - ZOOM ZOOM-bg.png
+-    - ZOOM ZOOM-bn.png
+-  - banner.png
+-  - cdtitle.png
+-  - Pack.ini
+-- **Zeskky's Bubbly Tech 2**
+-  - **Arianrhod**
+-    - Arianrhod.ogg
+-    - Arianrhod.ssc
+-    - Arianrhod-bg.png
+-    - Arianrhod-bn.png
+-  - **Black Rover**
+-    - Black Rover.ogg
+-    - Black Rover.ssc
+-    - Black Rover-bg.png
+-    - Black Rover-bgv.mp4
+-    - Black Rover-bn.png
+-  - **BOOM**
+-    - BOOM.ogg
+-    - BOOM.ssc
+-    - BOOM-bg.png
+-    - BOOM-bn.png
+-  - **Boss Theme Remix (KRtD)**
+-    - Boss Theme Remix (KRtD).ogg
+-    - Boss Theme Remix (KRtD).ssc
+-    - Boss Theme Remix (KRtD)-bg.png
+-    - Boss Theme Remix (KRtD)-bn.png
+-  - **Bubble Bobble Theme (Remix)**
+-    - Bubble Bobble Theme (Remix).ogg
+-    - Bubble Bobble Theme (Remix).ssc
+-    - Bubble Bobble Theme (Remix)-bg.png
+-    - Bubble Bobble Theme (Remix)-bn.png
+-  - **Chocolate Scramble**
+-    - Chocolate Scramble.ogg
+-    - Chocolate Scramble.ssc
+-    - Chocolate Scramble-bg.png
+-    - Chocolate Scramble-bn.png
+-  - **Death By Glamour (VGR Remix)**
+-    - Death By Glamour (VGR Remix).ogg
+-    - Death By Glamour (VGR Remix).ssc
+-    - Death by Glamour (VGR Remix)-bg.png
+-    - Death by Glamour (VGR Remix)-bn.png
+-  - **Flaklypa**
+-    - credit.txt
+-    - Flaklypa.ogg
+-    - Flaklypa.ssc
+-    - Flaklypa-bg.png
+-    - Flaklypa-bn.png
+-  - **Futile Ambition**
+-    - Futile Ambition.ogg
+-    - Futile Ambition.ssc
+-    - Futile Ambition-bg.png
+-    - Futile Ambition-bn.png
+-  - **Hibiscus**
+-    - Hibiscus.ogg
+-    - Hibiscus.ssc
+-    - Hibiscus-bg.png
+-    - Hibiscus-bn.png
+-  - **ILY**
+-    - ILY.ogg
+-    - ILY.ssc
+-    - ILY-bg.png
+-    - ILY-bn.png
+-  - **Mirage**
+-    - Mirage.ogg
+-    - Mirage.ssc
+-    - Mirage-bg.png
+-    - Mirage-bgv.mp4
+-    - Mirage-bn.png
+-  - **NINAO**
+-    - NINAO.ogg
+-    - NINAO.ssc
+-    - NINAO-bg.png
+-    - NINAO-bn.png
+-  - **Nock Em**
+-    - Nock Em.ogg
+-    - Nock Em.ssc
+-    - Nock Em-bg.png
+-    - Nock Em-bn.png
+-  - **Overthinker**
+-    - Overthinker.ogg
+-    - Overthinker.ssc
+-    - Overthinker-bg.png
+-    - Overthinker-bn.png
+-  - **Paradigm Shift**
+-    - Paradigm Shift.ogg
+-    - Paradigm Shift.ssc
+-    - Paradigm Shift-bg.png
+-    - Paradigm Shift-bn.png
+-  - **Sekai Tsunagare**
+-    - Sekai Tsunagare.ogg
+-    - Sekai Tsunagare.ssc
+-    - Sekai Tsunagare-bgv.mp4
+-    - Sekai Tsunagare-bn.png
+-  - **Shanimuni Hanabi**
+-    - Shanimuni Hanabi.ogg
+-    - Shanimuni Hanabi.ssc
+-    - Shanimuni Hanabi-bg.png
+-    - Shanimuni Hanabi-bn.png
+-  - **Take Me To The Beach**
+-    - Take Me To The Beach.ogg
+-    - Take Me To The Beach.ssc
+-    - Take Me To The Beach-bg.png
+-    - Take Me To The Beach-bn.png
+-  - **YARARARA**
+-    - YARARARA.ogg
+-    - YARARARA.ssc
+-    - YARARARA-bg.png
+-    - YARARARA-bn.png
+-  - banner.png
+-  - cdtitle.png
+-  - Pack.ini
+ - instructions.txt
+ - parsec-windows.exe
+ 
 ```
 
 ### ITGMania/SaveAppData/LocalProfiles/00000002/Stats.xml
@@ -4418,236 +4295,202 @@ Per-profile stats and score history.
 
 ```diff
 diff --git a/ITGMania/SaveAppData/LocalProfiles/00000002/Stats.xml b/ITGMania/SaveAppData/LocalProfiles/00000002/Stats.xml
-index 13bee85..6403be9 100644
+index 6403be9..6bab4f4 100644
 --- a/ITGMania/SaveAppData/LocalProfiles/00000002/Stats.xml
 +++ b/ITGMania/SaveAppData/LocalProfiles/00000002/Stats.xml
-@@ -16,27 +16,27 @@
+@@ -16,25 +16,25 @@
  <LastDifficulty>Hard</LastDifficulty>
  <LastCourseDifficulty>Medium</LastCourseDifficulty>
  <LastStepsType>dance-single</LastStepsType>
--<Song Dir='Songs/jAAAmes Originals/Dance, Dance/'/>
-+<Song Dir='Songs/80s Greatest Hits Volume 1/Kickstart My Heart/'/>
+-<Song Dir='Songs/80s Greatest Hits Volume 1/Kickstart My Heart/'/>
++<Song Dir='Songs/80s Greatest Hits Volume 1/Love Is A Battlefield/'/>
  <Course FullTitle='Ben Speirs&apos; SPEIRMIX 2+3 [DDR Rating] Random'/>
--<CurrentCombo>0</CurrentCombo>
-+<CurrentCombo>124</CurrentCombo>
+-<CurrentCombo>124</CurrentCombo>
++<CurrentCombo>200</CurrentCombo>
  <TotalSessions>0</TotalSessions>
--<TotalSessionSeconds>336993</TotalSessionSeconds>
--<TotalGameplaySeconds>198967</TotalGameplaySeconds>
--<TotalCaloriesBurned>111586.226562</TotalCaloriesBurned>
-+<TotalSessionSeconds>338532</TotalSessionSeconds>
-+<TotalGameplaySeconds>199904</TotalGameplaySeconds>
-+<TotalCaloriesBurned>112172.734375</TotalCaloriesBurned>
+-<TotalSessionSeconds>338532</TotalSessionSeconds>
+-<TotalGameplaySeconds>199904</TotalGameplaySeconds>
+-<TotalCaloriesBurned>112172.734375</TotalCaloriesBurned>
++<TotalSessionSeconds>339050</TotalSessionSeconds>
++<TotalGameplaySeconds>200289</TotalGameplaySeconds>
++<TotalCaloriesBurned>112440.625000</TotalCaloriesBurned>
  <GoalType>0</GoalType>
  <GoalCalories>0</GoalCalories>
  <GoalSeconds>0</GoalSeconds>
  <LastPlayedMachineGuid>403d15c592378cca</LastPlayedMachineGuid>
--<LastPlayedDate>2026-12-04</LastPlayedDate>
--<TotalDancePoints>3046409</TotalDancePoints>
-+<LastPlayedDate>2026-12-06</LastPlayedDate>
-+<TotalDancePoints>3060955</TotalDancePoints>
+-<LastPlayedDate>2026-12-06</LastPlayedDate>
+-<TotalDancePoints>3060955</TotalDancePoints>
++<LastPlayedDate>2026-12-07</LastPlayedDate>
++<TotalDancePoints>3067566</TotalDancePoints>
  <NumExtraStagesPassed>0</NumExtraStagesPassed>
  <NumExtraStagesFailed>0</NumExtraStagesFailed>
  <NumToasties>17</NumToasties>
--<TotalTapsAndHolds>666458</TotalTapsAndHolds>
--<TotalJumps>32800</TotalJumps>
--<TotalHolds>61762</TotalHolds>
-+<TotalTapsAndHolds>669662</TotalTapsAndHolds>
-+<TotalJumps>32934</TotalJumps>
-+<TotalHolds>62034</TotalHolds>
+-<TotalTapsAndHolds>669662</TotalTapsAndHolds>
+-<TotalJumps>32934</TotalJumps>
+-<TotalHolds>62034</TotalHolds>
++<TotalTapsAndHolds>671039</TotalTapsAndHolds>
++<TotalJumps>32970</TotalJumps>
++<TotalHolds>62205</TotalHolds>
  <TotalRolls>2815</TotalRolls>
--<TotalMines>8446</TotalMines>
-+<TotalMines>8447</TotalMines>
+ <TotalMines>8447</TotalMines>
  <TotalHands>497</TotalHands>
- <TotalLifts>0</TotalLifts>
- <DefaultModifiers>
-@@ -44,18 +44,18 @@
+@@ -44,17 +44,17 @@
  </DefaultModifiers>
  <Unlocks/>
  <NumSongsPlayedByPlayMode>
--<Regular>1474</Regular>
-+<Regular>1481</Regular>
+-<Regular>1481</Regular>
++<Regular>1484</Regular>
  </NumSongsPlayedByPlayMode>
  <NumSongsPlayedByStyle>
--<Style Game='dance' Style='single'>1454</Style>
-+<Style Game='dance' Style='single'>1461</Style>
+-<Style Game='dance' Style='single'>1461</Style>
++<Style Game='dance' Style='single'>1464</Style>
  <Style Game='dance' Style='versus'>20</Style>
  </NumSongsPlayedByStyle>
  <NumSongsPlayedByDifficulty>
  <Beginner>31</Beginner>
  <Easy>95</Easy>
--<Medium>187</Medium>
--<Hard>731</Hard>
--<Challenge>424</Challenge>
-+<Medium>189</Medium>
-+<Hard>735</Hard>
-+<Challenge>425</Challenge>
+ <Medium>189</Medium>
+-<Hard>735</Hard>
++<Hard>738</Hard>
+ <Challenge>425</Challenge>
  <Edit>6</Edit>
  </NumSongsPlayedByDifficulty>
- <NumSongsPlayedByMeter>
-@@ -65,31 +65,31 @@
- <Meter4>6</Meter4>
+@@ -66,7 +66,7 @@
  <Meter5>8</Meter5>
  <Meter6>23</Meter6>
--<Meter7>138</Meter7>
--<Meter8>440</Meter8>
--<Meter9>575</Meter9>
-+<Meter7>139</Meter7>
-+<Meter8>443</Meter8>
-+<Meter9>578</Meter9>
+ <Meter7>139</Meter7>
+-<Meter8>443</Meter8>
++<Meter8>446</Meter8>
+ <Meter9>578</Meter9>
  <Meter10>197</Meter10>
  <Meter11>28</Meter11>
- <Meter12>15</Meter12>
+@@ -74,19 +74,19 @@
  <Meter13>10</Meter13>
  <Meter14>3</Meter14>
  </NumSongsPlayedByMeter>
--<NumTotalSongsPlayed>1474</NumTotalSongsPlayed>
-+<NumTotalSongsPlayed>1481</NumTotalSongsPlayed>
+-<NumTotalSongsPlayed>1481</NumTotalSongsPlayed>
++<NumTotalSongsPlayed>1484</NumTotalSongsPlayed>
  <NumStagesPassedByPlayMode>
--<Regular>1341</Regular>
-+<Regular>1348</Regular>
+-<Regular>1348</Regular>
++<Regular>1351</Regular>
  </NumStagesPassedByPlayMode>
  <NumStagesPassedByGrade>
  <Tier04>10</Tier04>
  <Tier05>47</Tier05>
  <Tier06>102</Tier06>
--<Tier07>213</Tier07>
--<Tier08>211</Tier08>
--<Tier09>194</Tier09>
--<Tier10>148</Tier10>
-+<Tier07>215</Tier07>
-+<Tier08>212</Tier08>
-+<Tier09>195</Tier09>
-+<Tier10>149</Tier10>
- <Tier11>156</Tier11>
+-<Tier07>215</Tier07>
++<Tier07>216</Tier07>
+ <Tier08>212</Tier08>
+-<Tier09>195</Tier09>
++<Tier09>196</Tier09>
+ <Tier10>149</Tier10>
+-<Tier11>156</Tier11>
++<Tier11>157</Tier11>
  <Tier12>114</Tier12>
--<Tier13>66</Tier13>
--<Tier14>33</Tier14>
-+<Tier13>67</Tier13>
-+<Tier14>34</Tier14>
- <Tier15>21</Tier15>
- <Tier16>11</Tier16>
- <Tier17>15</Tier17>
-@@ -2200,8 +2200,8 @@
- <Song Dir='Songs/80s Greatest Hits Volume 1/Kickstart My Heart/'>
+ <Tier13>67</Tier13>
+ <Tier14>34</Tier14>
+@@ -2041,8 +2041,8 @@
+ <Song Dir='Songs/80s Greatest Hits Volume 1/Karma Chameleon/'>
  <Steps Difficulty='Hard' StepsType='dance-single'>
  <HighScoreList>
--<NumTimesPlayed>12</NumTimesPlayed>
--<LastPlayed>2026-04-26</LastPlayed>
-+<NumTimesPlayed>13</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- <HighGrade>Tier05</HighGrade>
+-<NumTimesPlayed>3</NumTimesPlayed>
+-<LastPlayed>2025-11-24</LastPlayed>
++<NumTimesPlayed>4</NumTimesPlayed>
++<LastPlayed>2026-12-07</LastPlayed>
+ <HighGrade>Tier07</HighGrade>
  <HighScore>
  <Name>KYLE</Name>
-@@ -2533,8 +2533,8 @@
- <Song Dir='Songs/80s Greatest Hits Volume 1/Maneater/'>
- <Steps Difficulty='Hard' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>8</NumTimesPlayed>
--<LastPlayed>2026-06-27</LastPlayed>
-+<NumTimesPlayed>9</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- <HighGrade>Tier08</HighGrade>
+@@ -2147,14 +2147,14 @@
  <HighScore>
  <Name>KYLE</Name>
-@@ -4069,8 +4069,8 @@
- <Song Dir='Songs/80s Greatest Hits Volume 1/Word Up/'>
- <Steps Difficulty='Hard' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>4</NumTimesPlayed>
--<LastPlayed>2026-06-27</LastPlayed>
-+<NumTimesPlayed>5</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- <HighGrade>Tier05</HighGrade>
- <HighScore>
- <Name>KYLE</Name>
-@@ -4174,15 +4174,15 @@
- </HighScore>
- <HighScore>
- <Name>KYLE</Name>
--<Grade>Tier08</Grade>
--<Score>65</Score>
--<PercentDP>0.886600</PercentDP>
--<SurviveSeconds>118.576057</SurviveSeconds>
--<MaxCombo>178</MaxCombo>
-+<Grade>Tier07</Grade>
-+<Score>58</Score>
-+<PercentDP>0.908000</PercentDP>
-+<SurviveSeconds>118.743034</SurviveSeconds>
-+<MaxCombo>114</MaxCombo>
+ <Grade>Tier11</Grade>
+-<Score>73</Score>
+-<PercentDP>0.777400</PercentDP>
+-<SurviveSeconds>131.660675</SurviveSeconds>
+-<MaxCombo>196</MaxCombo>
++<Score>75</Score>
++<PercentDP>0.783200</PercentDP>
++<SurviveSeconds>132.675644</SurviveSeconds>
++<MaxCombo>169</MaxCombo>
  <StageAward></StageAward>
  <PeakComboAward></PeakComboAward>
--<Modifiers>NoHideLights, C585, 10% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
--<DateTime>2025-11-24 16:58:51</DateTime>
+-<Modifiers>NoHideLights, C580, 10% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
+-<DateTime>2025-07-10 18:23:55</DateTime>
 +<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
-+<DateTime>2026-12-06 12:53:31</DateTime>
++<DateTime>2026-12-07 15:39:05</DateTime>
  <PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
  <MachineGuid>403d15c592378cca</MachineGuid>
  <ProductID>1</ProductID>
-@@ -4190,29 +4190,29 @@
+@@ -2162,29 +2162,29 @@
  <HitMine>0</HitMine>
  <AvoidMine>0</AvoidMine>
  <CheckpointMiss>0</CheckpointMiss>
--<Miss>2</Miss>
-+<Miss>1</Miss>
- <W5>0</W5>
+-<Miss>13</Miss>
+-<W5>2</W5>
 -<W4>0</W4>
--<W3>34</W3>
--<W2>76</W2>
--<W1>209</W1>
-+<W4>3</W4>
-+<W3>27</W3>
-+<W2>63</W2>
-+<W1>227</W1>
+-<W3>77</W3>
+-<W2>132</W2>
+-<W1>229</W1>
++<Miss>12</Miss>
++<W5>4</W5>
++<W4>5</W4>
++<W3>63</W3>
++<W2>113</W2>
++<W1>256</W1>
  <CheckpointHit>0</CheckpointHit>
  </TapNoteScores>
  <HoldNoteScores>
--<LetGo>1</LetGo>
--<Held>61</Held>
-+<LetGo>0</LetGo>
-+<Held>62</Held>
- <MissedHold>0</MissedHold>
+ <LetGo>1</LetGo>
+-<Held>95</Held>
+-<MissedHold>0</MissedHold>
++<Held>92</Held>
++<MissedHold>3</MissedHold>
  </HoldNoteScores>
  <RadarValues>
--<Stream>0.890208</Stream>
--<Voltage>0.524233</Voltage>
--<Air>1.000000</Air>
--<Freeze>0.983871</Freeze>
--<Chaos>0.886684</Chaos>
--<Notes>335.000000</Notes>
--<TapsAndHolds>319</TapsAndHolds>
-+<Stream>0.899110</Stream>
-+<Voltage>0.329152</Voltage>
-+<Air>0.875000</Air>
-+<Freeze>1.000000</Freeze>
-+<Chaos>0.908094</Chaos>
-+<Notes>334.000000</Notes>
-+<TapsAndHolds>320</TapsAndHolds>
- <Jumps>16</Jumps>
--<Holds>61</Holds>
-+<Holds>62</Holds>
+-<Stream>0.804979</Stream>
+-<Voltage>0.419655</Voltage>
+-<Air>0.965517</Air>
+-<Freeze>0.989583</Freeze>
+-<Chaos>0.777413</Chaos>
+-<Notes>467.000000</Notes>
++<Stream>0.811203</Stream>
++<Voltage>0.355175</Voltage>
++<Air>0.724138</Air>
++<Freeze>0.958333</Freeze>
++<Chaos>0.783242</Chaos>
++<Notes>464.000000</Notes>
+ <TapsAndHolds>438</TapsAndHolds>
+-<Jumps>29</Jumps>
+-<Holds>95</Holds>
++<Jumps>27</Jumps>
++<Holds>92</Holds>
  <Mines>0</Mines>
  <Hands>0</Hands>
  <Rolls>0</Rolls>
-@@ -24497,6 +24497,63 @@
- </Steps>
- </Song>
- <Song Dir='Songs/Everlasting Memories/Da Dip/'>
-+<Steps Difficulty='Medium' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier09</HighGrade>
-+<HighScore>
-+<Name>KYLE</Name>
-+<Grade>Tier09</Grade>
-+<Score>90</Score>
-+<PercentDP>0.839300</PercentDP>
-+<SurviveSeconds>135.849091</SurviveSeconds>
-+<MaxCombo>135</MaxCombo>
+@@ -2365,8 +2365,8 @@
+ <Song Dir='Songs/80s Greatest Hits Volume 1/Love Is A Battlefield/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>2</NumTimesPlayed>
+-<LastPlayed>2025-10-06</LastPlayed>
++<NumTimesPlayed>3</NumTimesPlayed>
++<LastPlayed>2026-12-07</LastPlayed>
+ <HighGrade>Tier06</HighGrade>
+ <HighScore>
+ <Name>KYLE</Name>
+@@ -2420,6 +2420,56 @@
+ </HighScore>
+ <HighScore>
+ <Name>KYLE</Name>
++<Grade>Tier07</Grade>
++<Score>105</Score>
++<PercentDP>0.903800</PercentDP>
++<SurviveSeconds>119.812325</SurviveSeconds>
++<MaxCombo>200</MaxCombo>
 +<StageAward></StageAward>
 +<PeakComboAward></PeakComboAward>
 +<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
-+<DateTime>2026-12-06 12:11:01</DateTime>
++<DateTime>2026-12-07 15:44:55</DateTime>
 +<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
 +<MachineGuid>403d15c592378cca</MachineGuid>
 +<ProductID>1</ProductID>
@@ -4655,29 +4498,29 @@ index 13bee85..6403be9 100644
 +<HitMine>0</HitMine>
 +<AvoidMine>0</AvoidMine>
 +<CheckpointMiss>0</CheckpointMiss>
-+<Miss>6</Miss>
-+<W5>4</W5>
-+<W4>6</W4>
-+<W3>46</W3>
-+<W2>110</W2>
-+<W1>351</W1>
++<Miss>0</Miss>
++<W5>1</W5>
++<W4>3</W4>
++<W3>40</W3>
++<W2>90</W2>
++<W1>317</W1>
 +<CheckpointHit>0</CheckpointHit>
 +</TapNoteScores>
 +<HoldNoteScores>
 +<LetGo>0</LetGo>
-+<Held>5</Held>
++<Held>40</Held>
 +<MissedHold>0</MissedHold>
 +</HoldNoteScores>
 +<RadarValues>
-+<Stream>0.881679</Stream>
-+<Voltage>0.257414</Voltage>
++<Stream>0.902655</Stream>
++<Voltage>0.419766</Voltage>
 +<Air>1.000000</Air>
 +<Freeze>1.000000</Freeze>
-+<Chaos>0.839394</Chaos>
-+<Notes>514.000000</Notes>
-+<TapsAndHolds>513</TapsAndHolds>
++<Chaos>0.903870</Chaos>
++<Notes>451.000000</Notes>
++<TapsAndHolds>450</TapsAndHolds>
 +<Jumps>1</Jumps>
-+<Holds>5</Holds>
++<Holds>40</Holds>
 +<Mines>0</Mines>
 +<Hands>0</Hands>
 +<Rolls>0</Rolls>
@@ -4687,132 +4530,27 @@ index 13bee85..6403be9 100644
 +<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
 +<Disqualified>0</Disqualified>
 +</HighScore>
-+</HighScoreList>
-+</Steps>
- <Steps Difficulty='Hard' StepsType='dance-single'>
- <HighScoreList>
- <NumTimesPlayed>4</NumTimesPlayed>
-@@ -24625,8 +24682,8 @@
- <Song Dir='Songs/Everlasting Memories/Kernkraft 400/'>
- <Steps Difficulty='Medium' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>2</NumTimesPlayed>
--<LastPlayed>2025-08-22</LastPlayed>
-+<NumTimesPlayed>3</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- <HighGrade>Tier10</HighGrade>
- <HighScore>
- <Name>KYLE</Name>
-@@ -24678,6 +24735,56 @@
- <LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
- <Disqualified>0</Disqualified>
- </HighScore>
 +<HighScore>
 +<Name>KYLE</Name>
-+<Grade>Tier13</Grade>
-+<Score>55</Score>
-+<PercentDP>0.717800</PercentDP>
-+<SurviveSeconds>107.607536</SurviveSeconds>
-+<MaxCombo>82</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
-+<DateTime>2026-12-06 12:13:26</DateTime>
-+<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>8</Miss>
-+<W5>13</W5>
-+<W4>17</W4>
-+<W3>69</W3>
-+<W2>118</W2>
-+<W1>194</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>1</LetGo>
-+<Held>77</Held>
-+<MissedHold>2</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.744630</Stream>
-+<Voltage>0.225493</Voltage>
-+<Air>0.000000</Air>
-+<Freeze>0.962500</Freeze>
-+<Chaos>0.717836</Chaos>
-+<Notes>398.000000</Notes>
-+<TapsAndHolds>398</TapsAndHolds>
-+<Jumps>0</Jumps>
-+<Holds>77</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>36</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
- </HighScoreList>
- </Steps>
+ <Grade>Tier11</Grade>
+ <Score>69</Score>
+ <PercentDP>0.776700</PercentDP>
+@@ -3417,8 +3467,8 @@
+ <Song Dir='Songs/80s Greatest Hits Volume 1/Take On Me/'>
  <Steps Difficulty='Hard' StepsType='dance-single'>
-@@ -24693,6 +24800,14 @@
- </HighScoreList>
- </Steps>
- </Song>
-+<Song Dir='Songs/Everlasting Memories/Phonkcorn/'>
-+<Steps Difficulty='Challenge' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+</HighScoreList>
-+</Steps>
-+</Song>
- <Song Dir='Songs/Everlasting Memories/Sweet Dreams/'>
- <Steps Difficulty='Medium' StepsType='dance-single'>
  <HighScoreList>
-@@ -38040,8 +38155,8 @@
- </Steps>
- <Steps Difficulty='Challenge' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>10</NumTimesPlayed>
--<LastPlayed>2026-08-21</LastPlayed>
-+<NumTimesPlayed>11</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
+-<NumTimesPlayed>3</NumTimesPlayed>
+-<LastPlayed>2026-06-08</LastPlayed>
++<NumTimesPlayed>4</NumTimesPlayed>
++<LastPlayed>2026-12-07</LastPlayed>
  <HighGrade>Tier08</HighGrade>
  <HighScore>
  <Name>KYLE</Name>
-@@ -45403,8 +45518,8 @@
- <Song Dir='Songs/Misc. Collected/Jealous (I Ain&apos;t With It)/'>
- <Steps Difficulty='Hard' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>9</NumTimesPlayed>
--<LastPlayed>2026-06-22</LastPlayed>
-+<NumTimesPlayed>10</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- <HighGrade>Tier06</HighGrade>
- <HighScore>
- <Name>KYLE</Name>
-@@ -70593,8 +70708,8 @@
- <Song Dir='Songs/jAAAmes Originals/Dance, Dance/'>
- <Steps Difficulty='Hard' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>1</NumTimesPlayed>
--<LastPlayed>2026-12-04</LastPlayed>
-+<NumTimesPlayed>2</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- </HighScoreList>
- </Steps>
- <Steps Difficulty='Challenge' StepsType='dance-single'>
-@@ -70938,5 +71053,6 @@
- <CaloriesBurned Date='2026-08-14'>1041.044067</CaloriesBurned>
+@@ -71054,5 +71104,6 @@
  <CaloriesBurned Date='2026-08-21'>1059.333374</CaloriesBurned>
  <CaloriesBurned Date='2026-12-04'>501.043610</CaloriesBurned>
-+<CaloriesBurned Date='2026-12-06'>586.502380</CaloriesBurned>
+ <CaloriesBurned Date='2026-12-06'>586.502380</CaloriesBurned>
++<CaloriesBurned Date='2026-12-07'>267.895935</CaloriesBurned>
  </CalorieData>
  </Stats>
 ```
@@ -4823,916 +4561,15 @@ Per-profile save data.
 
 ```diff
 diff --git a/ITGMania/SaveAppData/LocalProfiles/00000002/Type.ini b/ITGMania/SaveAppData/LocalProfiles/00000002/Type.ini
-index d4afda4..83575f0 100644
+index 83575f0..b7465b0 100644
 --- a/ITGMania/SaveAppData/LocalProfiles/00000002/Type.ini
 +++ b/ITGMania/SaveAppData/LocalProfiles/00000002/Type.ini
 @@ -1,6 +1,6 @@
  [ListPosition]
  CreationTime=2026-07-02 20:50:45
--LastPlayedDate=2026-12-04 14:45:27
-+LastPlayedDate=2026-12-06 12:57:23
+-LastPlayedDate=2026-12-06 12:57:23
++LastPlayedDate=2026-12-07 15:45:10
  Priority=2
- Type=Normal
- 
-```
-
-### ITGMania/SaveAppData/LocalProfiles/00000006/Simply Love UserPrefs.ini
-
-Per-profile save data.
-
-```diff
-diff --git a/ITGMania/SaveAppData/LocalProfiles/00000006/Simply Love UserPrefs.ini b/ITGMania/SaveAppData/LocalProfiles/00000006/Simply Love UserPrefs.ini
-index 5a95b68..8dd44ad 100644
---- a/ITGMania/SaveAppData/LocalProfiles/00000006/Simply Love UserPrefs.ini	
-+++ b/ITGMania/SaveAppData/LocalProfiles/00000006/Simply Love UserPrefs.ini	
-@@ -2,7 +2,6 @@
- ActionOnMissedTarget=Nothing
- BackgroundFilter=Off
- ColumnCues=false
--ColumnFlashOnMiss=false
- ComboFont=Wendy
- DataVisualizations=None
- DisplayScorebox=true
-@@ -10,6 +9,12 @@ ErrorBar=None
- ErrorBarMultiTick=false
- ErrorBarTrim=Off
- ErrorBarUp=false
-+FlashDecent=false
-+FlashExcellent=false
-+FlashFantastic=false
-+FlashGreat=false
-+FlashMiss=false
-+FlashWayOff=false
- HideCombo=false
- HideComboExplosions=false
- HideDanger=false
-```
-
-### ITGMania/SaveAppData/LocalProfiles/00000006/Stats.xml
-
-Per-profile stats and score history.
-
-```diff
-diff --git a/ITGMania/SaveAppData/LocalProfiles/00000006/Stats.xml b/ITGMania/SaveAppData/LocalProfiles/00000006/Stats.xml
-index daf152b..4f7a0ec 100644
---- a/ITGMania/SaveAppData/LocalProfiles/00000006/Stats.xml
-+++ b/ITGMania/SaveAppData/LocalProfiles/00000006/Stats.xml
-@@ -16,25 +16,25 @@
- <LastDifficulty>Easy</LastDifficulty>
- <LastCourseDifficulty>Medium</LastCourseDifficulty>
- <LastStepsType>dance-single</LastStepsType>
--<Song Dir='Songs/Misc. Collected/New Rules/'/>
-+<Song Dir='Songs/Eliza&apos;s Favorites/One Kiss/'/>
- <Course/>
--<CurrentCombo>7</CurrentCombo>
-+<CurrentCombo>4</CurrentCombo>
- <TotalSessions>0</TotalSessions>
--<TotalSessionSeconds>173442</TotalSessionSeconds>
--<TotalGameplaySeconds>70217</TotalGameplaySeconds>
--<TotalCaloriesBurned>8740.694336</TotalCaloriesBurned>
-+<TotalSessionSeconds>175670</TotalSessionSeconds>
-+<TotalGameplaySeconds>71768</TotalGameplaySeconds>
-+<TotalCaloriesBurned>8907.248047</TotalCaloriesBurned>
- <GoalType>0</GoalType>
- <GoalCalories>0</GoalCalories>
- <GoalSeconds>0</GoalSeconds>
- <LastPlayedMachineGuid>403d15c592378cca</LastPlayedMachineGuid>
--<LastPlayedDate>2026-07-15</LastPlayedDate>
--<TotalDancePoints>133231</TotalDancePoints>
-+<LastPlayedDate>2026-12-06</LastPlayedDate>
-+<TotalDancePoints>138366</TotalDancePoints>
- <NumExtraStagesPassed>0</NumExtraStagesPassed>
- <NumExtraStagesFailed>0</NumExtraStagesFailed>
- <NumToasties>0</NumToasties>
--<TotalTapsAndHolds>70102</TotalTapsAndHolds>
--<TotalJumps>4340</TotalJumps>
--<TotalHolds>5246</TotalHolds>
-+<TotalTapsAndHolds>71694</TotalTapsAndHolds>
-+<TotalJumps>4417</TotalJumps>
-+<TotalHolds>5357</TotalHolds>
- <TotalRolls>157</TotalRolls>
- <TotalMines>2</TotalMines>
- <TotalHands>0</TotalHands>
-@@ -44,40 +44,40 @@
- </DefaultModifiers>
- <Unlocks/>
- <NumSongsPlayedByPlayMode>
--<Regular>548</Regular>
-+<Regular>560</Regular>
- </NumSongsPlayedByPlayMode>
- <NumSongsPlayedByStyle>
--<Style Game='dance' Style='single'>548</Style>
-+<Style Game='dance' Style='single'>560</Style>
- </NumSongsPlayedByStyle>
- <NumSongsPlayedByDifficulty>
--<Beginner>195</Beginner>
--<Easy>290</Easy>
-+<Beginner>198</Beginner>
-+<Easy>299</Easy>
- <Medium>59</Medium>
- <Hard>4</Hard>
- </NumSongsPlayedByDifficulty>
- <NumSongsPlayedByMeter>
- <Meter1>123</Meter1>
--<Meter2>83</Meter2>
--<Meter3>155</Meter3>
--<Meter4>84</Meter4>
-+<Meter2>87</Meter2>
-+<Meter3>158</Meter3>
-+<Meter4>89</Meter4>
- <Meter5>68</Meter5>
- <Meter6>31</Meter6>
- <Meter7>3</Meter7>
- <Meter8>1</Meter8>
- </NumSongsPlayedByMeter>
--<NumTotalSongsPlayed>548</NumTotalSongsPlayed>
-+<NumTotalSongsPlayed>560</NumTotalSongsPlayed>
- <NumStagesPassedByPlayMode>
--<Regular>267</Regular>
-+<Regular>276</Regular>
- </NumStagesPassedByPlayMode>
- <NumStagesPassedByGrade>
- <Tier10>3</Tier10>
--<Tier11>7</Tier11>
--<Tier12>19</Tier12>
-+<Tier11>8</Tier11>
-+<Tier12>21</Tier12>
- <Tier13>35</Tier13>
- <Tier14>30</Tier14>
--<Tier15>42</Tier15>
--<Tier16>32</Tier16>
--<Tier17>99</Tier17>
-+<Tier15>45</Tier15>
-+<Tier16>34</Tier16>
-+<Tier17>100</Tier17>
- </NumStagesPassedByGrade>
- <UserTable></UserTable>
- </GeneralData>
-@@ -11729,6 +11729,596 @@
- </HighScoreList>
- </Steps>
- </Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Bad Blood/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier12</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier12</Grade>
-+<Score>16</Score>
-+<PercentDP>0.732800</PercentDP>
-+<SurviveSeconds>141.578201</SurviveSeconds>
-+<MaxCombo>59</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 12:39:33</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>0</Miss>
-+<W5>0</W5>
-+<W4>5</W4>
-+<W3>39</W3>
-+<W2>34</W2>
-+<W1>55</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>3</LetGo>
-+<Held>7</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.651613</Stream>
-+<Voltage>0.315277</Voltage>
-+<Air>0.590909</Air>
-+<Freeze>0.700000</Freeze>
-+<Chaos>0.732867</Chaos>
-+<Notes>155.000000</Notes>
-+<TapsAndHolds>133</TapsAndHolds>
-+<Jumps>22</Jumps>
-+<Holds>7</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Better Than Revenge/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Failed</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Failed</Grade>
-+<Score>18</Score>
-+<PercentDP>0.424400</PercentDP>
-+<SurviveSeconds>138.678696</SurviveSeconds>
-+<MaxCombo>61</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 12:42:48</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>15</Miss>
-+<W5>7</W5>
-+<W4>11</W4>
-+<W3>86</W3>
-+<W2>72</W2>
-+<W1>57</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>12</Held>
-+<MissedHold>2</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.526923</Stream>
-+<Voltage>0.230025</Voltage>
-+<Air>0.750000</Air>
-+<Freeze>0.857143</Freeze>
-+<Chaos>0.424427</Chaos>
-+<Notes>238.000000</Notes>
-+<TapsAndHolds>226</TapsAndHolds>
-+<Jumps>12</Jumps>
-+<Holds>12</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Break My Heart/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier15</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier15</Grade>
-+<Score>18</Score>
-+<PercentDP>0.612100</PercentDP>
-+<SurviveSeconds>149.433228</SurviveSeconds>
-+<MaxCombo>36</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 12:45:50</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>6</Miss>
-+<W5>2</W5>
-+<W4>4</W4>
-+<W3>55</W3>
-+<W2>40</W2>
-+<W1>48</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>5</LetGo>
-+<Held>36</Held>
-+<MissedHold>2</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.588957</Stream>
-+<Voltage>0.178479</Voltage>
-+<Air>0.750000</Air>
-+<Freeze>0.837209</Freeze>
-+<Chaos>0.612121</Chaos>
-+<Notes>155.000000</Notes>
-+<TapsAndHolds>147</TapsAndHolds>
-+<Jumps>8</Jumps>
-+<Holds>36</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Cold Heart (PNAU Remix)/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Failed</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Failed</Grade>
-+<Score>24</Score>
-+<PercentDP>0.436700</PercentDP>
-+<SurviveSeconds>122.677261</SurviveSeconds>
-+<MaxCombo>29</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:00:33</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>10</Miss>
-+<W5>7</W5>
-+<W4>9</W4>
-+<W3>58</W3>
-+<W2>40</W2>
-+<W1>65</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>4</LetGo>
-+<Held>14</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.559586</Stream>
-+<Voltage>0.169469</Voltage>
-+<Air>0.500000</Air>
-+<Freeze>0.777778</Freeze>
-+<Chaos>0.436715</Chaos>
-+<Notes>176.000000</Notes>
-+<TapsAndHolds>172</TapsAndHolds>
-+<Jumps>3</Jumps>
-+<Holds>14</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Hallucinate/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>2</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier12</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier12</Grade>
-+<Score>21</Score>
-+<PercentDP>0.741700</PercentDP>
-+<SurviveSeconds>113.258530</SurviveSeconds>
-+<MaxCombo>30</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:03:55</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>1</Miss>
-+<W5>0</W5>
-+<W4>4</W4>
-+<W3>24</W3>
-+<W2>19</W2>
-+<W1>41</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>1</LetGo>
-+<Held>13</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.680851</Stream>
-+<Voltage>0.260343</Voltage>
-+<Air>0.600000</Air>
-+<Freeze>0.928571</Freeze>
-+<Chaos>0.741748</Chaos>
-+<Notes>93.000000</Notes>
-+<TapsAndHolds>89</TapsAndHolds>
-+<Jumps>5</Jumps>
-+<Holds>13</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/JOYRIDE/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier16</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier16</Grade>
-+<Score>15</Score>
-+<PercentDP>0.585400</PercentDP>
-+<SurviveSeconds>152.076920</SurviveSeconds>
-+<MaxCombo>26</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:06:55</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>4</Miss>
-+<W5>4</W5>
-+<W4>4</W4>
-+<W3>39</W3>
-+<W2>35</W2>
-+<W1>51</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>0</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.627737</Stream>
-+<Voltage>0.183740</Voltage>
-+<Air>0.000000</Air>
-+<Freeze>0.000000</Freeze>
-+<Chaos>0.585401</Chaos>
-+<Notes>129.000000</Notes>
-+<TapsAndHolds>129</TapsAndHolds>
-+<Jumps>0</Jumps>
-+<Holds>0</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Look What You Made Me Do/'>
-+<Steps Difficulty='Beginner' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier15</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier15</Grade>
-+<Score>8</Score>
-+<PercentDP>0.622200</PercentDP>
-+<SurviveSeconds>108.222824</SurviveSeconds>
-+<MaxCombo>17</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:09:43</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>1</Miss>
-+<W5>1</W5>
-+<W4>0</W4>
-+<W3>16</W3>
-+<W2>11</W2>
-+<W1>15</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>2</LetGo>
-+<Held>7</Held>
-+<MissedHold>1</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.586957</Stream>
-+<Voltage>0.322998</Voltage>
-+<Air>0.500000</Air>
-+<Freeze>0.700000</Freeze>
-+<Chaos>0.622222</Chaos>
-+<Notes>44.000000</Notes>
-+<TapsAndHolds>42</TapsAndHolds>
-+<Jumps>2</Jumps>
-+<Holds>7</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Me Too/'>
-+<Steps Difficulty='Beginner' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier11</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier11</Grade>
-+<Score>21</Score>
-+<PercentDP>0.760000</PercentDP>
-+<SurviveSeconds>123.326881</SurviveSeconds>
-+<MaxCombo>61</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:12:29</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>2</Miss>
-+<W5>0</W5>
-+<W4>1</W4>
-+<W3>30</W3>
-+<W2>39</W2>
-+<W1>68</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>0</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.753333</Stream>
-+<Voltage>0.392021</Voltage>
-+<Air>0.500000</Air>
-+<Freeze>0.000000</Freeze>
-+<Chaos>0.760000</Chaos>
-+<Notes>148.000000</Notes>
-+<TapsAndHolds>138</TapsAndHolds>
-+<Jumps>9</Jumps>
-+<Holds>0</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Me/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier16</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier16</Grade>
-+<Score>30</Score>
-+<PercentDP>0.577000</PercentDP>
-+<SurviveSeconds>133.730179</SurviveSeconds>
-+<MaxCombo>32</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:15:24</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>10</Miss>
-+<W5>2</W5>
-+<W4>8</W4>
-+<W3>57</W3>
-+<W2>53</W2>
-+<W1>83</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>1</LetGo>
-+<Held>4</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.641860</Stream>
-+<Voltage>0.109404</Voltage>
-+<Air>1.000000</Air>
-+<Freeze>0.800000</Freeze>
-+<Chaos>0.577064</Chaos>
-+<Notes>203.000000</Notes>
-+<TapsAndHolds>201</TapsAndHolds>
-+<Jumps>2</Jumps>
-+<Holds>4</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/One Kiss/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier17</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier17</Grade>
-+<Score>13</Score>
-+<PercentDP>0.537900</PercentDP>
-+<SurviveSeconds>127.050560</SurviveSeconds>
-+<MaxCombo>32</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:18:25</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>5</Miss>
-+<W5>2</W5>
-+<W4>5</W4>
-+<W3>34</W3>
-+<W2>24</W2>
-+<W1>33</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>2</LetGo>
-+<Held>11</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.547170</Stream>
-+<Voltage>0.245315</Voltage>
-+<Air>0.333333</Air>
-+<Freeze>0.846154</Freeze>
-+<Chaos>0.537931</Chaos>
-+<Notes>99.000000</Notes>
-+<TapsAndHolds>97</TapsAndHolds>
-+<Jumps>3</Jumps>
-+<Holds>11</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
- <Song Dir='Songs/Floor Filler/DANCING WITH OUR HANDS TIED/'>
- <Steps Difficulty='Medium' StepsType='dance-single'>
- <HighScoreList>
-@@ -24915,8 +25505,8 @@
- </Steps>
- <Steps Difficulty='Easy' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>5</NumTimesPlayed>
--<LastPlayed>2026-07-15</LastPlayed>
-+<NumTimesPlayed>6</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- <HighGrade>Tier11</HighGrade>
- <HighScore>
- <Name>LIZY</Name>
-@@ -25021,14 +25611,14 @@
- <HighScore>
- <Name></Name>
- <Grade>Tier15</Grade>
--<Score>3</Score>
--<PercentDP>0.600000</PercentDP>
--<SurviveSeconds>96.563927</SurviveSeconds>
--<MaxCombo>26</MaxCombo>
-+<Score>13</Score>
-+<PercentDP>0.621300</PercentDP>
-+<SurviveSeconds>97.890663</SurviveSeconds>
-+<MaxCombo>34</MaxCombo>
- <StageAward></StageAward>
- <PeakComboAward></PeakComboAward>
--<Modifiers>NoHideLights, C310, FailImmediateContinue, Overhead</Modifiers>
--<DateTime>2025-05-18 12:29:14</DateTime>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 12:22:08</DateTime>
- <PlayerGuid>2dde4d6e8737681e</PlayerGuid>
- <MachineGuid>403d15c592378cca</MachineGuid>
- <ProductID>1</ProductID>
-@@ -25036,29 +25626,29 @@
- <HitMine>0</HitMine>
- <AvoidMine>0</AvoidMine>
- <CheckpointMiss>0</CheckpointMiss>
--<Miss>1</Miss>
--<W5>0</W5>
--<W4>6</W4>
--<W3>43</W3>
--<W2>25</W2>
--<W1>24</W1>
-+<Miss>3</Miss>
-+<W5>4</W5>
-+<W4>1</W4>
-+<W3>20</W3>
-+<W2>35</W2>
-+<W1>36</W1>
- <CheckpointHit>0</CheckpointHit>
- </TapNoteScores>
- <HoldNoteScores>
--<LetGo>1</LetGo>
--<Held>3</Held>
-+<LetGo>0</LetGo>
-+<Held>4</Held>
- <MissedHold>0</MissedHold>
- </HoldNoteScores>
- <RadarValues>
--<Stream>0.509615</Stream>
--<Voltage>0.243619</Voltage>
--<Air>0.800000</Air>
--<Freeze>0.750000</Freeze>
--<Chaos>0.600000</Chaos>
--<Notes>103.000000</Notes>
--<TapsAndHolds>98</TapsAndHolds>
-+<Stream>0.711538</Stream>
-+<Voltage>0.340894</Voltage>
-+<Air>0.600000</Air>
-+<Freeze>1.000000</Freeze>
-+<Chaos>0.621359</Chaos>
-+<Notes>97.000000</Notes>
-+<TapsAndHolds>92</TapsAndHolds>
- <Jumps>5</Jumps>
--<Holds>3</Holds>
-+<Holds>4</Holds>
- <Mines>0</Mines>
- <Hands>0</Hands>
- <Rolls>0</Rolls>
-@@ -25130,6 +25720,65 @@
- </HighScoreList>
- </Steps>
- </Song>
-+<Song Dir='Songs/Misc. Collected/Physical/'>
-+<Steps Difficulty='Beginner' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Failed</HighGrade>
-+<HighScore>
-+<Name></Name>
-+<Grade>Failed</Grade>
-+<Score>18</Score>
-+<PercentDP>0.339500</PercentDP>
-+<SurviveSeconds>97.422646</SurviveSeconds>
-+<MaxCombo>40</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 12:25:42</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>14</Miss>
-+<W5>6</W5>
-+<W4>7</W4>
-+<W3>43</W3>
-+<W2>33</W2>
-+<W1>43</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>3</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.532895</Stream>
-+<Voltage>0.251327</Voltage>
-+<Air>0.833333</Air>
-+<Freeze>1.000000</Freeze>
-+<Chaos>0.339597</Chaos>
-+<Notes>132.000000</Notes>
-+<TapsAndHolds>126</TapsAndHolds>
-+<Jumps>6</Jumps>
-+<Holds>3</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
- <Song Dir='Songs/Misc. Collected/Picture to Burn/'>
- <Steps Difficulty='Easy' StepsType='dance-single'>
- <HighScoreList>
-@@ -26741,5 +27390,6 @@
- <CaloriesBurned Date='2026-06-12'>6.676592</CaloriesBurned>
- <CaloriesBurned Date='2026-07-02'>83.049225</CaloriesBurned>
- <CaloriesBurned Date='2026-07-15'>89.167206</CaloriesBurned>
-+<CaloriesBurned Date='2026-12-06'>166.553436</CaloriesBurned>
- </CalorieData>
- </Stats>
-```
-
-### ITGMania/SaveAppData/LocalProfiles/00000006/Type.ini
-
-Per-profile save data.
-
-```diff
-diff --git a/ITGMania/SaveAppData/LocalProfiles/00000006/Type.ini b/ITGMania/SaveAppData/LocalProfiles/00000006/Type.ini
-index ef0ff80..0b80c77 100644
---- a/ITGMania/SaveAppData/LocalProfiles/00000006/Type.ini
-+++ b/ITGMania/SaveAppData/LocalProfiles/00000006/Type.ini
-@@ -1,5 +1,6 @@
- [ListPosition]
--LastPlayedDate=2026-07-15 17:13:38
-+CreationTime=2026-07-15 17:13:38
-+LastPlayedDate=2026-12-06 13:28:16
- Priority=6
  Type=Normal
  
 ```
@@ -5743,883 +4580,138 @@ Machine-level profile and stats.
 
 ```diff
 diff --git a/ITGMania/SaveAppData/MachineProfile/Stats.xml b/ITGMania/SaveAppData/MachineProfile/Stats.xml
-index bf5f5f3..5f327c1 100644
+index 5f327c1..c951e70 100644
 --- a/ITGMania/SaveAppData/MachineProfile/Stats.xml
 +++ b/ITGMania/SaveAppData/MachineProfile/Stats.xml
-@@ -18,52 +18,52 @@
+@@ -18,22 +18,22 @@
  <Song Dir=''/>
  <Course/>
  <CurrentCombo>0</CurrentCombo>
--<TotalSessions>2832</TotalSessions>
--<TotalSessionSeconds>1180125</TotalSessionSeconds>
--<TotalGameplaySeconds>582764</TotalGameplaySeconds>
--<TotalCaloriesBurned>213150.750000</TotalCaloriesBurned>
-+<TotalSessions>2857</TotalSessions>
-+<TotalSessionSeconds>1183892</TotalSessionSeconds>
-+<TotalGameplaySeconds>585252</TotalGameplaySeconds>
-+<TotalCaloriesBurned>213903.828125</TotalCaloriesBurned>
+-<TotalSessions>2857</TotalSessions>
+-<TotalSessionSeconds>1183892</TotalSessionSeconds>
+-<TotalGameplaySeconds>585252</TotalGameplaySeconds>
+-<TotalCaloriesBurned>213903.828125</TotalCaloriesBurned>
++<TotalSessions>2865</TotalSessions>
++<TotalSessionSeconds>1184410</TotalSessionSeconds>
++<TotalGameplaySeconds>585637</TotalGameplaySeconds>
++<TotalCaloriesBurned>214171.734375</TotalCaloriesBurned>
  <GoalType>0</GoalType>
  <GoalCalories>0</GoalCalories>
  <GoalSeconds>0</GoalSeconds>
  <LastPlayedMachineGuid>403d15c592378cca</LastPlayedMachineGuid>
--<LastPlayedDate>2026-12-04</LastPlayedDate>
--<TotalDancePoints>8310365</TotalDancePoints>
-+<LastPlayedDate>2026-12-06</LastPlayedDate>
-+<TotalDancePoints>8330046</TotalDancePoints>
+-<LastPlayedDate>2026-12-06</LastPlayedDate>
+-<TotalDancePoints>8330046</TotalDancePoints>
++<LastPlayedDate>2026-12-07</LastPlayedDate>
++<TotalDancePoints>8336657</TotalDancePoints>
  <NumExtraStagesPassed>0</NumExtraStagesPassed>
  <NumExtraStagesFailed>0</NumExtraStagesFailed>
  <NumToasties>880</NumToasties>
--<TotalTapsAndHolds>1799496</TotalTapsAndHolds>
--<TotalJumps>110048</TotalJumps>
--<TotalHolds>176678</TotalHolds>
-+<TotalTapsAndHolds>1804292</TotalTapsAndHolds>
-+<TotalJumps>110259</TotalJumps>
-+<TotalHolds>177061</TotalHolds>
+-<TotalTapsAndHolds>1804292</TotalTapsAndHolds>
+-<TotalJumps>110259</TotalJumps>
+-<TotalHolds>177061</TotalHolds>
++<TotalTapsAndHolds>1805669</TotalTapsAndHolds>
++<TotalJumps>110295</TotalJumps>
++<TotalHolds>177232</TotalHolds>
  <TotalRolls>7345</TotalRolls>
--<TotalMines>70061</TotalMines>
-+<TotalMines>70062</TotalMines>
+ <TotalMines>70062</TotalMines>
  <TotalHands>3466</TotalHands>
- <TotalLifts>0</TotalLifts>
+@@ -41,16 +41,16 @@
  <DefaultModifiers/>
  <Unlocks/>
  <NumSongsPlayedByPlayMode>
--<Regular>4301</Regular>
-+<Regular>4320</Regular>
+-<Regular>4320</Regular>
++<Regular>4323</Regular>
  </NumSongsPlayedByPlayMode>
  <NumSongsPlayedByStyle>
--<Style Game='dance' Style='single'>2706</Style>
-+<Style Game='dance' Style='single'>2725</Style>
+-<Style Game='dance' Style='single'>2725</Style>
++<Style Game='dance' Style='single'>2728</Style>
  </NumSongsPlayedByStyle>
  <NumSongsPlayedByDifficulty>
--<Beginner>359</Beginner>
--<Easy>698</Easy>
--<Medium>751</Medium>
--<Hard>1245</Hard>
--<Challenge>1242</Challenge>
-+<Beginner>362</Beginner>
-+<Easy>707</Easy>
-+<Medium>753</Medium>
-+<Hard>1249</Hard>
-+<Challenge>1243</Challenge>
+ <Beginner>362</Beginner>
+ <Easy>707</Easy>
+ <Medium>753</Medium>
+-<Hard>1249</Hard>
++<Hard>1252</Hard>
+ <Challenge>1243</Challenge>
  <Edit>6</Edit>
  </NumSongsPlayedByDifficulty>
- <NumSongsPlayedByMeter>
- <Meter1>213</Meter1>
--<Meter2>143</Meter2>
--<Meter3>291</Meter3>
--<Meter4>178</Meter4>
-+<Meter2>147</Meter2>
-+<Meter3>294</Meter3>
-+<Meter4>183</Meter4>
+@@ -62,7 +62,7 @@
  <Meter5>191</Meter5>
  <Meter6>327</Meter6>
--<Meter7>480</Meter7>
--<Meter8>578</Meter8>
--<Meter9>939</Meter9>
-+<Meter7>481</Meter7>
-+<Meter8>581</Meter8>
-+<Meter9>942</Meter9>
+ <Meter7>481</Meter7>
+-<Meter8>581</Meter8>
++<Meter8>584</Meter8>
+ <Meter9>942</Meter9>
  <Meter10>476</Meter10>
  <Meter11>219</Meter11>
- <Meter12>148</Meter12>
 @@ -71,9 +71,9 @@
  <Meter14>22</Meter14>
  <Meter15>1</Meter15>
  </NumSongsPlayedByMeter>
--<NumTotalSongsPlayed>4301</NumTotalSongsPlayed>
-+<NumTotalSongsPlayed>4320</NumTotalSongsPlayed>
+-<NumTotalSongsPlayed>4320</NumTotalSongsPlayed>
++<NumTotalSongsPlayed>4323</NumTotalSongsPlayed>
  <NumStagesPassedByPlayMode>
--<Regular>3537</Regular>
-+<Regular>3553</Regular>
+-<Regular>3553</Regular>
++<Regular>3556</Regular>
  </NumStagesPassedByPlayMode>
  <NumStagesPassedByGrade>
  <Tier01>2</Tier01>
-@@ -82,17 +82,17 @@
+@@ -82,11 +82,11 @@
  <Tier04>312</Tier04>
  <Tier05>191</Tier05>
  <Tier06>200</Tier06>
--<Tier07>323</Tier07>
--<Tier08>326</Tier08>
--<Tier09>313</Tier09>
--<Tier10>262</Tier10>
--<Tier11>307</Tier11>
--<Tier12>273</Tier12>
--<Tier13>202</Tier13>
--<Tier14>120</Tier14>
--<Tier15>109</Tier15>
--<Tier16>76</Tier16>
--<Tier17>207</Tier17>
-+<Tier07>325</Tier07>
-+<Tier08>327</Tier08>
-+<Tier09>314</Tier09>
-+<Tier10>263</Tier10>
-+<Tier11>308</Tier11>
-+<Tier12>275</Tier12>
-+<Tier13>203</Tier13>
-+<Tier14>121</Tier14>
-+<Tier15>112</Tier15>
-+<Tier16>78</Tier16>
-+<Tier17>208</Tier17>
- </NumStagesPassedByGrade>
- </GeneralData>
- <SongScores>
-@@ -4609,8 +4609,8 @@
- <Song Dir='Songs/80s Greatest Hits Volume 1/Kickstart My Heart/'>
- <Steps Difficulty='Hard' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>12</NumTimesPlayed>
--<LastPlayed>2026-04-26</LastPlayed>
-+<NumTimesPlayed>13</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- <HighGrade>Tier05</HighGrade>
- <HighScore>
- <Name>KYLE</Name>
-@@ -4855,8 +4855,8 @@
+-<Tier07>325</Tier07>
++<Tier07>326</Tier07>
+ <Tier08>327</Tier08>
+-<Tier09>314</Tier09>
++<Tier09>315</Tier09>
+ <Tier10>263</Tier10>
+-<Tier11>308</Tier11>
++<Tier11>309</Tier11>
+ <Tier12>275</Tier12>
+ <Tier13>203</Tier13>
+ <Tier14>121</Tier14>
+@@ -4550,8 +4550,8 @@
  </Steps>
  <Steps Difficulty='Hard' StepsType='dance-single'>
  <HighScoreList>
--<NumTimesPlayed>8</NumTimesPlayed>
--<LastPlayed>2026-06-27</LastPlayed>
-+<NumTimesPlayed>9</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- <HighGrade>Tier08</HighGrade>
+-<NumTimesPlayed>3</NumTimesPlayed>
+-<LastPlayed>2025-11-24</LastPlayed>
++<NumTimesPlayed>4</NumTimesPlayed>
++<LastPlayed>2026-12-07</LastPlayed>
+ <HighGrade>Tier07</HighGrade>
  <HighScore>
  <Name>KYLE</Name>
-@@ -5911,8 +5911,8 @@
- <Song Dir='Songs/80s Greatest Hits Volume 1/Word Up/'>
+@@ -4674,8 +4674,8 @@
+ <Song Dir='Songs/80s Greatest Hits Volume 1/Love Is A Battlefield/'>
  <Steps Difficulty='Hard' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>4</NumTimesPlayed>
--<LastPlayed>2026-06-27</LastPlayed>
-+<NumTimesPlayed>5</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- <HighGrade>Tier05</HighGrade>
- <HighScore>
- <Name>KYLE</Name>
-@@ -45783,6 +45783,494 @@
- </HighScoreList>
- </Steps>
- </Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Bad Blood/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier12</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier12</Grade>
-+<Score>16</Score>
-+<PercentDP>0.732800</PercentDP>
-+<SurviveSeconds>141.578201</SurviveSeconds>
-+<MaxCombo>59</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 12:39:33</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>0</Miss>
-+<W5>0</W5>
-+<W4>5</W4>
-+<W3>39</W3>
-+<W2>34</W2>
-+<W1>55</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>3</LetGo>
-+<Held>7</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.651613</Stream>
-+<Voltage>0.315277</Voltage>
-+<Air>0.590909</Air>
-+<Freeze>0.700000</Freeze>
-+<Chaos>0.732867</Chaos>
-+<Notes>155.000000</Notes>
-+<TapsAndHolds>133</TapsAndHolds>
-+<Jumps>22</Jumps>
-+<Holds>7</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Better Than Revenge/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Break My Heart/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier15</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier15</Grade>
-+<Score>18</Score>
-+<PercentDP>0.612100</PercentDP>
-+<SurviveSeconds>149.433228</SurviveSeconds>
-+<MaxCombo>36</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 12:45:50</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>6</Miss>
-+<W5>2</W5>
-+<W4>4</W4>
-+<W3>55</W3>
-+<W2>40</W2>
-+<W1>48</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>5</LetGo>
-+<Held>36</Held>
-+<MissedHold>2</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.588957</Stream>
-+<Voltage>0.178479</Voltage>
-+<Air>0.750000</Air>
-+<Freeze>0.837209</Freeze>
-+<Chaos>0.612121</Chaos>
-+<Notes>155.000000</Notes>
-+<TapsAndHolds>147</TapsAndHolds>
-+<Jumps>8</Jumps>
-+<Holds>36</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Cold Heart (PNAU Remix)/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Hallucinate/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>2</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier12</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier12</Grade>
-+<Score>21</Score>
-+<PercentDP>0.741700</PercentDP>
-+<SurviveSeconds>113.258530</SurviveSeconds>
-+<MaxCombo>30</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:03:55</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>1</Miss>
-+<W5>0</W5>
-+<W4>4</W4>
-+<W3>24</W3>
-+<W2>19</W2>
-+<W1>41</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>1</LetGo>
-+<Held>13</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.680851</Stream>
-+<Voltage>0.260343</Voltage>
-+<Air>0.600000</Air>
-+<Freeze>0.928571</Freeze>
-+<Chaos>0.741748</Chaos>
-+<Notes>93.000000</Notes>
-+<TapsAndHolds>89</TapsAndHolds>
-+<Jumps>5</Jumps>
-+<Holds>13</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/JOYRIDE/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier16</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier16</Grade>
-+<Score>15</Score>
-+<PercentDP>0.585400</PercentDP>
-+<SurviveSeconds>152.076920</SurviveSeconds>
-+<MaxCombo>26</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:06:55</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>4</Miss>
-+<W5>4</W5>
-+<W4>4</W4>
-+<W3>39</W3>
-+<W2>35</W2>
-+<W1>51</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>0</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.627737</Stream>
-+<Voltage>0.183740</Voltage>
-+<Air>0.000000</Air>
-+<Freeze>0.000000</Freeze>
-+<Chaos>0.585401</Chaos>
-+<Notes>129.000000</Notes>
-+<TapsAndHolds>129</TapsAndHolds>
-+<Jumps>0</Jumps>
-+<Holds>0</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Look What You Made Me Do/'>
-+<Steps Difficulty='Beginner' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier15</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier15</Grade>
-+<Score>8</Score>
-+<PercentDP>0.622200</PercentDP>
-+<SurviveSeconds>108.222824</SurviveSeconds>
-+<MaxCombo>17</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:09:43</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>1</Miss>
-+<W5>1</W5>
-+<W4>0</W4>
-+<W3>16</W3>
-+<W2>11</W2>
-+<W1>15</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>2</LetGo>
-+<Held>7</Held>
-+<MissedHold>1</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.586957</Stream>
-+<Voltage>0.322998</Voltage>
-+<Air>0.500000</Air>
-+<Freeze>0.700000</Freeze>
-+<Chaos>0.622222</Chaos>
-+<Notes>44.000000</Notes>
-+<TapsAndHolds>42</TapsAndHolds>
-+<Jumps>2</Jumps>
-+<Holds>7</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Me Too/'>
-+<Steps Difficulty='Beginner' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier11</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier11</Grade>
-+<Score>21</Score>
-+<PercentDP>0.760000</PercentDP>
-+<SurviveSeconds>123.326881</SurviveSeconds>
-+<MaxCombo>61</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:12:29</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>2</Miss>
-+<W5>0</W5>
-+<W4>1</W4>
-+<W3>30</W3>
-+<W2>39</W2>
-+<W1>68</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>0</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.753333</Stream>
-+<Voltage>0.392021</Voltage>
-+<Air>0.500000</Air>
-+<Freeze>0.000000</Freeze>
-+<Chaos>0.760000</Chaos>
-+<Notes>148.000000</Notes>
-+<TapsAndHolds>138</TapsAndHolds>
-+<Jumps>9</Jumps>
-+<Holds>0</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Me/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier16</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier16</Grade>
-+<Score>30</Score>
-+<PercentDP>0.577000</PercentDP>
-+<SurviveSeconds>133.730179</SurviveSeconds>
-+<MaxCombo>32</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:15:24</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>10</Miss>
-+<W5>2</W5>
-+<W4>8</W4>
-+<W3>57</W3>
-+<W2>53</W2>
-+<W1>83</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>1</LetGo>
-+<Held>4</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.641860</Stream>
-+<Voltage>0.109404</Voltage>
-+<Air>1.000000</Air>
-+<Freeze>0.800000</Freeze>
-+<Chaos>0.577064</Chaos>
-+<Notes>203.000000</Notes>
-+<TapsAndHolds>201</TapsAndHolds>
-+<Jumps>2</Jumps>
-+<Holds>4</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
-+<Song Dir='Songs/Eliza&apos;s Favorites/One Kiss/'>
-+<Steps Difficulty='Easy' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier17</HighGrade>
-+<HighScore>
-+<Name>LIZY</Name>
-+<Grade>Tier17</Grade>
-+<Score>13</Score>
-+<PercentDP>0.537900</PercentDP>
-+<SurviveSeconds>127.050560</SurviveSeconds>
-+<MaxCombo>32</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:18:25</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>5</Miss>
-+<W5>2</W5>
-+<W4>5</W4>
-+<W3>34</W3>
-+<W2>24</W2>
-+<W1>33</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>2</LetGo>
-+<Held>11</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.547170</Stream>
-+<Voltage>0.245315</Voltage>
-+<Air>0.333333</Air>
-+<Freeze>0.846154</Freeze>
-+<Chaos>0.537931</Chaos>
-+<Notes>99.000000</Notes>
-+<TapsAndHolds>97</TapsAndHolds>
-+<Jumps>3</Jumps>
-+<Holds>11</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+</HighScoreList>
-+</Steps>
-+</Song>
- <Song Dir='Songs/Eventual Ascension 5/Hypnotized/'>
- <Steps Difficulty='Hard' StepsType='dance-single'>
- <HighScoreList>
-@@ -45983,9 +46471,59 @@
- <Song Dir='Songs/Everlasting Memories/Da Dip/'>
- <Steps Difficulty='Medium' StepsType='dance-single'>
  <HighScoreList>
 -<NumTimesPlayed>2</NumTimesPlayed>
--<LastPlayed>2026-03-11</LastPlayed>
--<HighGrade>Tier10</HighGrade>
+-<LastPlayed>2025-10-06</LastPlayed>
 +<NumTimesPlayed>3</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+<HighGrade>Tier09</HighGrade>
-+<HighScore>
-+<Name>KYLE</Name>
-+<Grade>Tier09</Grade>
-+<Score>90</Score>
-+<PercentDP>0.839300</PercentDP>
-+<SurviveSeconds>135.849091</SurviveSeconds>
-+<MaxCombo>135</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
-+<DateTime>2026-12-06 12:11:01</DateTime>
-+<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>6</Miss>
-+<W5>4</W5>
-+<W4>6</W4>
-+<W3>46</W3>
-+<W2>110</W2>
-+<W1>351</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>5</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.881679</Stream>
-+<Voltage>0.257414</Voltage>
-+<Air>1.000000</Air>
-+<Freeze>1.000000</Freeze>
-+<Chaos>0.839394</Chaos>
-+<Notes>514.000000</Notes>
-+<TapsAndHolds>513</TapsAndHolds>
-+<Jumps>1</Jumps>
-+<Holds>5</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
- <HighScore>
- <Name>SAM!</Name>
- <Grade>Tier10</Grade>
-@@ -46166,8 +46704,8 @@
- <Song Dir='Songs/Everlasting Memories/Kernkraft 400/'>
- <Steps Difficulty='Medium' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>2</NumTimesPlayed>
--<LastPlayed>2025-08-22</LastPlayed>
-+<NumTimesPlayed>3</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- <HighGrade>Tier10</HighGrade>
- <HighScore>
- <Name>KYLE</Name>
-@@ -46293,6 +46831,14 @@
- </HighScoreList>
- </Steps>
- </Song>
-+<Song Dir='Songs/Everlasting Memories/Phonkcorn/'>
-+<Steps Difficulty='Challenge' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+</HighScoreList>
-+</Steps>
-+</Song>
- <Song Dir='Songs/Everlasting Memories/Sweet Dreams/'>
- <Steps Difficulty='Medium' StepsType='dance-single'>
- <HighScoreList>
-@@ -87362,8 +87908,8 @@
- </Steps>
- <Steps Difficulty='Challenge' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>10</NumTimesPlayed>
--<LastPlayed>2026-08-21</LastPlayed>
-+<NumTimesPlayed>11</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- <HighGrade>Tier08</HighGrade>
- <HighScore>
- <Name>KYLE</Name>
-@@ -94993,8 +95539,8 @@
- </Steps>
- <Steps Difficulty='Hard' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>10</NumTimesPlayed>
--<LastPlayed>2026-06-22</LastPlayed>
-+<NumTimesPlayed>11</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
++<LastPlayed>2026-12-07</LastPlayed>
  <HighGrade>Tier06</HighGrade>
  <HighScore>
  <Name>KYLE</Name>
-@@ -97700,8 +98246,8 @@
- </Steps>
- <Steps Difficulty='Easy' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>7</NumTimesPlayed>
--<LastPlayed>2026-07-15</LastPlayed>
-+<NumTimesPlayed>8</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- <HighGrade>Tier11</HighGrade>
- <HighScore>
- <Name>LIZY</Name>
-@@ -97756,6 +98302,56 @@
- <HighScore>
- <Name></Name>
- <Grade>Tier15</Grade>
-+<Score>13</Score>
-+<PercentDP>0.621300</PercentDP>
-+<SurviveSeconds>97.890663</SurviveSeconds>
-+<MaxCombo>34</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 12:22:08</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>3</Miss>
-+<W5>4</W5>
-+<W4>1</W4>
-+<W3>20</W3>
-+<W2>35</W2>
-+<W1>36</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>4</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.711538</Stream>
-+<Voltage>0.340894</Voltage>
-+<Air>0.600000</Air>
-+<Freeze>1.000000</Freeze>
-+<Chaos>0.621359</Chaos>
-+<Notes>97.000000</Notes>
-+<TapsAndHolds>92</TapsAndHolds>
-+<Jumps>5</Jumps>
-+<Holds>4</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+</HighScore>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier15</Grade>
- <Score>3</Score>
- <PercentDP>0.600000</PercentDP>
- <SurviveSeconds>96.563927</SurviveSeconds>
-@@ -98916,6 +99512,12 @@
- </Steps>
- </Song>
- <Song Dir='Songs/Misc. Collected/Physical/'>
-+<Steps Difficulty='Beginner' StepsType='dance-single'>
-+<HighScoreList>
-+<NumTimesPlayed>1</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
-+</HighScoreList>
-+</Steps>
+@@ -5439,8 +5439,8 @@
+ <Song Dir='Songs/80s Greatest Hits Volume 1/Take On Me/'>
  <Steps Difficulty='Hard' StepsType='dance-single'>
  <HighScoreList>
- <NumTimesPlayed>1</NumTimesPlayed>
-@@ -132031,8 +132633,8 @@
- <Song Dir='Songs/jAAAmes Originals/Dance, Dance/'>
- <Steps Difficulty='Hard' StepsType='dance-single'>
- <HighScoreList>
--<NumTimesPlayed>1</NumTimesPlayed>
--<LastPlayed>2026-12-04</LastPlayed>
-+<NumTimesPlayed>2</NumTimesPlayed>
-+<LastPlayed>2026-12-06</LastPlayed>
- </HighScoreList>
- </Steps>
- <Steps Difficulty='Challenge' StepsType='dance-single'>
-@@ -134461,6 +135063,7 @@
- <CaloriesBurned Date='2026-08-14'>1041.044067</CaloriesBurned>
+-<NumTimesPlayed>3</NumTimesPlayed>
+-<LastPlayed>2026-06-08</LastPlayed>
++<NumTimesPlayed>4</NumTimesPlayed>
++<LastPlayed>2026-12-07</LastPlayed>
+ <HighGrade>Tier08</HighGrade>
+ <HighScore>
+ <Name>KYLE</Name>
+@@ -135064,6 +135064,7 @@
  <CaloriesBurned Date='2026-08-21'>1402.500122</CaloriesBurned>
  <CaloriesBurned Date='2026-12-04'>501.043610</CaloriesBurned>
-+<CaloriesBurned Date='2026-12-06'>753.055908</CaloriesBurned>
+ <CaloriesBurned Date='2026-12-06'>753.055908</CaloriesBurned>
++<CaloriesBurned Date='2026-12-07'>267.895935</CaloriesBurned>
  </CalorieData>
  <CoinData>
  <LastDays>
-@@ -134511,12 +135114,12 @@
- <Week35Ago>0</Week35Ago>
- <Week36Ago>0</Week36Ago>
- <Week37Ago>0</Week37Ago>
--<Week38Ago>1</Week38Ago>
--<Week39Ago>2</Week39Ago>
--<Week40Ago>0</Week40Ago>
-+<Week38Ago>0</Week38Ago>
-+<Week39Ago>1</Week39Ago>
-+<Week40Ago>2</Week40Ago>
- <Week41Ago>0</Week41Ago>
--<Week42Ago>1</Week42Ago>
--<Week43Ago>0</Week43Ago>
-+<Week42Ago>0</Week42Ago>
-+<Week43Ago>1</Week43Ago>
- <Week44Ago>0</Week44Ago>
- <Week45Ago>0</Week45Ago>
- <Week46Ago>0</Week46Ago>
 ```
 
 ### ITGMania/SaveAppData/MachineProfile/Type.ini
@@ -6628,14 +4720,14 @@ Machine-level profile and stats.
 
 ```diff
 diff --git a/ITGMania/SaveAppData/MachineProfile/Type.ini b/ITGMania/SaveAppData/MachineProfile/Type.ini
-index fedcacb..7bd553c 100644
+index 7bd553c..84e9581 100644
 --- a/ITGMania/SaveAppData/MachineProfile/Type.ini
 +++ b/ITGMania/SaveAppData/MachineProfile/Type.ini
 @@ -1,6 +1,6 @@
  [ListPosition]
  CreationTime=2026-08-01 16:41:41
--LastPlayedDate=2026-12-04 14:45:32
-+LastPlayedDate=2026-12-06 13:28:22
+-LastPlayedDate=2026-12-06 13:28:22
++LastPlayedDate=2026-12-07 18:24:14
  Priority=0
  Type=Normal
  
@@ -6647,50 +4739,30 @@ Game preferences (theme, options, etc.).
 
 ```diff
 diff --git a/ITGMania/SaveAppData/Preferences.ini b/ITGMania/SaveAppData/Preferences.ini
-index 386db07..a1169c0 100644
+index a1169c0..386db07 100644
 --- a/ITGMania/SaveAppData/Preferences.ini
 +++ b/ITGMania/SaveAppData/Preferences.ini
 @@ -50,7 +50,7 @@ CustomSongsMaxSeconds=120.000000
  DebounceCoinInputTime=0.000000
  DebugLights=0
  DebugMenuEnabled=1
--DefaultLocalProfileIDP1=00000002
-+DefaultLocalProfileIDP1=00000006
+-DefaultLocalProfileIDP1=00000006
++DefaultLocalProfileIDP1=00000002
  DefaultLocalProfileIDP2=
  DefaultModifiers=NoHideLights, FailImmediateContinue, Overhead
  DefaultRecordLength=4.000000
 ```
 
-### ITGMania/SaveAppData/ThemePrefs.ini
-
-Backed up file.
-
-```diff
-diff --git a/ITGMania/SaveAppData/ThemePrefs.ini b/ITGMania/SaveAppData/ThemePrefs.ini
-index 307556b..3f1ca80 100644
---- a/ITGMania/SaveAppData/ThemePrefs.ini
-+++ b/ITGMania/SaveAppData/ThemePrefs.ini
-@@ -28,7 +28,7 @@ KeyboardFeatures=false
- LastActiveEvent=SRPG10
- MusicWheelStyle=ITG
- NumberOfContinuesAllowed=0
--PreferredStyle=none
-+PreferredStyle=single
- QRLogin=Never
- RainbowMode=false
- RescoreEarlyHits=true
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00000.xml
+### ITGMania/SaveAppData/Upload/2026-12-07 00000.xml
 
 Replay/upload queue.
 
 ```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00000.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00000.xml
+diff --git a/ITGMania/SaveAppData/Upload/2026-12-07 00000.xml b/ITGMania/SaveAppData/Upload/2026-12-07 00000.xml
 new file mode 100644
-index 0000000..c1b93ed
+index 0000000..d3ba4c1
 --- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00000.xml	
++++ b/ITGMania/SaveAppData/Upload/2026-12-07 00000.xml	
 @@ -0,0 +1,64 @@
 +<?xml version="1.0" encoding="UTF-8" ?>
 +
@@ -6698,19 +4770,19 @@ index 0000000..c1b93ed
 +<MachineGuid>403d15c592378cca</MachineGuid>
 +<RecentSongScores>
 +<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Everlasting Memories/Da Dip/'/>
-+<Steps Difficulty='Medium' StepsType='dance-single'/>
++<Song Dir='Songs/80s Greatest Hits Volume 1/Karma Chameleon/'/>
++<Steps Difficulty='Hard' StepsType='dance-single'/>
 +<HighScore>
 +<Name></Name>
-+<Grade>Tier09</Grade>
-+<Score>90</Score>
-+<PercentDP>0.839300</PercentDP>
-+<SurviveSeconds>135.849091</SurviveSeconds>
-+<MaxCombo>135</MaxCombo>
++<Grade>Tier11</Grade>
++<Score>75</Score>
++<PercentDP>0.783200</PercentDP>
++<SurviveSeconds>132.675644</SurviveSeconds>
++<MaxCombo>169</MaxCombo>
 +<StageAward></StageAward>
 +<PeakComboAward></PeakComboAward>
 +<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
-+<DateTime>2026-12-06 12:11:01</DateTime>
++<DateTime>2026-12-07 15:39:05</DateTime>
 +<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
 +<MachineGuid>403d15c592378cca</MachineGuid>
 +<ProductID>1</ProductID>
@@ -6718,29 +4790,29 @@ index 0000000..c1b93ed
 +<HitMine>0</HitMine>
 +<AvoidMine>0</AvoidMine>
 +<CheckpointMiss>0</CheckpointMiss>
-+<Miss>6</Miss>
++<Miss>12</Miss>
 +<W5>4</W5>
-+<W4>6</W4>
-+<W3>46</W3>
-+<W2>110</W2>
-+<W1>351</W1>
++<W4>5</W4>
++<W3>63</W3>
++<W2>113</W2>
++<W1>256</W1>
 +<CheckpointHit>0</CheckpointHit>
 +</TapNoteScores>
 +<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>5</Held>
-+<MissedHold>0</MissedHold>
++<LetGo>1</LetGo>
++<Held>92</Held>
++<MissedHold>3</MissedHold>
 +</HoldNoteScores>
 +<RadarValues>
-+<Stream>0.881679</Stream>
-+<Voltage>0.257414</Voltage>
-+<Air>1.000000</Air>
-+<Freeze>1.000000</Freeze>
-+<Chaos>0.839394</Chaos>
-+<Notes>514.000000</Notes>
-+<TapsAndHolds>513</TapsAndHolds>
-+<Jumps>1</Jumps>
-+<Holds>5</Holds>
++<Stream>0.811203</Stream>
++<Voltage>0.355175</Voltage>
++<Air>0.724138</Air>
++<Freeze>0.958333</Freeze>
++<Chaos>0.783242</Chaos>
++<Notes>464.000000</Notes>
++<TapsAndHolds>438</TapsAndHolds>
++<Jumps>27</Jumps>
++<Holds>92</Holds>
 +<Mines>0</Mines>
 +<Hands>0</Hands>
 +<Rolls>0</Rolls>
@@ -6750,24 +4822,24 @@ index 0000000..c1b93ed
 +<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
 +<Disqualified>0</Disqualified>
 +<Pad>33</Pad>
-+<StageGuid>390c71ce-9659-425f-a148-190dbb0cfd55</StageGuid>
-+<Guid>d1468759-b9aa-4480-af2d-edebc1b987fe</Guid>
++<StageGuid>bfaff7a2-c1a6-4415-a588-9d615e3895cf</StageGuid>
++<Guid>4c6b37c5-27b9-4afa-afb1-18204d837980</Guid>
 +</HighScore>
 +</HighScoreForASongAndSteps>
 +</RecentSongScores>
 +</Stats>
 ```
 
-### ITGMania/SaveAppData/Upload/2026-12-06 00001.xml
+### ITGMania/SaveAppData/Upload/2026-12-07 00001.xml
 
 Replay/upload queue.
 
 ```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00001.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00001.xml
+diff --git a/ITGMania/SaveAppData/Upload/2026-12-07 00001.xml b/ITGMania/SaveAppData/Upload/2026-12-07 00001.xml
 new file mode 100644
-index 0000000..72f0bdf
+index 0000000..51bc3db
 --- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00001.xml	
++++ b/ITGMania/SaveAppData/Upload/2026-12-07 00001.xml	
 @@ -0,0 +1,64 @@
 +<?xml version="1.0" encoding="UTF-8" ?>
 +
@@ -6775,96 +4847,19 @@ index 0000000..72f0bdf
 +<MachineGuid>403d15c592378cca</MachineGuid>
 +<RecentSongScores>
 +<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Everlasting Memories/Kernkraft 400/'/>
-+<Steps Difficulty='Medium' StepsType='dance-single'/>
++<Song Dir='Songs/80s Greatest Hits Volume 1/Take On Me/'/>
++<Steps Difficulty='Hard' StepsType='dance-single'/>
 +<HighScore>
 +<Name></Name>
-+<Grade>Tier13</Grade>
-+<Score>55</Score>
-+<PercentDP>0.717800</PercentDP>
-+<SurviveSeconds>107.607536</SurviveSeconds>
-+<MaxCombo>82</MaxCombo>
++<Grade>Tier09</Grade>
++<Score>89</Score>
++<PercentDP>0.838100</PercentDP>
++<SurviveSeconds>134.493240</SurviveSeconds>
++<MaxCombo>125</MaxCombo>
 +<StageAward></StageAward>
 +<PeakComboAward></PeakComboAward>
 +<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
-+<DateTime>2026-12-06 12:13:26</DateTime>
-+<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>8</Miss>
-+<W5>13</W5>
-+<W4>17</W4>
-+<W3>69</W3>
-+<W2>118</W2>
-+<W1>194</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>1</LetGo>
-+<Held>77</Held>
-+<MissedHold>2</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.744630</Stream>
-+<Voltage>0.225493</Voltage>
-+<Air>0.000000</Air>
-+<Freeze>0.962500</Freeze>
-+<Chaos>0.717836</Chaos>
-+<Notes>398.000000</Notes>
-+<TapsAndHolds>398</TapsAndHolds>
-+<Jumps>0</Jumps>
-+<Holds>77</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>36</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>774006d4-2976-4e7b-aa0a-77162f3ef282</StageGuid>
-+<Guid>8c7d81c5-df42-4a64-a694-ca89d73ed8b5</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00002.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00002.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00002.xml
-new file mode 100644
-index 0000000..8e935dd
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00002.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Misc. Collected/Break My Heart/'/>
-+<Steps Difficulty='Challenge' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier14</Grade>
-+<Score>59</Score>
-+<PercentDP>0.673000</PercentDP>
-+<SurviveSeconds>149.340790</SurviveSeconds>
-+<MaxCombo>73</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
-+<DateTime>2026-12-06 12:17:40</DateTime>
++<DateTime>2026-12-07 15:42:01</DateTime>
 +<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
 +<MachineGuid>403d15c592378cca</MachineGuid>
 +<ProductID>1</ProductID>
@@ -6872,1030 +4867,29 @@ index 0000000..8e935dd
 +<HitMine>1</HitMine>
 +<AvoidMine>0</AvoidMine>
 +<CheckpointMiss>0</CheckpointMiss>
-+<Miss>11</Miss>
-+<W5>10</W5>
-+<W4>21</W4>
-+<W3>86</W3>
-+<W2>135</W2>
-+<W1>215</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>12</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.723735</Stream>
-+<Voltage>0.198256</Voltage>
-+<Air>0.444444</Air>
-+<Freeze>1.000000</Freeze>
-+<Chaos>0.673061</Chaos>
-+<Notes>488.000000</Notes>
-+<TapsAndHolds>460</TapsAndHolds>
-+<Jumps>33</Jumps>
-+<Holds>12</Holds>
-+<Mines>1</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>53230292-7b98-4f74-a253-53939da3c57a</StageGuid>
-+<Guid>8fe54316-d685-4bff-ac52-89d209da09ad</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00003.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00003.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00003.xml
-new file mode 100644
-index 0000000..0d276cb
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00003.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Misc. Collected/New Rules/'/>
-+<Steps Difficulty='Easy' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier15</Grade>
-+<Score>13</Score>
-+<PercentDP>0.621300</PercentDP>
-+<SurviveSeconds>97.890663</SurviveSeconds>
-+<MaxCombo>34</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 12:22:08</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>3</Miss>
-+<W5>4</W5>
-+<W4>1</W4>
-+<W3>20</W3>
-+<W2>35</W2>
-+<W1>36</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>4</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.711538</Stream>
-+<Voltage>0.340894</Voltage>
-+<Air>0.600000</Air>
-+<Freeze>1.000000</Freeze>
-+<Chaos>0.621359</Chaos>
-+<Notes>97.000000</Notes>
-+<TapsAndHolds>92</TapsAndHolds>
-+<Jumps>5</Jumps>
-+<Holds>4</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>c0db5663-3334-4ad0-a630-11eba82875cf</StageGuid>
-+<Guid>e5fbb5c1-0134-4790-a451-4c338c5318bb</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00004.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00004.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00004.xml
-new file mode 100644
-index 0000000..c7f0856
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00004.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Misc. Collected/Physical/'/>
-+<Steps Difficulty='Beginner' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Failed</Grade>
-+<Score>18</Score>
-+<PercentDP>0.339500</PercentDP>
-+<SurviveSeconds>97.422646</SurviveSeconds>
-+<MaxCombo>40</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 12:25:42</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>14</Miss>
-+<W5>6</W5>
-+<W4>7</W4>
-+<W3>43</W3>
-+<W2>33</W2>
-+<W1>43</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>3</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.532895</Stream>
-+<Voltage>0.251327</Voltage>
-+<Air>0.833333</Air>
-+<Freeze>1.000000</Freeze>
-+<Chaos>0.339597</Chaos>
-+<Notes>132.000000</Notes>
-+<TapsAndHolds>126</TapsAndHolds>
-+<Jumps>6</Jumps>
-+<Holds>3</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>ad19f27f-c4ad-405a-ade1-0ed5667c0a98</StageGuid>
-+<Guid>1ef08995-422a-418d-a19e-b97806f5b550</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00005.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00005.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00005.xml
-new file mode 100644
-index 0000000..595d2a3
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00005.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Misc. Collected/Jealous (I Ain&apos;t With It)/'/>
-+<Steps Difficulty='Hard' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier08</Grade>
-+<Score>73</Score>
-+<PercentDP>0.886400</PercentDP>
-+<SurviveSeconds>139.958389</SurviveSeconds>
-+<MaxCombo>455</MaxCombo>
-+<StageAward>FullComboW3</StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
-+<DateTime>2026-12-06 12:35:23</DateTime>
-+<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>0</Miss>
-+<W5>0</W5>
-+<W4>0</W4>
-+<W3>41</W3>
-+<W2>128</W2>
-+<W1>260</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>13</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.901099</Stream>
-+<Voltage>1.000000</Voltage>
-+<Air>0.923077</Air>
-+<Freeze>1.000000</Freeze>
-+<Chaos>0.886425</Chaos>
-+<Notes>453.000000</Notes>
-+<TapsAndHolds>429</TapsAndHolds>
-+<Jumps>26</Jumps>
-+<Holds>13</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>ae5e9967-27c2-42ca-ae3a-6b1d713473c4</StageGuid>
-+<Guid>ba65d3b1-50cc-49e4-a206-d74addb894c0</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00006.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00006.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00006.xml
-new file mode 100644
-index 0000000..71412ef
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00006.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Bad Blood/'/>
-+<Steps Difficulty='Easy' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier12</Grade>
-+<Score>16</Score>
-+<PercentDP>0.732800</PercentDP>
-+<SurviveSeconds>141.578201</SurviveSeconds>
-+<MaxCombo>59</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 12:39:33</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>0</Miss>
-+<W5>0</W5>
-+<W4>5</W4>
-+<W3>39</W3>
-+<W2>34</W2>
-+<W1>55</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>3</LetGo>
-+<Held>7</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.651613</Stream>
-+<Voltage>0.315277</Voltage>
-+<Air>0.590909</Air>
-+<Freeze>0.700000</Freeze>
-+<Chaos>0.732867</Chaos>
-+<Notes>155.000000</Notes>
-+<TapsAndHolds>133</TapsAndHolds>
-+<Jumps>22</Jumps>
-+<Holds>7</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>54017d43-d180-4f9c-a601-c451e004484a</StageGuid>
-+<Guid>e5289ddf-b642-41c2-a4bb-616d18f7e1d1</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00007.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00007.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00007.xml
-new file mode 100644
-index 0000000..f407c1c
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00007.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Better Than Revenge/'/>
-+<Steps Difficulty='Easy' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Failed</Grade>
-+<Score>18</Score>
-+<PercentDP>0.424400</PercentDP>
-+<SurviveSeconds>138.678696</SurviveSeconds>
-+<MaxCombo>61</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 12:42:48</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>15</Miss>
-+<W5>7</W5>
-+<W4>11</W4>
-+<W3>86</W3>
-+<W2>72</W2>
-+<W1>57</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>12</Held>
-+<MissedHold>2</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.526923</Stream>
-+<Voltage>0.230025</Voltage>
-+<Air>0.750000</Air>
-+<Freeze>0.857143</Freeze>
-+<Chaos>0.424427</Chaos>
-+<Notes>238.000000</Notes>
-+<TapsAndHolds>226</TapsAndHolds>
-+<Jumps>12</Jumps>
-+<Holds>12</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>c6f09e1f-47e8-4414-a515-43530b6e2740</StageGuid>
-+<Guid>b5b336a2-007d-40d1-ac99-b22958bb49fb</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00008.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00008.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00008.xml
-new file mode 100644
-index 0000000..073c0ed
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00008.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Break My Heart/'/>
-+<Steps Difficulty='Easy' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier15</Grade>
-+<Score>18</Score>
-+<PercentDP>0.612100</PercentDP>
-+<SurviveSeconds>149.433228</SurviveSeconds>
-+<MaxCombo>36</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 12:45:50</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
 +<Miss>6</Miss>
-+<W5>2</W5>
-+<W4>4</W4>
-+<W3>55</W3>
-+<W2>40</W2>
-+<W1>48</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>5</LetGo>
-+<Held>36</Held>
-+<MissedHold>2</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.588957</Stream>
-+<Voltage>0.178479</Voltage>
-+<Air>0.750000</Air>
-+<Freeze>0.837209</Freeze>
-+<Chaos>0.612121</Chaos>
-+<Notes>155.000000</Notes>
-+<TapsAndHolds>147</TapsAndHolds>
-+<Jumps>8</Jumps>
-+<Holds>36</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>79fa70fc-3a72-43d4-abdf-a61ad81e39be</StageGuid>
-+<Guid>764eaa46-fe34-4d4d-a1af-75e0f3fbb1e0</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00009.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00009.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00009.xml
-new file mode 100644
-index 0000000..484b500
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00009.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/80s Greatest Hits Volume 1/Maneater/'/>
-+<Steps Difficulty='Hard' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier10</Grade>
-+<Score>84</Score>
-+<PercentDP>0.828100</PercentDP>
-+<SurviveSeconds>138.427643</SurviveSeconds>
-+<MaxCombo>169</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
-+<DateTime>2026-12-06 12:50:55</DateTime>
-+<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>5</Miss>
-+<W5>3</W5>
-+<W4>2</W4>
-+<W3>69</W3>
-+<W2>116</W2>
-+<W1>288</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>42</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.843575</Stream>
-+<Voltage>0.309692</Voltage>
-+<Air>0.833333</Air>
-+<Freeze>1.000000</Freeze>
-+<Chaos>0.828191</Chaos>
-+<Notes>527.000000</Notes>
-+<TapsAndHolds>476</TapsAndHolds>
-+<Jumps>51</Jumps>
-+<Holds>42</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>e3b27ccf-dca4-43d1-a4b6-6f52133dcb76</StageGuid>
-+<Guid>f8fd0d48-2b3b-4cb3-aa61-53b6622d0c53</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00010.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00010.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00010.xml
-new file mode 100644
-index 0000000..426cae4
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00010.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/80s Greatest Hits Volume 1/Word Up/'/>
-+<Steps Difficulty='Hard' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier07</Grade>
-+<Score>58</Score>
-+<PercentDP>0.908000</PercentDP>
-+<SurviveSeconds>118.743034</SurviveSeconds>
-+<MaxCombo>114</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
-+<DateTime>2026-12-06 12:53:31</DateTime>
-+<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>1</Miss>
-+<W5>0</W5>
-+<W4>3</W4>
-+<W3>27</W3>
-+<W2>63</W2>
-+<W1>227</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>62</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.899110</Stream>
-+<Voltage>0.329152</Voltage>
-+<Air>0.875000</Air>
-+<Freeze>1.000000</Freeze>
-+<Chaos>0.908094</Chaos>
-+<Notes>334.000000</Notes>
-+<TapsAndHolds>320</TapsAndHolds>
-+<Jumps>16</Jumps>
-+<Holds>62</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>8c16dcb6-6ff7-4ef3-a348-164bb7f536ce</StageGuid>
-+<Guid>f19d95ad-28e6-4d45-a669-3cfd5ee6fbc7</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00011.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00011.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00011.xml
-new file mode 100644
-index 0000000..0cf15ba
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00011.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/80s Greatest Hits Volume 1/Kickstart My Heart/'/>
-+<Steps Difficulty='Hard' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier07</Grade>
-+<Score>111</Score>
-+<PercentDP>0.895500</PercentDP>
-+<SurviveSeconds>151.408234</SurviveSeconds>
-+<MaxCombo>229</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
-+<DateTime>2026-12-06 12:57:11</DateTime>
-+<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>5</Miss>
-+<W5>0</W5>
-+<W4>2</W4>
-+<W3>36</W3>
-+<W2>149</W2>
-+<W1>421</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>61</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.930645</Stream>
-+<Voltage>0.390002</Voltage>
-+<Air>1.000000</Air>
-+<Freeze>1.000000</Freeze>
-+<Chaos>0.895549</Chaos>
-+<Notes>615.000000</Notes>
-+<TapsAndHolds>608</TapsAndHolds>
-+<Jumps>7</Jumps>
-+<Holds>61</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>be47f961-da6f-479c-a014-65932f050941</StageGuid>
-+<Guid>11a0d85a-e611-4da4-a2da-d98fde3c34a6</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00012.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00012.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00012.xml
-new file mode 100644
-index 0000000..6e38991
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00012.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Cold Heart (PNAU Remix)/'/>
-+<Steps Difficulty='Easy' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Failed</Grade>
-+<Score>24</Score>
-+<PercentDP>0.436700</PercentDP>
-+<SurviveSeconds>122.677261</SurviveSeconds>
-+<MaxCombo>29</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:00:33</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>10</Miss>
-+<W5>7</W5>
-+<W4>9</W4>
-+<W3>58</W3>
-+<W2>40</W2>
-+<W1>65</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>4</LetGo>
-+<Held>14</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.559586</Stream>
-+<Voltage>0.169469</Voltage>
-+<Air>0.500000</Air>
-+<Freeze>0.777778</Freeze>
-+<Chaos>0.436715</Chaos>
-+<Notes>176.000000</Notes>
-+<TapsAndHolds>172</TapsAndHolds>
-+<Jumps>3</Jumps>
-+<Holds>14</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>fb48effa-9843-4a37-adb1-5824dac04f4b</StageGuid>
-+<Guid>0c82a23e-a302-4a1d-a541-fc1346419ad3</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00013.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00013.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00013.xml
-new file mode 100644
-index 0000000..e7751b7
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00013.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Hallucinate/'/>
-+<Steps Difficulty='Easy' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier12</Grade>
-+<Score>21</Score>
-+<PercentDP>0.741700</PercentDP>
-+<SurviveSeconds>113.258530</SurviveSeconds>
-+<MaxCombo>30</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:03:55</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>1</Miss>
-+<W5>0</W5>
-+<W4>4</W4>
-+<W3>24</W3>
-+<W2>19</W2>
-+<W1>41</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>1</LetGo>
-+<Held>13</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.680851</Stream>
-+<Voltage>0.260343</Voltage>
-+<Air>0.600000</Air>
-+<Freeze>0.928571</Freeze>
-+<Chaos>0.741748</Chaos>
-+<Notes>93.000000</Notes>
-+<TapsAndHolds>89</TapsAndHolds>
-+<Jumps>5</Jumps>
-+<Holds>13</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>61e70e8c-e86a-4f2a-ab15-9e66c8c1f35a</StageGuid>
-+<Guid>d68fe955-89b4-4757-a3c5-3c712573fff4</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00014.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00014.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00014.xml
-new file mode 100644
-index 0000000..7be2f51
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00014.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Eliza&apos;s Favorites/JOYRIDE/'/>
-+<Steps Difficulty='Easy' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier16</Grade>
-+<Score>15</Score>
-+<PercentDP>0.585400</PercentDP>
-+<SurviveSeconds>152.076920</SurviveSeconds>
-+<MaxCombo>26</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:06:55</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>4</Miss>
-+<W5>4</W5>
-+<W4>4</W4>
-+<W3>39</W3>
-+<W2>35</W2>
-+<W1>51</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>0</LetGo>
-+<Held>0</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.627737</Stream>
-+<Voltage>0.183740</Voltage>
-+<Air>0.000000</Air>
-+<Freeze>0.000000</Freeze>
-+<Chaos>0.585401</Chaos>
-+<Notes>129.000000</Notes>
-+<TapsAndHolds>129</TapsAndHolds>
-+<Jumps>0</Jumps>
-+<Holds>0</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>d543da2e-4485-4bad-a3e2-8fb9f78c41a5</StageGuid>
-+<Guid>9ac9426f-eb73-4941-a823-30343cb5b697</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00015.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00015.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00015.xml
-new file mode 100644
-index 0000000..69a2c70
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00015.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Look What You Made Me Do/'/>
-+<Steps Difficulty='Beginner' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier15</Grade>
-+<Score>8</Score>
-+<PercentDP>0.622200</PercentDP>
-+<SurviveSeconds>108.222824</SurviveSeconds>
-+<MaxCombo>17</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:09:43</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>1</Miss>
 +<W5>1</W5>
-+<W4>0</W4>
-+<W3>16</W3>
-+<W2>11</W2>
-+<W1>15</W1>
++<W4>3</W4>
++<W3>54</W3>
++<W2>132</W2>
++<W1>299</W1>
 +<CheckpointHit>0</CheckpointHit>
 +</TapNoteScores>
 +<HoldNoteScores>
-+<LetGo>2</LetGo>
-+<Held>7</Held>
++<LetGo>0</LetGo>
++<Held>39</Held>
 +<MissedHold>1</MissedHold>
 +</HoldNoteScores>
 +<RadarValues>
-+<Stream>0.586957</Stream>
-+<Voltage>0.322998</Voltage>
-+<Air>0.500000</Air>
-+<Freeze>0.700000</Freeze>
-+<Chaos>0.622222</Chaos>
-+<Notes>44.000000</Notes>
-+<TapsAndHolds>42</TapsAndHolds>
-+<Jumps>2</Jumps>
-+<Holds>7</Holds>
++<Stream>0.868787</Stream>
++<Voltage>0.246524</Voltage>
++<Air>0.625000</Air>
++<Freeze>0.975000</Freeze>
++<Chaos>0.838131</Chaos>
++<Notes>495.000000</Notes>
++<TapsAndHolds>489</TapsAndHolds>
++<Jumps>8</Jumps>
++<Holds>39</Holds>
 +<Mines>0</Mines>
 +<Hands>0</Hands>
 +<Rolls>0</Rolls>
@@ -7905,24 +4899,24 @@ index 0000000..69a2c70
 +<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
 +<Disqualified>0</Disqualified>
 +<Pad>33</Pad>
-+<StageGuid>312d9bf7-fa62-4874-aaf6-8deda4fd495d</StageGuid>
-+<Guid>7efba628-afb9-4067-ad83-7682c8b21d5a</Guid>
++<StageGuid>c8e3a5dd-f5fa-44ab-a171-f9f1798eb420</StageGuid>
++<Guid>d24000e2-5160-4a4f-afea-979379afc0dd</Guid>
 +</HighScore>
 +</HighScoreForASongAndSteps>
 +</RecentSongScores>
 +</Stats>
 ```
 
-### ITGMania/SaveAppData/Upload/2026-12-06 00016.xml
+### ITGMania/SaveAppData/Upload/2026-12-07 00002.xml
 
 Replay/upload queue.
 
 ```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00016.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00016.xml
+diff --git a/ITGMania/SaveAppData/Upload/2026-12-07 00002.xml b/ITGMania/SaveAppData/Upload/2026-12-07 00002.xml
 new file mode 100644
-index 0000000..d6175d4
+index 0000000..e354d18
 --- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00016.xml	
++++ b/ITGMania/SaveAppData/Upload/2026-12-07 00002.xml	
 @@ -0,0 +1,64 @@
 +<?xml version="1.0" encoding="UTF-8" ?>
 +
@@ -7930,126 +4924,49 @@ index 0000000..d6175d4
 +<MachineGuid>403d15c592378cca</MachineGuid>
 +<RecentSongScores>
 +<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Me Too/'/>
-+<Steps Difficulty='Beginner' StepsType='dance-single'/>
++<Song Dir='Songs/80s Greatest Hits Volume 1/Love Is A Battlefield/'/>
++<Steps Difficulty='Hard' StepsType='dance-single'/>
 +<HighScore>
 +<Name></Name>
-+<Grade>Tier11</Grade>
-+<Score>21</Score>
-+<PercentDP>0.760000</PercentDP>
-+<SurviveSeconds>123.326881</SurviveSeconds>
-+<MaxCombo>61</MaxCombo>
++<Grade>Tier07</Grade>
++<Score>105</Score>
++<PercentDP>0.903800</PercentDP>
++<SurviveSeconds>119.812325</SurviveSeconds>
++<MaxCombo>200</MaxCombo>
 +<StageAward></StageAward>
 +<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:12:29</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-07 15:44:55</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
 +<MachineGuid>403d15c592378cca</MachineGuid>
 +<ProductID>1</ProductID>
 +<TapNoteScores>
 +<HitMine>0</HitMine>
 +<AvoidMine>0</AvoidMine>
 +<CheckpointMiss>0</CheckpointMiss>
-+<Miss>2</Miss>
-+<W5>0</W5>
-+<W4>1</W4>
-+<W3>30</W3>
-+<W2>39</W2>
-+<W1>68</W1>
++<Miss>0</Miss>
++<W5>1</W5>
++<W4>3</W4>
++<W3>40</W3>
++<W2>90</W2>
++<W1>317</W1>
 +<CheckpointHit>0</CheckpointHit>
 +</TapNoteScores>
 +<HoldNoteScores>
 +<LetGo>0</LetGo>
-+<Held>0</Held>
++<Held>40</Held>
 +<MissedHold>0</MissedHold>
 +</HoldNoteScores>
 +<RadarValues>
-+<Stream>0.753333</Stream>
-+<Voltage>0.392021</Voltage>
-+<Air>0.500000</Air>
-+<Freeze>0.000000</Freeze>
-+<Chaos>0.760000</Chaos>
-+<Notes>148.000000</Notes>
-+<TapsAndHolds>138</TapsAndHolds>
-+<Jumps>9</Jumps>
-+<Holds>0</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>691c6bb2-d7c5-4750-a9d4-96b043975d96</StageGuid>
-+<Guid>39a73faa-3b0d-486b-a25d-fe5b480443b6</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00017.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00017.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00017.xml
-new file mode 100644
-index 0000000..b0c22f2
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00017.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Eliza&apos;s Favorites/Me/'/>
-+<Steps Difficulty='Easy' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier16</Grade>
-+<Score>30</Score>
-+<PercentDP>0.577000</PercentDP>
-+<SurviveSeconds>133.730179</SurviveSeconds>
-+<MaxCombo>32</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:15:24</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>10</Miss>
-+<W5>2</W5>
-+<W4>8</W4>
-+<W3>57</W3>
-+<W2>53</W2>
-+<W1>83</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>1</LetGo>
-+<Held>4</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.641860</Stream>
-+<Voltage>0.109404</Voltage>
++<Stream>0.902655</Stream>
++<Voltage>0.419766</Voltage>
 +<Air>1.000000</Air>
-+<Freeze>0.800000</Freeze>
-+<Chaos>0.577064</Chaos>
-+<Notes>203.000000</Notes>
-+<TapsAndHolds>201</TapsAndHolds>
-+<Jumps>2</Jumps>
-+<Holds>4</Holds>
++<Freeze>1.000000</Freeze>
++<Chaos>0.903870</Chaos>
++<Notes>451.000000</Notes>
++<TapsAndHolds>450</TapsAndHolds>
++<Jumps>1</Jumps>
++<Holds>40</Holds>
 +<Mines>0</Mines>
 +<Hands>0</Hands>
 +<Rolls>0</Rolls>
@@ -8059,85 +4976,8 @@ index 0000000..b0c22f2
 +<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
 +<Disqualified>0</Disqualified>
 +<Pad>33</Pad>
-+<StageGuid>3b3cb5c2-0df7-4332-af7c-e7a61d056df0</StageGuid>
-+<Guid>98e09198-c1e8-4155-a008-cc3ef982aa72</Guid>
-+</HighScore>
-+</HighScoreForASongAndSteps>
-+</RecentSongScores>
-+</Stats>
-```
-
-### ITGMania/SaveAppData/Upload/2026-12-06 00018.xml
-
-Replay/upload queue.
-
-```diff
-diff --git a/ITGMania/SaveAppData/Upload/2026-12-06 00018.xml b/ITGMania/SaveAppData/Upload/2026-12-06 00018.xml
-new file mode 100644
-index 0000000..bc35aae
---- /dev/null
-+++ b/ITGMania/SaveAppData/Upload/2026-12-06 00018.xml	
-@@ -0,0 +1,64 @@
-+<?xml version="1.0" encoding="UTF-8" ?>
-+
-+<Stats>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<RecentSongScores>
-+<HighScoreForASongAndSteps>
-+<Song Dir='Songs/Eliza&apos;s Favorites/One Kiss/'/>
-+<Steps Difficulty='Easy' StepsType='dance-single'/>
-+<HighScore>
-+<Name></Name>
-+<Grade>Tier17</Grade>
-+<Score>13</Score>
-+<PercentDP>0.537900</PercentDP>
-+<SurviveSeconds>127.050560</SurviveSeconds>
-+<MaxCombo>32</MaxCombo>
-+<StageAward></StageAward>
-+<PeakComboAward></PeakComboAward>
-+<Modifiers>NoHideLights, C275, FailImmediateContinue, Overhead</Modifiers>
-+<DateTime>2026-12-06 13:18:25</DateTime>
-+<PlayerGuid>2dde4d6e8737681e</PlayerGuid>
-+<MachineGuid>403d15c592378cca</MachineGuid>
-+<ProductID>1</ProductID>
-+<TapNoteScores>
-+<HitMine>0</HitMine>
-+<AvoidMine>0</AvoidMine>
-+<CheckpointMiss>0</CheckpointMiss>
-+<Miss>5</Miss>
-+<W5>2</W5>
-+<W4>5</W4>
-+<W3>34</W3>
-+<W2>24</W2>
-+<W1>33</W1>
-+<CheckpointHit>0</CheckpointHit>
-+</TapNoteScores>
-+<HoldNoteScores>
-+<LetGo>2</LetGo>
-+<Held>11</Held>
-+<MissedHold>0</MissedHold>
-+</HoldNoteScores>
-+<RadarValues>
-+<Stream>0.547170</Stream>
-+<Voltage>0.245315</Voltage>
-+<Air>0.333333</Air>
-+<Freeze>0.846154</Freeze>
-+<Chaos>0.537931</Chaos>
-+<Notes>99.000000</Notes>
-+<TapsAndHolds>97</TapsAndHolds>
-+<Jumps>3</Jumps>
-+<Holds>11</Holds>
-+<Mines>0</Mines>
-+<Hands>0</Hands>
-+<Rolls>0</Rolls>
-+<Lifts>0</Lifts>
-+<Fakes>0</Fakes>
-+</RadarValues>
-+<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
-+<Disqualified>0</Disqualified>
-+<Pad>33</Pad>
-+<StageGuid>f8b952f9-7f7b-4920-a809-fbd785c9e174</StageGuid>
-+<Guid>97c10a9a-9a28-468d-a813-1348ddf0e72c</Guid>
++<StageGuid>5025323f-6887-446c-a4f8-54333ec94984</StageGuid>
++<Guid>3002e83b-ef92-4ac9-a9a7-0975ce314d94</Guid>
 +</HighScore>
 +</HighScoreForASongAndSteps>
 +</RecentSongScores>
