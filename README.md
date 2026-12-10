@@ -1,8 +1,8 @@
 ﻿# ITGMania Backup
 
-#### Last backup: Dec 9, 2026 at 3:02 AM
+#### Last backup: Dec 10, 2026 at 3:02 AM
 
-#### Next backup: Dec 10, 2026 at 3:00 AM
+#### Next backup: Dec 11, 2026 at 3:00 AM
 
 ## 30-day digest
 
@@ -4068,23 +4068,53 @@ Time in songs this run: **LIZY** 7m 29s.
 
 ## Changes since last backup
 
-### ITGMania/SaveAppData/Preferences.ini
+### ITGMania/SaveAppData/MachineProfile/Stats.xml
 
-Game preferences (theme, options, etc.).
+Machine-level profile and stats.
 
 ```diff
-diff --git a/ITGMania/SaveAppData/Preferences.ini b/ITGMania/SaveAppData/Preferences.ini
-index 386db07..06596ec 100644
---- a/ITGMania/SaveAppData/Preferences.ini
-+++ b/ITGMania/SaveAppData/Preferences.ini
-@@ -103,7 +103,7 @@ InputDeviceOrder=
- InputDrivers=
- Interlaced=0
- Language=en
--LastSeenInputDevices=MonkeyKeyboard|Mouse|StepManiaX|Keyboard
-+LastSeenInputDevices=MonkeyKeyboard|Mouse|Keyboard
- LastSeenVideoDriver=Intel(R) Graphics
- LifeDifficultyScale=1.000000
- LightsAheadSeconds=0.050000
+diff --git a/ITGMania/SaveAppData/MachineProfile/Stats.xml b/ITGMania/SaveAppData/MachineProfile/Stats.xml
+index c951e70..82c1d28 100644
+--- a/ITGMania/SaveAppData/MachineProfile/Stats.xml
++++ b/ITGMania/SaveAppData/MachineProfile/Stats.xml
+@@ -26,7 +26,7 @@
+ <GoalCalories>0</GoalCalories>
+ <GoalSeconds>0</GoalSeconds>
+ <LastPlayedMachineGuid>403d15c592378cca</LastPlayedMachineGuid>
+-<LastPlayedDate>2026-12-07</LastPlayedDate>
++<LastPlayedDate>2026-12-09</LastPlayedDate>
+ <TotalDancePoints>8336657</TotalDancePoints>
+ <NumExtraStagesPassed>0</NumExtraStagesPassed>
+ <NumExtraStagesFailed>0</NumExtraStagesFailed>
+@@ -135119,8 +135119,8 @@
+ <Week39Ago>1</Week39Ago>
+ <Week40Ago>2</Week40Ago>
+ <Week41Ago>0</Week41Ago>
+-<Week42Ago>0</Week42Ago>
+-<Week43Ago>1</Week43Ago>
++<Week42Ago>1</Week42Ago>
++<Week43Ago>0</Week43Ago>
+ <Week44Ago>0</Week44Ago>
+ <Week45Ago>0</Week45Ago>
+ <Week46Ago>0</Week46Ago>
+```
+
+### ITGMania/SaveAppData/MachineProfile/Type.ini
+
+Machine-level profile and stats.
+
+```diff
+diff --git a/ITGMania/SaveAppData/MachineProfile/Type.ini b/ITGMania/SaveAppData/MachineProfile/Type.ini
+index 84e9581..53e05b8 100644
+--- a/ITGMania/SaveAppData/MachineProfile/Type.ini
++++ b/ITGMania/SaveAppData/MachineProfile/Type.ini
+@@ -1,6 +1,6 @@
+ [ListPosition]
+ CreationTime=2026-08-01 16:41:41
+-LastPlayedDate=2026-12-07 18:24:14
++LastPlayedDate=2026-12-09 09:34:05
+ Priority=0
+ Type=Normal
+ 
 ```
 
