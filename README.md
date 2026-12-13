@@ -1,18 +1,18 @@
 ﻿# ITGMania Backup
 
-#### Last backup: Dec 12, 2026 at 3:02 AM
+#### Last backup: Dec 13, 2026 at 3:02 AM
 
-#### Next backup: Dec 13, 2026 at 3:00 AM
+#### Next backup: Dec 14, 2026 at 3:00 AM
 
 ## 30-day digest
 
 ### 30-day play time (in songs)
 
-- **KYLE** 7h 24m 59s
+- **KYLE** 7h 49m 36s
 
-| 8 | Total |
-| --- | --- |
-| 1 | 1 |
+| 6 | 8 | Total |
+| --- | --- | --- |
+| 1 | 1 | 2 |
 
 - **LIZY** 3h 6m 32s
 - **Player** 2m 2s
@@ -22,6 +22,14 @@
 | 1 | 1 |
 
 - **SAM!** 2h 7m 50s
+
+#### Dec 13, 2026 at 3:02 AM
+
+Time in songs this run: **KYLE** 24m 37s.
+
+- **KYLE** set a new score for **Sledgehammer** (80s Greatest Hits Volume 1) - Hard (6), dance-single - 96.58% DP on 2026-12-12.
+- **KYLE** set a new score for **Hello** (Ben Speirs&apos; SPEIRMIX) - Hard, dance-single - 93.00% DP on 2026-12-12.
+- **KYLE** set a new score for **Mr Saxobeat** (Ben Speirs&apos; SPEIRMIX) - Hard, dance-single - 93.15% DP on 2026-12-12.
 
 #### Dec 8, 2026 at 3:02 AM
 
@@ -3176,108 +3184,6 @@ Time in songs this run: **LIZY** 7m 29s.
 
 </details>
 
-#### Feb 18, 2026 at 11:15 AM
-
-<details>
-<summary>Pack and song changes</summary>
-
-#### Pack and song changes
-
-**Added**
-- **Trotmania (Rhythm is Magic)**
--- 405nm (Ryu Mix)
--- AFRONOVA PRIMEVAL (Equinova Edit)
--- Applejack Bucks 400 Apple Trees
--- Art of the Dress
--- Art of the Dress (Always Stressed Mix)
--- Babs Seed (The Living Tombstone's Mix)
--- Baby Bleep March
--- Becoming Popular (The Pony Everypony Should Know)
--- Becoming Popular (The Pony Everypony Should Know) [8-bit]
--- Beyond Her Garden
--- Big Macintosh (Jackle App Remix)
--- Brain Stew
--- Cloudsdale EVOLVED (ver A)
--- Cloudsdale EVOLVED (ver B)
--- Cloudsdale EVOLVED (ver C)
--- Cowboy Casanova
--- Crush. Kill. Destroy. Swag
--- Cupcakes (Sweetbeat Mix)
--- D.A.N.C.E
--- Daddy Discord
--- Death on Two Legs
--- Dedede Invades Equestria
--- Diamond Dogs (Euro-Dirt Mix)
--- Discord (Euro-Chaos Mix)
--- Discord (The Living Tombstone's Mix)
--- Doctor Who
--- Don't Stop Me Now
--- DROP THE BOMB
--- Dual Love
--- Dubstep Dishwasher
--- Evil Enchantress (Euro-Spell Mix)
--- Find a Pet
--- Flip Flap
--- Flouride Soundscapes (Brushie Brushie Mix)
--- Flutter Girl
--- FRIENDSHIP
--- GOLD DUST
--- Good Girl (Sub.Sound Remix)
--- Green Green Dance
--- Harder Better Faster Stronger
--- I Am No Hero
--- I Love Everything
--- I'm Going Slightly Mad
--- Irony
--- KID R
--- Lay Down
--- Little Star
--- Livin' la Vida Loca
--- Love Bloom
--- Love is in Bloom (Remix)
--- LOVE ME!
--- Luna (DREAM Mode)
--- LUV CAN SAVE U
--- Make a New Dance Up
--- Miracle Moon(L.E.D.LIGHT STYLE MIX)
--- My Little Pony Theme (Alex S. Glitch Remix)
--- Octavia's Overture
--- Oh Sweetie Belle
--- Opportunity (The Flim Flam Brothers Song)
--- Pain
--- Paradise
--- Party 4U (Holy Nite Mix)
--- Party With Pinkie
--- Picture Perfect Pony (ft. EileMonty)
--- Pinkie Pie's Theme
--- Pinkie's Homebrew
--- PONPONPON
--- Pony Swag (Scootaloo-Safe Radio Edit)
--- Ponyville
--- Race Against Time
--- Radio Song
--- Scoot's Race (Scootaloo's Theme)
--- Smile Like You Mean It
--- Smile Smile Smile!
--- Spin That Record Vinyl Scratch
--- Spring Pony
--- Starry Eyed (Jakwob Remix)
--- SUPER TWILIGHT ATTACK OF THE J-POP SLEAZY BOSS GO GO!
--- Sweet Rain
--- Sweetheart
--- The Big Angry White Horse
--- The Land of Equestria
--- Ultimate Sweetie Belle
--- Unicorn tail
--- Vinyl Takes Flight [Let's Get This Started]
--- Want It Need It (Hold Me)
--- Winter Wrap Up
--- Yellow
--- yellow head joe
-
-
-</details>
-
 <details>
 <summary><strong>Pack and song changes (last 30 days)</strong></summary>
 
@@ -4064,7 +3970,2531 @@ Time in songs this run: **LIZY** 7m 29s.
 
 </details>
 
+<details>
+<summary>Trotmania (Rhythm is Magic)</summary>
+
+-- 405nm (Ryu Mix)
+-- AFRONOVA PRIMEVAL (Equinova Edit)
+-- Applejack Bucks 400 Apple Trees
+-- Art of the Dress
+-- Art of the Dress (Always Stressed Mix)
+-- Babs Seed (The Living Tombstone's Mix)
+-- Baby Bleep March
+-- Becoming Popular (The Pony Everypony Should Know)
+-- Becoming Popular (The Pony Everypony Should Know) [8-bit]
+-- Beyond Her Garden
+-- Big Macintosh (Jackle App Remix)
+-- Brain Stew
+-- Cloudsdale EVOLVED (ver A)
+-- Cloudsdale EVOLVED (ver B)
+-- Cloudsdale EVOLVED (ver C)
+-- Cowboy Casanova
+-- Crush. Kill. Destroy. Swag
+-- Cupcakes (Sweetbeat Mix)
+-- D.A.N.C.E
+-- Daddy Discord
+-- Death on Two Legs
+-- Dedede Invades Equestria
+-- Diamond Dogs (Euro-Dirt Mix)
+-- Discord (Euro-Chaos Mix)
+-- Discord (The Living Tombstone's Mix)
+-- Doctor Who
+-- Don't Stop Me Now
+-- DROP THE BOMB
+-- Dual Love
+-- Dubstep Dishwasher
+-- Evil Enchantress (Euro-Spell Mix)
+-- Find a Pet
+-- Flip Flap
+-- Flouride Soundscapes (Brushie Brushie Mix)
+-- Flutter Girl
+-- FRIENDSHIP
+-- GOLD DUST
+-- Good Girl (Sub.Sound Remix)
+-- Green Green Dance
+-- Harder Better Faster Stronger
+-- I Am No Hero
+-- I Love Everything
+-- I'm Going Slightly Mad
+-- Irony
+-- KID R
+-- Lay Down
+-- Little Star
+-- Livin' la Vida Loca
+-- Love Bloom
+-- Love is in Bloom (Remix)
+-- LOVE ME!
+-- Luna (DREAM Mode)
+-- LUV CAN SAVE U
+-- Make a New Dance Up
+-- Miracle Moon(L.E.D.LIGHT STYLE MIX)
+-- My Little Pony Theme (Alex S. Glitch Remix)
+-- Octavia's Overture
+-- Oh Sweetie Belle
+-- Opportunity (The Flim Flam Brothers Song)
+-- Pain
+-- Paradise
+-- Party 4U (Holy Nite Mix)
+-- Party With Pinkie
+-- Picture Perfect Pony (ft. EileMonty)
+-- Pinkie Pie's Theme
+-- Pinkie's Homebrew
+-- PONPONPON
+-- Pony Swag (Scootaloo-Safe Radio Edit)
+-- Ponyville
+-- Race Against Time
+-- Radio Song
+-- Scoot's Race (Scootaloo's Theme)
+-- Smile Like You Mean It
+-- Smile Smile Smile!
+-- Spin That Record Vinyl Scratch
+-- Spring Pony
+-- Starry Eyed (Jakwob Remix)
+-- SUPER TWILIGHT ATTACK OF THE J-POP SLEAZY BOSS GO GO!
+-- Sweet Rain
+-- Sweetheart
+-- The Big Angry White Horse
+-- The Land of Equestria
+-- Ultimate Sweetie Belle
+-- Unicorn tail
+-- Vinyl Takes Flight [Let's Get This Started]
+-- Want It Need It (Hold Me)
+-- Winter Wrap Up
+-- Yellow
+-- yellow head joe
+
+</details>
+
 </details>
 
 ## Changes since last backup
+
+### ITGMania/SaveAppData/LocalProfiles/00000002/Stats.xml
+
+Per-profile stats and score history.
+
+```diff
+diff --git a/ITGMania/SaveAppData/LocalProfiles/00000002/Stats.xml b/ITGMania/SaveAppData/LocalProfiles/00000002/Stats.xml
+index 6bab4f4..f2c9a01 100644
+--- a/ITGMania/SaveAppData/LocalProfiles/00000002/Stats.xml
++++ b/ITGMania/SaveAppData/LocalProfiles/00000002/Stats.xml
+@@ -13,28 +13,28 @@
+ <IsMachine>0</IsMachine>
+ <Guid>4ad3a19834ee56bd</Guid>
+ <SortOrder>Group</SortOrder>
+-<LastDifficulty>Hard</LastDifficulty>
++<LastDifficulty>Easy</LastDifficulty>
+ <LastCourseDifficulty>Medium</LastCourseDifficulty>
+ <LastStepsType>dance-single</LastStepsType>
+-<Song Dir='Songs/80s Greatest Hits Volume 1/Love Is A Battlefield/'/>
++<Song Dir='Songs/State of Trance/The Lyran/'/>
+ <Course FullTitle='Ben Speirs&apos; SPEIRMIX 2+3 [DDR Rating] Random'/>
+-<CurrentCombo>200</CurrentCombo>
++<CurrentCombo>120</CurrentCombo>
+ <TotalSessions>0</TotalSessions>
+-<TotalSessionSeconds>339050</TotalSessionSeconds>
+-<TotalGameplaySeconds>200289</TotalGameplaySeconds>
+-<TotalCaloriesBurned>112440.625000</TotalCaloriesBurned>
++<TotalSessionSeconds>341907</TotalSessionSeconds>
++<TotalGameplaySeconds>201766</TotalGameplaySeconds>
++<TotalCaloriesBurned>113341.671875</TotalCaloriesBurned>
+ <GoalType>0</GoalType>
+ <GoalCalories>0</GoalCalories>
+ <GoalSeconds>0</GoalSeconds>
+ <LastPlayedMachineGuid>403d15c592378cca</LastPlayedMachineGuid>
+-<LastPlayedDate>2026-12-07</LastPlayedDate>
+-<TotalDancePoints>3067566</TotalDancePoints>
++<LastPlayedDate>2026-12-12</LastPlayedDate>
++<TotalDancePoints>3092305</TotalDancePoints>
+ <NumExtraStagesPassed>0</NumExtraStagesPassed>
+ <NumExtraStagesFailed>0</NumExtraStagesFailed>
+-<NumToasties>17</NumToasties>
+-<TotalTapsAndHolds>671039</TotalTapsAndHolds>
+-<TotalJumps>32970</TotalJumps>
+-<TotalHolds>62205</TotalHolds>
++<NumToasties>18</NumToasties>
++<TotalTapsAndHolds>676147</TotalTapsAndHolds>
++<TotalJumps>33239</TotalJumps>
++<TotalHolds>62461</TotalHolds>
+ <TotalRolls>2815</TotalRolls>
+ <TotalMines>8447</TotalMines>
+ <TotalHands>497</TotalHands>
+@@ -44,17 +44,17 @@
+ </DefaultModifiers>
+ <Unlocks/>
+ <NumSongsPlayedByPlayMode>
+-<Regular>1484</Regular>
++<Regular>1494</Regular>
+ </NumSongsPlayedByPlayMode>
+ <NumSongsPlayedByStyle>
+-<Style Game='dance' Style='single'>1464</Style>
++<Style Game='dance' Style='single'>1474</Style>
+ <Style Game='dance' Style='versus'>20</Style>
+ </NumSongsPlayedByStyle>
+ <NumSongsPlayedByDifficulty>
+ <Beginner>31</Beginner>
+-<Easy>95</Easy>
++<Easy>96</Easy>
+ <Medium>189</Medium>
+-<Hard>738</Hard>
++<Hard>747</Hard>
+ <Challenge>425</Challenge>
+ <Edit>6</Edit>
+ </NumSongsPlayedByDifficulty>
+@@ -64,9 +64,9 @@
+ <Meter3>10</Meter3>
+ <Meter4>6</Meter4>
+ <Meter5>8</Meter5>
+-<Meter6>23</Meter6>
+-<Meter7>139</Meter7>
+-<Meter8>446</Meter8>
++<Meter6>24</Meter6>
++<Meter7>142</Meter7>
++<Meter8>452</Meter8>
+ <Meter9>578</Meter9>
+ <Meter10>197</Meter10>
+ <Meter11>28</Meter11>
+@@ -74,16 +74,16 @@
+ <Meter13>10</Meter13>
+ <Meter14>3</Meter14>
+ </NumSongsPlayedByMeter>
+-<NumTotalSongsPlayed>1484</NumTotalSongsPlayed>
++<NumTotalSongsPlayed>1494</NumTotalSongsPlayed>
+ <NumStagesPassedByPlayMode>
+-<Regular>1351</Regular>
++<Regular>1361</Regular>
+ </NumStagesPassedByPlayMode>
+ <NumStagesPassedByGrade>
+-<Tier04>10</Tier04>
+-<Tier05>47</Tier05>
+-<Tier06>102</Tier06>
+-<Tier07>216</Tier07>
+-<Tier08>212</Tier08>
++<Tier04>11</Tier04>
++<Tier05>48</Tier05>
++<Tier06>106</Tier06>
++<Tier07>218</Tier07>
++<Tier08>214</Tier08>
+ <Tier09>196</Tier09>
+ <Tier10>149</Tier10>
+ <Tier11>157</Tier11>
+@@ -1823,9 +1823,59 @@
+ <Song Dir='Songs/80s Greatest Hits Volume 1/Im Gonna Be (500 Miles)/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>1</NumTimesPlayed>
+-<LastPlayed>2025-05-20</LastPlayed>
+-<HighGrade>Tier10</HighGrade>
++<NumTimesPlayed>2</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier08</HighGrade>
++<HighScore>
++<Name>KYLE</Name>
++<Grade>Tier08</Grade>
++<Score>83</Score>
++<PercentDP>0.874400</PercentDP>
++<SurviveSeconds>148.511978</SurviveSeconds>
++<MaxCombo>251</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:27:27</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>4</Miss>
++<W5>1</W5>
++<W4>2</W4>
++<W3>40</W3>
++<W2>98</W2>
++<W1>284</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>67</Held>
++<MissedHold>1</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.896552</Stream>
++<Voltage>0.575078</Voltage>
++<Air>0.971429</Air>
++<Freeze>0.985294</Freeze>
++<Chaos>0.874447</Chaos>
++<Notes>459.000000</Notes>
++<TapsAndHolds>424</TapsAndHolds>
++<Jumps>35</Jumps>
++<Holds>67</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++</HighScore>
+ <HighScore>
+ <Name>KYLE</Name>
+ <Grade>Tier10</Grade>
+@@ -1882,9 +1932,59 @@
+ <Song Dir='Songs/80s Greatest Hits Volume 1/It&apos;s Tricky/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>7</NumTimesPlayed>
+-<LastPlayed>2026-06-27</LastPlayed>
+-<HighGrade>Tier07</HighGrade>
++<NumTimesPlayed>8</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier06</HighGrade>
++<HighScore>
++<Name>KYLE</Name>
++<Grade>Tier06</Grade>
++<Score>100</Score>
++<PercentDP>0.923100</PercentDP>
++<SurviveSeconds>148.036148</SurviveSeconds>
++<MaxCombo>394</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:30:34</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>2</Miss>
++<W5>0</W5>
++<W4>0</W4>
++<W3>26</W3>
++<W2>109</W2>
++<W1>422</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>16</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.949212</Stream>
++<Voltage>0.691322</Voltage>
++<Air>0.916667</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.923130</Chaos>
++<Notes>568.000000</Notes>
++<TapsAndHolds>557</TapsAndHolds>
++<Jumps>12</Jumps>
++<Holds>16</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++</HighScore>
+ <HighScore>
+ <Name>KYLE</Name>
+ <Grade>Tier07</Grade>
+@@ -1985,56 +2085,6 @@
+ <LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+ <Disqualified>0</Disqualified>
+ </HighScore>
+-<HighScore>
+-<Name>KYLE</Name>
+-<Grade>Tier08</Grade>
+-<Score>97</Score>
+-<PercentDP>0.881000</PercentDP>
+-<SurviveSeconds>148.568253</SurviveSeconds>
+-<MaxCombo>280</MaxCombo>
+-<StageAward></StageAward>
+-<PeakComboAward></PeakComboAward>
+-<Modifiers>NoHideLights, C600, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
+-<DateTime>2026-04-26 12:08:36</DateTime>
+-<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
+-<MachineGuid>403d15c592378cca</MachineGuid>
+-<ProductID>1</ProductID>
+-<TapNoteScores>
+-<HitMine>0</HitMine>
+-<AvoidMine>0</AvoidMine>
+-<CheckpointMiss>0</CheckpointMiss>
+-<Miss>1</Miss>
+-<W5>0</W5>
+-<W4>5</W4>
+-<W3>49</W3>
+-<W2>153</W2>
+-<W1>351</W1>
+-<CheckpointHit>0</CheckpointHit>
+-</TapNoteScores>
+-<HoldNoteScores>
+-<LetGo>0</LetGo>
+-<Held>16</Held>
+-<MissedHold>0</MissedHold>
+-</HoldNoteScores>
+-<RadarValues>
+-<Stream>0.901926</Stream>
+-<Voltage>0.501656</Voltage>
+-<Air>1.000000</Air>
+-<Freeze>1.000000</Freeze>
+-<Chaos>0.881043</Chaos>
+-<Notes>569.000000</Notes>
+-<TapsAndHolds>558</TapsAndHolds>
+-<Jumps>12</Jumps>
+-<Holds>16</Holds>
+-<Mines>0</Mines>
+-<Hands>0</Hands>
+-<Rolls>0</Rolls>
+-<Lifts>0</Lifts>
+-<Fakes>0</Fakes>
+-</RadarValues>
+-<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
+-<Disqualified>0</Disqualified>
+-</HighScore>
+ </HighScoreList>
+ </Steps>
+ </Song>
+@@ -3405,6 +3455,65 @@
+ </HighScoreList>
+ </Steps>
+ </Song>
++<Song Dir='Songs/80s Greatest Hits Volume 1/Sledgehammer/'>
++<Steps Difficulty='Hard' StepsType='dance-single'>
++<HighScoreList>
++<NumTimesPlayed>1</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier04</HighGrade>
++<HighScore>
++<Name>KYLE</Name>
++<Grade>Tier04</Grade>
++<Score>50</Score>
++<PercentDP>0.965800</PercentDP>
++<SurviveSeconds>103.593132</SurviveSeconds>
++<MaxCombo>269</MaxCombo>
++<StageAward>SingleDigitW3</StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:33:17</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>0</Miss>
++<W5>0</W5>
++<W4>0</W4>
++<W3>3</W3>
++<W2>41</W2>
++<W1>204</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>45</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.985130</Stream>
++<Voltage>0.999726</Voltage>
++<Air>1.000000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.965870</Chaos>
++<Notes>268.000000</Notes>
++<TapsAndHolds>248</TapsAndHolds>
++<Jumps>21</Jumps>
++<Holds>45</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++</HighScore>
++</HighScoreList>
++</Steps>
++</Song>
+ <Song Dir='Songs/80s Greatest Hits Volume 1/Summer of 69/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+@@ -13547,9 +13656,59 @@
+ <Song Dir='Songs/Ben Speirs&apos; SPEIRMIX GALAXY/Bills/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>1</NumTimesPlayed>
+-<LastPlayed>2025-07-08</LastPlayed>
+-<HighGrade>Tier09</HighGrade>
++<NumTimesPlayed>2</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier07</HighGrade>
++<HighScore>
++<Name>KYLE</Name>
++<Grade>Tier07</Grade>
++<Score>87</Score>
++<PercentDP>0.904200</PercentDP>
++<SurviveSeconds>132.861908</SurviveSeconds>
++<MaxCombo>193</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 12:07:58</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>1</Miss>
++<W5>1</W5>
++<W4>2</W4>
++<W3>25</W3>
++<W2>113</W2>
++<W1>310</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>20</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.937500</Stream>
++<Voltage>0.391529</Voltage>
++<Air>0.931818</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.904237</Chaos>
++<Notes>494.000000</Notes>
++<TapsAndHolds>451</TapsAndHolds>
++<Jumps>44</Jumps>
++<Holds>20</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++</HighScore>
+ <HighScore>
+ <Name>KYLE</Name>
+ <Grade>Tier09</Grade>
+@@ -13988,9 +14147,59 @@
+ <Song Dir='Songs/Ben Speirs&apos; SPEIRMIX GALAXY/Cake By The Ocean/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>1</NumTimesPlayed>
+-<LastPlayed>2025-12-08</LastPlayed>
+-<HighGrade>Tier08</HighGrade>
++<NumTimesPlayed>2</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier07</HighGrade>
++<HighScore>
++<Name>KYLE</Name>
++<Grade>Tier07</Grade>
++<Score>76</Score>
++<PercentDP>0.898900</PercentDP>
++<SurviveSeconds>131.674408</SurviveSeconds>
++<MaxCombo>192</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 12:14:04</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>2</Miss>
++<W5>0</W5>
++<W4>3</W4>
++<W3>26</W3>
++<W2>110</W2>
++<W1>314</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>14</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.932673</Stream>
++<Voltage>0.394850</Voltage>
++<Air>0.940000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.898934</Chaos>
++<Notes>503.000000</Notes>
++<TapsAndHolds>454</TapsAndHolds>
++<Jumps>50</Jumps>
++<Holds>14</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++</HighScore>
+ <HighScore>
+ <Name>KYLE</Name>
+ <Grade>Tier08</Grade>
+@@ -14930,12 +15139,62 @@
+ <Song Dir='Songs/Ben Speirs&apos; SPEIRMIX GALAXY/Peanut Butter Jelly/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>4</NumTimesPlayed>
+-<LastPlayed>2025-12-08</LastPlayed>
++<NumTimesPlayed>5</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
+ <HighGrade>Tier05</HighGrade>
+ <HighScore>
+ <Name>KYLE</Name>
+ <Grade>Tier05</Grade>
++<Score>85</Score>
++<PercentDP>0.947600</PercentDP>
++<SurviveSeconds>137.824829</SurviveSeconds>
++<MaxCombo>456</MaxCombo>
++<StageAward>FullComboW3</StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 12:23:19</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>0</Miss>
++<W5>0</W5>
++<W4>0</W4>
++<W3>16</W3>
++<W2>78</W2>
++<W1>352</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>35</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.964912</Stream>
++<Voltage>0.999730</Voltage>
++<Air>1.000000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.947609</Chaos>
++<Notes>456.000000</Notes>
++<TapsAndHolds>446</TapsAndHolds>
++<Jumps>10</Jumps>
++<Holds>35</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++</HighScore>
++<HighScore>
++<Name>KYLE</Name>
++<Grade>Tier05</Grade>
+ <Score>99</Score>
+ <PercentDP>0.947100</PercentDP>
+ <SurviveSeconds>137.534073</SurviveSeconds>
+@@ -15438,6 +15697,65 @@
+ </HighScoreList>
+ </Steps>
+ </Song>
++<Song Dir='Songs/Ben Speirs&apos; SPEIRMIX/Hello/'>
++<Steps Difficulty='Hard' StepsType='dance-single'>
++<HighScoreList>
++<NumTimesPlayed>3</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier06</HighGrade>
++<HighScore>
++<Name>KYLE</Name>
++<Grade>Tier06</Grade>
++<Score>62</Score>
++<PercentDP>0.930000</PercentDP>
++<SurviveSeconds>114.802406</SurviveSeconds>
++<MaxCombo>238</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:47:04</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>0</Miss>
++<W5>1</W5>
++<W4>0</W4>
++<W3>9</W3>
++<W2>91</W2>
++<W1>246</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>22</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.966234</Stream>
++<Voltage>0.643169</Voltage>
++<Air>1.000000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.930081</Chaos>
++<Notes>383.000000</Notes>
++<TapsAndHolds>346</TapsAndHolds>
++<Jumps>38</Jumps>
++<Holds>22</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++</HighScore>
++</HighScoreList>
++</Steps>
++</Song>
+ <Song Dir='Songs/Ben Speirs&apos; SPEIRMIX/It&apos;s The End Of The World/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+@@ -15497,6 +15815,65 @@
+ </HighScoreList>
+ </Steps>
+ </Song>
++<Song Dir='Songs/Ben Speirs&apos; SPEIRMIX/Mr Saxobeat/'>
++<Steps Difficulty='Hard' StepsType='dance-single'>
++<HighScoreList>
++<NumTimesPlayed>1</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier06</HighGrade>
++<HighScore>
++<Name>KYLE</Name>
++<Grade>Tier06</Grade>
++<Score>77</Score>
++<PercentDP>0.931500</PercentDP>
++<SurviveSeconds>116.631454</SurviveSeconds>
++<MaxCombo>262</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:50:43</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>0</Miss>
++<W5>0</W5>
++<W4>1</W4>
++<W3>17</W3>
++<W2>70</W2>
++<W1>278</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>2</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.946292</Stream>
++<Voltage>0.663988</Voltage>
++<Air>0.960000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.931522</Chaos>
++<Notes>390.000000</Notes>
++<TapsAndHolds>366</TapsAndHolds>
++<Jumps>25</Jumps>
++<Holds>2</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++</HighScore>
++</HighScoreList>
++</Steps>
++</Song>
+ <Song Dir='Songs/Ben Speirs&apos; SPEIRMIX/One Step Beyond/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+@@ -15618,9 +15995,59 @@
+ <Song Dir='Songs/Ben Speirs&apos; SPEIRMIX/Your Girlfriend Sucks/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>1</NumTimesPlayed>
+-<LastPlayed>2025-07-05</LastPlayed>
+-<HighGrade>Tier11</HighGrade>
++<NumTimesPlayed>2</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier08</HighGrade>
++<HighScore>
++<Name>KYLE</Name>
++<Grade>Tier08</Grade>
++<Score>73</Score>
++<PercentDP>0.863100</PercentDP>
++<SurviveSeconds>104.357681</SurviveSeconds>
++<MaxCombo>165</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:54:12</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>1</Miss>
++<W5>2</W5>
++<W4>3</W4>
++<W3>45</W3>
++<W2>101</W2>
++<W1>254</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>1</LetGo>
++<Held>24</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.875283</Stream>
++<Voltage>0.382548</Voltage>
++<Air>0.885714</Air>
++<Freeze>0.960000</Freeze>
++<Chaos>0.863109</Chaos>
++<Notes>437.000000</Notes>
++<TapsAndHolds>403</TapsAndHolds>
++<Jumps>34</Jumps>
++<Holds>24</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++</HighScore>
+ <HighScore>
+ <Name>KYLE</Name>
+ <Grade>Tier11</Grade>
+@@ -60214,8 +60641,8 @@
+ <Song Dir='Songs/State of Trance/The Lyran/'>
+ <Steps Difficulty='Easy' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>3</NumTimesPlayed>
+-<LastPlayed>2025-08-15</LastPlayed>
++<NumTimesPlayed>4</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
+ <HighGrade>Tier05</HighGrade>
+ <HighScore>
+ <Name>KYLE</Name>
+@@ -60269,6 +60696,56 @@
+ </HighScore>
+ <HighScore>
+ <Name>KYLE</Name>
++<Grade>Tier06</Grade>
++<Score>281</Score>
++<PercentDP>0.934400</PercentDP>
++<SurviveSeconds>344.064636</SurviveSeconds>
++<MaxCombo>556</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 12:33:57</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>6</Miss>
++<W5>1</W5>
++<W4>2</W4>
++<W3>25</W3>
++<W2>271</W2>
++<W1>1115</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>11</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.976056</Stream>
++<Voltage>0.387495</Voltage>
++<Air>0.000000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.934451</Chaos>
++<Notes>1413.000000</Notes>
++<TapsAndHolds>1413</TapsAndHolds>
++<Jumps>0</Jumps>
++<Holds>11</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++</HighScore>
++<HighScore>
++<Name>KYLE</Name>
+ <Grade>Tier08</Grade>
+ <Score>293</Score>
+ <PercentDP>0.872200</PercentDP>
+@@ -68847,6 +69324,14 @@
+ </HighScoreList>
+ </Steps>
+ </Song>
++<Song Dir='Songs/Turtle Streams/Now I&apos;m in It/'>
++<Steps Difficulty='Medium' StepsType='dance-single'>
++<HighScoreList>
++<NumTimesPlayed>1</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++</HighScoreList>
++</Steps>
++</Song>
+ <Song Dir='Songs/Turtle Streams/Speed or Perish/'>
+ <Steps Difficulty='Beginner' StepsType='dance-single'>
+ <HighScoreList>
+@@ -71105,5 +71590,6 @@
+ <CaloriesBurned Date='2026-12-04'>501.043610</CaloriesBurned>
+ <CaloriesBurned Date='2026-12-06'>586.502380</CaloriesBurned>
+ <CaloriesBurned Date='2026-12-07'>267.895935</CaloriesBurned>
++<CaloriesBurned Date='2026-12-12'>901.059143</CaloriesBurned>
+ </CalorieData>
+ </Stats>
+```
+
+### ITGMania/SaveAppData/LocalProfiles/00000002/Type.ini
+
+Per-profile save data.
+
+```diff
+diff --git a/ITGMania/SaveAppData/LocalProfiles/00000002/Type.ini b/ITGMania/SaveAppData/LocalProfiles/00000002/Type.ini
+index b7465b0..9e06ee5 100644
+--- a/ITGMania/SaveAppData/LocalProfiles/00000002/Type.ini
++++ b/ITGMania/SaveAppData/LocalProfiles/00000002/Type.ini
+@@ -1,6 +1,6 @@
+ [ListPosition]
+ CreationTime=2026-07-02 20:50:45
+-LastPlayedDate=2026-12-07 15:45:10
++LastPlayedDate=2026-12-12 12:34:13
+ Priority=2
+ Type=Normal
+ 
+```
+
+### ITGMania/SaveAppData/MachineProfile/Stats.xml
+
+Machine-level profile and stats.
+
+```diff
+diff --git a/ITGMania/SaveAppData/MachineProfile/Stats.xml b/ITGMania/SaveAppData/MachineProfile/Stats.xml
+index 82c1d28..115e508 100644
+--- a/ITGMania/SaveAppData/MachineProfile/Stats.xml
++++ b/ITGMania/SaveAppData/MachineProfile/Stats.xml
+@@ -18,22 +18,22 @@
+ <Song Dir=''/>
+ <Course/>
+ <CurrentCombo>0</CurrentCombo>
+-<TotalSessions>2865</TotalSessions>
+-<TotalSessionSeconds>1184410</TotalSessionSeconds>
+-<TotalGameplaySeconds>585637</TotalGameplaySeconds>
+-<TotalCaloriesBurned>214171.734375</TotalCaloriesBurned>
++<TotalSessions>2870</TotalSessions>
++<TotalSessionSeconds>1187267</TotalSessionSeconds>
++<TotalGameplaySeconds>587114</TotalGameplaySeconds>
++<TotalCaloriesBurned>215072.812500</TotalCaloriesBurned>
+ <GoalType>0</GoalType>
+ <GoalCalories>0</GoalCalories>
+ <GoalSeconds>0</GoalSeconds>
+ <LastPlayedMachineGuid>403d15c592378cca</LastPlayedMachineGuid>
+-<LastPlayedDate>2026-12-09</LastPlayedDate>
+-<TotalDancePoints>8336657</TotalDancePoints>
++<LastPlayedDate>2026-12-12</LastPlayedDate>
++<TotalDancePoints>8361396</TotalDancePoints>
+ <NumExtraStagesPassed>0</NumExtraStagesPassed>
+ <NumExtraStagesFailed>0</NumExtraStagesFailed>
+-<NumToasties>880</NumToasties>
+-<TotalTapsAndHolds>1805669</TotalTapsAndHolds>
+-<TotalJumps>110295</TotalJumps>
+-<TotalHolds>177232</TotalHolds>
++<NumToasties>881</NumToasties>
++<TotalTapsAndHolds>1810777</TotalTapsAndHolds>
++<TotalJumps>110564</TotalJumps>
++<TotalHolds>177488</TotalHolds>
+ <TotalRolls>7345</TotalRolls>
+ <TotalMines>70062</TotalMines>
+ <TotalHands>3466</TotalHands>
+@@ -41,16 +41,16 @@
+ <DefaultModifiers/>
+ <Unlocks/>
+ <NumSongsPlayedByPlayMode>
+-<Regular>4323</Regular>
++<Regular>4333</Regular>
+ </NumSongsPlayedByPlayMode>
+ <NumSongsPlayedByStyle>
+-<Style Game='dance' Style='single'>2728</Style>
++<Style Game='dance' Style='single'>2738</Style>
+ </NumSongsPlayedByStyle>
+ <NumSongsPlayedByDifficulty>
+ <Beginner>362</Beginner>
+-<Easy>707</Easy>
++<Easy>708</Easy>
+ <Medium>753</Medium>
+-<Hard>1252</Hard>
++<Hard>1261</Hard>
+ <Challenge>1243</Challenge>
+ <Edit>6</Edit>
+ </NumSongsPlayedByDifficulty>
+@@ -60,9 +60,9 @@
+ <Meter3>294</Meter3>
+ <Meter4>183</Meter4>
+ <Meter5>191</Meter5>
+-<Meter6>327</Meter6>
+-<Meter7>481</Meter7>
+-<Meter8>584</Meter8>
++<Meter6>328</Meter6>
++<Meter7>484</Meter7>
++<Meter8>590</Meter8>
+ <Meter9>942</Meter9>
+ <Meter10>476</Meter10>
+ <Meter11>219</Meter11>
+@@ -71,19 +71,19 @@
+ <Meter14>22</Meter14>
+ <Meter15>1</Meter15>
+ </NumSongsPlayedByMeter>
+-<NumTotalSongsPlayed>4323</NumTotalSongsPlayed>
++<NumTotalSongsPlayed>4333</NumTotalSongsPlayed>
+ <NumStagesPassedByPlayMode>
+-<Regular>3556</Regular>
++<Regular>3566</Regular>
+ </NumStagesPassedByPlayMode>
+ <NumStagesPassedByGrade>
+ <Tier01>2</Tier01>
+ <Tier02>95</Tier02>
+ <Tier03>219</Tier03>
+-<Tier04>312</Tier04>
+-<Tier05>191</Tier05>
+-<Tier06>200</Tier06>
+-<Tier07>326</Tier07>
+-<Tier08>327</Tier08>
++<Tier04>313</Tier04>
++<Tier05>192</Tier05>
++<Tier06>204</Tier06>
++<Tier07>328</Tier07>
++<Tier08>329</Tier08>
+ <Tier09>315</Tier09>
+ <Tier10>263</Tier10>
+ <Tier11>309</Tier11>
+@@ -4420,20 +4420,20 @@
+ <Song Dir='Songs/80s Greatest Hits Volume 1/Im Gonna Be (500 Miles)/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>1</NumTimesPlayed>
+-<LastPlayed>2025-05-20</LastPlayed>
+-<HighGrade>Tier10</HighGrade>
++<NumTimesPlayed>2</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier08</HighGrade>
+ <HighScore>
+ <Name>KYLE</Name>
+-<Grade>Tier10</Grade>
+-<Score>71</Score>
+-<PercentDP>0.819300</PercentDP>
+-<SurviveSeconds>147.523773</SurviveSeconds>
+-<MaxCombo>124</MaxCombo>
++<Grade>Tier08</Grade>
++<Score>83</Score>
++<PercentDP>0.874400</PercentDP>
++<SurviveSeconds>148.511978</SurviveSeconds>
++<MaxCombo>251</MaxCombo>
+ <StageAward></StageAward>
+ <PeakComboAward></PeakComboAward>
+-<Modifiers>NoHideLights, C565, 10% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
+-<DateTime>2025-05-20 17:32:52</DateTime>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:27:27</DateTime>
+ <PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
+ <MachineGuid>403d15c592378cca</MachineGuid>
+ <ProductID>1</ProductID>
+@@ -4441,12 +4441,12 @@
+ <HitMine>0</HitMine>
+ <AvoidMine>0</AvoidMine>
+ <CheckpointMiss>0</CheckpointMiss>
+-<Miss>2</Miss>
+-<W5>2</W5>
+-<W4>4</W4>
+-<W3>78</W3>
+-<W2>134</W2>
+-<W1>209</W1>
++<Miss>4</Miss>
++<W5>1</W5>
++<W4>2</W4>
++<W3>40</W3>
++<W2>98</W2>
++<W1>284</W1>
+ <CheckpointHit>0</CheckpointHit>
+ </TapNoteScores>
+ <HoldNoteScores>
+@@ -4455,13 +4455,13 @@
+ <MissedHold>1</MissedHold>
+ </HoldNoteScores>
+ <RadarValues>
+-<Stream>0.812500</Stream>
+-<Voltage>0.257788</Voltage>
+-<Air>0.914286</Air>
++<Stream>0.896552</Stream>
++<Voltage>0.575078</Voltage>
++<Air>0.971429</Air>
+ <Freeze>0.985294</Freeze>
+-<Chaos>0.819316</Chaos>
+-<Notes>460.000000</Notes>
+-<TapsAndHolds>425</TapsAndHolds>
++<Chaos>0.874447</Chaos>
++<Notes>459.000000</Notes>
++<TapsAndHolds>424</TapsAndHolds>
+ <Jumps>35</Jumps>
+ <Holds>67</Holds>
+ <Mines>0</Mines>
+@@ -4485,20 +4485,20 @@
+ </Steps>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>7</NumTimesPlayed>
+-<LastPlayed>2026-06-27</LastPlayed>
+-<HighGrade>Tier07</HighGrade>
++<NumTimesPlayed>8</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier06</HighGrade>
+ <HighScore>
+ <Name>KYLE</Name>
+-<Grade>Tier07</Grade>
+-<Score>97</Score>
+-<PercentDP>0.897700</PercentDP>
+-<SurviveSeconds>147.710007</SurviveSeconds>
+-<MaxCombo>278</MaxCombo>
++<Grade>Tier06</Grade>
++<Score>100</Score>
++<PercentDP>0.923100</PercentDP>
++<SurviveSeconds>148.036148</SurviveSeconds>
++<MaxCombo>394</MaxCombo>
+ <StageAward></StageAward>
+ <PeakComboAward></PeakComboAward>
+-<Modifiers>NoHideLights, C580, 10% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
+-<DateTime>2025-08-22 13:02:59</DateTime>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:30:34</DateTime>
+ <PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
+ <MachineGuid>403d15c592378cca</MachineGuid>
+ <ProductID>1</ProductID>
+@@ -4506,12 +4506,12 @@
+ <HitMine>0</HitMine>
+ <AvoidMine>0</AvoidMine>
+ <CheckpointMiss>0</CheckpointMiss>
+-<Miss>1</Miss>
++<Miss>2</Miss>
+ <W5>0</W5>
+-<W4>5</W4>
+-<W3>45</W3>
+-<W2>117</W2>
+-<W1>391</W1>
++<W4>0</W4>
++<W3>26</W3>
++<W2>109</W2>
++<W1>422</W1>
+ <CheckpointHit>0</CheckpointHit>
+ </TapNoteScores>
+ <HoldNoteScores>
+@@ -4520,13 +4520,13 @@
+ <MissedHold>0</MissedHold>
+ </HoldNoteScores>
+ <RadarValues>
+-<Stream>0.910683</Stream>
+-<Voltage>0.478597</Voltage>
+-<Air>0.833333</Air>
++<Stream>0.949212</Stream>
++<Voltage>0.691322</Voltage>
++<Air>0.916667</Air>
+ <Freeze>1.000000</Freeze>
+-<Chaos>0.897739</Chaos>
+-<Notes>570.000000</Notes>
+-<TapsAndHolds>558</TapsAndHolds>
++<Chaos>0.923130</Chaos>
++<Notes>568.000000</Notes>
++<TapsAndHolds>557</TapsAndHolds>
+ <Jumps>12</Jumps>
+ <Holds>16</Holds>
+ <Mines>0</Mines>
+@@ -5377,6 +5377,65 @@
+ </HighScoreList>
+ </Steps>
+ </Song>
++<Song Dir='Songs/80s Greatest Hits Volume 1/Sledgehammer/'>
++<Steps Difficulty='Hard' StepsType='dance-single'>
++<HighScoreList>
++<NumTimesPlayed>1</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier04</HighGrade>
++<HighScore>
++<Name>KYLE</Name>
++<Grade>Tier04</Grade>
++<Score>50</Score>
++<PercentDP>0.965800</PercentDP>
++<SurviveSeconds>103.593132</SurviveSeconds>
++<MaxCombo>269</MaxCombo>
++<StageAward>SingleDigitW3</StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:33:17</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>0</Miss>
++<W5>0</W5>
++<W4>0</W4>
++<W3>3</W3>
++<W2>41</W2>
++<W1>204</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>45</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.985130</Stream>
++<Voltage>0.999726</Voltage>
++<Air>1.000000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.965870</Chaos>
++<Notes>268.000000</Notes>
++<TapsAndHolds>248</TapsAndHolds>
++<Jumps>21</Jumps>
++<Holds>45</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++</HighScore>
++</HighScoreList>
++</Steps>
++</Song>
+ <Song Dir='Songs/80s Greatest Hits Volume 1/Summer of 69/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+@@ -16519,20 +16578,20 @@
+ </Steps>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>1</NumTimesPlayed>
+-<LastPlayed>2025-07-08</LastPlayed>
+-<HighGrade>Tier09</HighGrade>
++<NumTimesPlayed>2</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier07</HighGrade>
+ <HighScore>
+ <Name>KYLE</Name>
+-<Grade>Tier09</Grade>
+-<Score>81</Score>
+-<PercentDP>0.852500</PercentDP>
+-<SurviveSeconds>132.627335</SurviveSeconds>
+-<MaxCombo>205</MaxCombo>
++<Grade>Tier07</Grade>
++<Score>87</Score>
++<PercentDP>0.904200</PercentDP>
++<SurviveSeconds>132.861908</SurviveSeconds>
++<MaxCombo>193</MaxCombo>
+ <StageAward></StageAward>
+ <PeakComboAward></PeakComboAward>
+-<Modifiers>NoHideLights, C580, 10% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
+-<DateTime>2025-07-08 18:03:05</DateTime>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 12:07:58</DateTime>
+ <PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
+ <MachineGuid>403d15c592378cca</MachineGuid>
+ <ProductID>1</ProductID>
+@@ -16540,29 +16599,29 @@
+ <HitMine>0</HitMine>
+ <AvoidMine>0</AvoidMine>
+ <CheckpointMiss>0</CheckpointMiss>
+-<Miss>2</Miss>
+-<W5>4</W5>
+-<W4>5</W4>
+-<W3>43</W3>
+-<W2>111</W2>
+-<W1>287</W1>
++<Miss>1</Miss>
++<W5>1</W5>
++<W4>2</W4>
++<W3>25</W3>
++<W2>113</W2>
++<W1>310</W1>
+ <CheckpointHit>0</CheckpointHit>
+ </TapNoteScores>
+ <HoldNoteScores>
+ <LetGo>0</LetGo>
+-<Held>19</Held>
+-<MissedHold>1</MissedHold>
++<Held>20</Held>
++<MissedHold>0</MissedHold>
+ </HoldNoteScores>
+ <RadarValues>
+-<Stream>0.881048</Stream>
+-<Voltage>0.414023</Voltage>
+-<Air>0.750000</Air>
+-<Freeze>0.950000</Freeze>
+-<Chaos>0.852542</Chaos>
+-<Notes>489.000000</Notes>
+-<TapsAndHolds>446</TapsAndHolds>
+-<Jumps>42</Jumps>
+-<Holds>19</Holds>
++<Stream>0.937500</Stream>
++<Voltage>0.391529</Voltage>
++<Air>0.931818</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.904237</Chaos>
++<Notes>494.000000</Notes>
++<TapsAndHolds>451</TapsAndHolds>
++<Jumps>44</Jumps>
++<Holds>20</Holds>
+ <Mines>0</Mines>
+ <Hands>0</Hands>
+ <Rolls>0</Rolls>
+@@ -17728,20 +17787,20 @@
+ <Song Dir='Songs/Ben Speirs&apos; SPEIRMIX GALAXY/Cake By The Ocean/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>1</NumTimesPlayed>
+-<LastPlayed>2025-12-08</LastPlayed>
+-<HighGrade>Tier08</HighGrade>
++<NumTimesPlayed>2</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier07</HighGrade>
+ <HighScore>
+ <Name>KYLE</Name>
+-<Grade>Tier08</Grade>
+-<Score>84</Score>
+-<PercentDP>0.866000</PercentDP>
+-<SurviveSeconds>131.381760</SurviveSeconds>
+-<MaxCombo>146</MaxCombo>
++<Grade>Tier07</Grade>
++<Score>76</Score>
++<PercentDP>0.898900</PercentDP>
++<SurviveSeconds>131.674408</SurviveSeconds>
++<MaxCombo>192</MaxCombo>
+ <StageAward></StageAward>
+ <PeakComboAward></PeakComboAward>
+-<Modifiers>NoHideLights, C585, 10% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
+-<DateTime>2025-12-08 18:01:03</DateTime>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 12:14:04</DateTime>
+ <PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
+ <MachineGuid>403d15c592378cca</MachineGuid>
+ <ProductID>1</ProductID>
+@@ -17749,12 +17808,12 @@
+ <HitMine>0</HitMine>
+ <AvoidMine>0</AvoidMine>
+ <CheckpointMiss>0</CheckpointMiss>
+-<Miss>4</Miss>
++<Miss>2</Miss>
+ <W5>0</W5>
+-<W4>2</W4>
+-<W3>42</W3>
++<W4>3</W4>
++<W3>26</W3>
+ <W2>110</W2>
+-<W1>297</W1>
++<W1>314</W1>
+ <CheckpointHit>0</CheckpointHit>
+ </TapNoteScores>
+ <HoldNoteScores>
+@@ -17763,13 +17822,13 @@
+ <MissedHold>0</MissedHold>
+ </HoldNoteScores>
+ <RadarValues>
+-<Stream>0.902970</Stream>
+-<Voltage>0.290177</Voltage>
+-<Air>0.960000</Air>
++<Stream>0.932673</Stream>
++<Voltage>0.394850</Voltage>
++<Air>0.940000</Air>
+ <Freeze>1.000000</Freeze>
+-<Chaos>0.866098</Chaos>
+-<Notes>501.000000</Notes>
+-<TapsAndHolds>451</TapsAndHolds>
++<Chaos>0.898934</Chaos>
++<Notes>503.000000</Notes>
++<TapsAndHolds>454</TapsAndHolds>
+ <Jumps>50</Jumps>
+ <Holds>14</Holds>
+ <Mines>0</Mines>
+@@ -23961,20 +24020,20 @@
+ </Steps>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>4</NumTimesPlayed>
+-<LastPlayed>2025-12-08</LastPlayed>
++<NumTimesPlayed>5</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
+ <HighGrade>Tier05</HighGrade>
+ <HighScore>
+ <Name>KYLE</Name>
+ <Grade>Tier05</Grade>
+-<Score>99</Score>
+-<PercentDP>0.947100</PercentDP>
+-<SurviveSeconds>137.534073</SurviveSeconds>
+-<MaxCombo>441</MaxCombo>
+-<StageAward></StageAward>
++<Score>85</Score>
++<PercentDP>0.947600</PercentDP>
++<SurviveSeconds>137.824829</SurviveSeconds>
++<MaxCombo>456</MaxCombo>
++<StageAward>FullComboW3</StageAward>
+ <PeakComboAward></PeakComboAward>
+-<Modifiers>NoHideLights, C585, 10% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
+-<DateTime>2025-12-08 18:39:20</DateTime>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 12:23:19</DateTime>
+ <PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
+ <MachineGuid>403d15c592378cca</MachineGuid>
+ <ProductID>1</ProductID>
+@@ -23982,12 +24041,12 @@
+ <HitMine>0</HitMine>
+ <AvoidMine>0</AvoidMine>
+ <CheckpointMiss>0</CheckpointMiss>
+-<Miss>1</Miss>
++<Miss>0</Miss>
+ <W5>0</W5>
+-<W4>1</W4>
+-<W3>7</W3>
+-<W2>84</W2>
+-<W1>353</W1>
++<W4>0</W4>
++<W3>16</W3>
++<W2>78</W2>
++<W1>352</W1>
+ <CheckpointHit>0</CheckpointHit>
+ </TapNoteScores>
+ <HoldNoteScores>
+@@ -23996,13 +24055,13 @@
+ <MissedHold>0</MissedHold>
+ </HoldNoteScores>
+ <RadarValues>
+-<Stream>0.980263</Stream>
+-<Voltage>0.967947</Voltage>
++<Stream>0.964912</Stream>
++<Voltage>0.999730</Voltage>
+ <Air>1.000000</Air>
+ <Freeze>1.000000</Freeze>
+-<Chaos>0.947193</Chaos>
+-<Notes>455.000000</Notes>
+-<TapsAndHolds>445</TapsAndHolds>
++<Chaos>0.947609</Chaos>
++<Notes>456.000000</Notes>
++<TapsAndHolds>446</TapsAndHolds>
+ <Jumps>10</Jumps>
+ <Holds>35</Holds>
+ <Mines>0</Mines>
+@@ -27152,9 +27211,59 @@
+ <Song Dir='Songs/Ben Speirs&apos; SPEIRMIX/Hello/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>3</NumTimesPlayed>
+-<LastPlayed>2025-08-04</LastPlayed>
+-<HighGrade>Tier11</HighGrade>
++<NumTimesPlayed>6</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier06</HighGrade>
++<HighScore>
++<Name>KYLE</Name>
++<Grade>Tier06</Grade>
++<Score>62</Score>
++<PercentDP>0.930000</PercentDP>
++<SurviveSeconds>114.802406</SurviveSeconds>
++<MaxCombo>238</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:47:04</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>0</Miss>
++<W5>1</W5>
++<W4>0</W4>
++<W3>9</W3>
++<W2>91</W2>
++<W1>246</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>22</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.966234</Stream>
++<Voltage>0.643169</Voltage>
++<Air>1.000000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.930081</Chaos>
++<Notes>383.000000</Notes>
++<TapsAndHolds>346</TapsAndHolds>
++<Jumps>38</Jumps>
++<Holds>22</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++</HighScore>
+ <HighScore>
+ <Name>SAM!</Name>
+ <Grade>Tier11</Grade>
+@@ -27455,9 +27564,59 @@
+ <Song Dir='Songs/Ben Speirs&apos; SPEIRMIX/Mr Saxobeat/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>1</NumTimesPlayed>
+-<LastPlayed>2025-07-11</LastPlayed>
+-<HighGrade>Tier13</HighGrade>
++<NumTimesPlayed>2</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier06</HighGrade>
++<HighScore>
++<Name>KYLE</Name>
++<Grade>Tier06</Grade>
++<Score>77</Score>
++<PercentDP>0.931500</PercentDP>
++<SurviveSeconds>116.631454</SurviveSeconds>
++<MaxCombo>262</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:50:43</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>0</Miss>
++<W5>0</W5>
++<W4>1</W4>
++<W3>17</W3>
++<W2>70</W2>
++<W1>278</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>2</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.946292</Stream>
++<Voltage>0.663988</Voltage>
++<Air>0.960000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.931522</Chaos>
++<Notes>390.000000</Notes>
++<TapsAndHolds>366</TapsAndHolds>
++<Jumps>25</Jumps>
++<Holds>2</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++</HighScore>
+ <HighScore>
+ <Name>SAM!</Name>
+ <Grade>Tier13</Grade>
+@@ -27941,20 +28100,20 @@
+ <Song Dir='Songs/Ben Speirs&apos; SPEIRMIX/Your Girlfriend Sucks/'>
+ <Steps Difficulty='Hard' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>1</NumTimesPlayed>
+-<LastPlayed>2025-07-05</LastPlayed>
+-<HighGrade>Tier11</HighGrade>
++<NumTimesPlayed>2</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++<HighGrade>Tier08</HighGrade>
+ <HighScore>
+ <Name>KYLE</Name>
+-<Grade>Tier11</Grade>
+-<Score>58</Score>
+-<PercentDP>0.798600</PercentDP>
+-<SurviveSeconds>104.076805</SurviveSeconds>
+-<MaxCombo>206</MaxCombo>
++<Grade>Tier08</Grade>
++<Score>73</Score>
++<PercentDP>0.863100</PercentDP>
++<SurviveSeconds>104.357681</SurviveSeconds>
++<MaxCombo>165</MaxCombo>
+ <StageAward></StageAward>
+ <PeakComboAward></PeakComboAward>
+-<Modifiers>NoHideLights, C580, 10% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
+-<DateTime>2025-07-05 12:58:59</DateTime>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:54:12</DateTime>
+ <PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
+ <MachineGuid>403d15c592378cca</MachineGuid>
+ <ProductID>1</ProductID>
+@@ -27962,12 +28121,12 @@
+ <HitMine>0</HitMine>
+ <AvoidMine>0</AvoidMine>
+ <CheckpointMiss>0</CheckpointMiss>
+-<Miss>2</Miss>
++<Miss>1</Miss>
+ <W5>2</W5>
+-<W4>7</W4>
+-<W3>78</W3>
+-<W2>104</W2>
+-<W1>213</W1>
++<W4>3</W4>
++<W3>45</W3>
++<W2>101</W2>
++<W1>254</W1>
+ <CheckpointHit>0</CheckpointHit>
+ </TapNoteScores>
+ <HoldNoteScores>
+@@ -27976,14 +28135,14 @@
+ <MissedHold>0</MissedHold>
+ </HoldNoteScores>
+ <RadarValues>
+-<Stream>0.782313</Stream>
+-<Voltage>0.477013</Voltage>
+-<Air>0.742857</Air>
++<Stream>0.875283</Stream>
++<Voltage>0.382548</Voltage>
++<Air>0.885714</Air>
+ <Freeze>0.960000</Freeze>
+-<Chaos>0.798608</Chaos>
+-<Notes>435.000000</Notes>
+-<TapsAndHolds>402</TapsAndHolds>
+-<Jumps>35</Jumps>
++<Chaos>0.863109</Chaos>
++<Notes>437.000000</Notes>
++<TapsAndHolds>403</TapsAndHolds>
++<Jumps>34</Jumps>
+ <Holds>24</Holds>
+ <Mines>0</Mines>
+ <Hands>0</Hands>
+@@ -116545,8 +116704,8 @@
+ <Song Dir='Songs/State of Trance/The Lyran/'>
+ <Steps Difficulty='Easy' StepsType='dance-single'>
+ <HighScoreList>
+-<NumTimesPlayed>3</NumTimesPlayed>
+-<LastPlayed>2025-08-15</LastPlayed>
++<NumTimesPlayed>4</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
+ <HighGrade>Tier05</HighGrade>
+ <HighScore>
+ <Name>KYLE</Name>
+@@ -125743,6 +125902,14 @@
+ </HighScoreList>
+ </Steps>
+ </Song>
++<Song Dir='Songs/Turtle Streams/Now I&apos;m in It/'>
++<Steps Difficulty='Medium' StepsType='dance-single'>
++<HighScoreList>
++<NumTimesPlayed>1</NumTimesPlayed>
++<LastPlayed>2026-12-12</LastPlayed>
++</HighScoreList>
++</Steps>
++</Song>
+ <Song Dir='Songs/Turtle Streams/Speed or Perish/'>
+ <Steps Difficulty='Beginner' StepsType='dance-single'>
+ <HighScoreList>
+@@ -135065,6 +135232,7 @@
+ <CaloriesBurned Date='2026-12-04'>501.043610</CaloriesBurned>
+ <CaloriesBurned Date='2026-12-06'>753.055908</CaloriesBurned>
+ <CaloriesBurned Date='2026-12-07'>267.895935</CaloriesBurned>
++<CaloriesBurned Date='2026-12-12'>901.059143</CaloriesBurned>
+ </CalorieData>
+ <CoinData>
+ <LastDays>
+@@ -135119,8 +135287,8 @@
+ <Week39Ago>1</Week39Ago>
+ <Week40Ago>2</Week40Ago>
+ <Week41Ago>0</Week41Ago>
+-<Week42Ago>1</Week42Ago>
+-<Week43Ago>0</Week43Ago>
++<Week42Ago>0</Week42Ago>
++<Week43Ago>1</Week43Ago>
+ <Week44Ago>0</Week44Ago>
+ <Week45Ago>0</Week45Ago>
+ <Week46Ago>0</Week46Ago>
+```
+
+### ITGMania/SaveAppData/MachineProfile/Type.ini
+
+Machine-level profile and stats.
+
+```diff
+diff --git a/ITGMania/SaveAppData/MachineProfile/Type.ini b/ITGMania/SaveAppData/MachineProfile/Type.ini
+index 53e05b8..87308b0 100644
+--- a/ITGMania/SaveAppData/MachineProfile/Type.ini
++++ b/ITGMania/SaveAppData/MachineProfile/Type.ini
+@@ -1,6 +1,6 @@
+ [ListPosition]
+ CreationTime=2026-08-01 16:41:41
+-LastPlayedDate=2026-12-09 09:34:05
++LastPlayedDate=2026-12-12 12:34:13
+ Priority=0
+ Type=Normal
+ 
+```
+
+### ITGMania/SaveAppData/ThemePrefs.ini
+
+Backed up file.
+
+```diff
+diff --git a/ITGMania/SaveAppData/ThemePrefs.ini b/ITGMania/SaveAppData/ThemePrefs.ini
+index 3f1ca80..4ab9b3d 100644
+--- a/ITGMania/SaveAppData/ThemePrefs.ini
++++ b/ITGMania/SaveAppData/ThemePrefs.ini
+@@ -44,7 +44,7 @@ ScreenPlayerOptionsMenuTimer=90
+ ScreenSelectMusicCasualMenuTimer=300
+ ScreenSelectMusicMenuTimer=300
+ SeparateUnlocksByPlayer=false
+-SimplyLoveColor=7
++SimplyLoveColor=6
+ StepStats=Show
+ UseImageCache=false
+ VisualStyle=Technique
+```
+
+### ITGMania/SaveAppData/Upload/2026-12-12 00000.xml
+
+Replay/upload queue.
+
+```diff
+diff --git a/ITGMania/SaveAppData/Upload/2026-12-12 00000.xml b/ITGMania/SaveAppData/Upload/2026-12-12 00000.xml
+new file mode 100644
+index 0000000..7a38b29
+--- /dev/null
++++ b/ITGMania/SaveAppData/Upload/2026-12-12 00000.xml	
+@@ -0,0 +1,64 @@
++<?xml version="1.0" encoding="UTF-8" ?>
++
++<Stats>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<RecentSongScores>
++<HighScoreForASongAndSteps>
++<Song Dir='Songs/80s Greatest Hits Volume 1/Im Gonna Be (500 Miles)/'/>
++<Steps Difficulty='Hard' StepsType='dance-single'/>
++<HighScore>
++<Name></Name>
++<Grade>Tier08</Grade>
++<Score>83</Score>
++<PercentDP>0.874400</PercentDP>
++<SurviveSeconds>148.511978</SurviveSeconds>
++<MaxCombo>251</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:27:27</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>4</Miss>
++<W5>1</W5>
++<W4>2</W4>
++<W3>40</W3>
++<W2>98</W2>
++<W1>284</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>67</Held>
++<MissedHold>1</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.896552</Stream>
++<Voltage>0.575078</Voltage>
++<Air>0.971429</Air>
++<Freeze>0.985294</Freeze>
++<Chaos>0.874447</Chaos>
++<Notes>459.000000</Notes>
++<TapsAndHolds>424</TapsAndHolds>
++<Jumps>35</Jumps>
++<Holds>67</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++<Pad>33</Pad>
++<StageGuid>f36bdf4b-a370-4545-a4ef-623d7044ac9d</StageGuid>
++<Guid>ab9773f3-1c8b-4bee-a2cb-72ca06920ffb</Guid>
++</HighScore>
++</HighScoreForASongAndSteps>
++</RecentSongScores>
++</Stats>
+```
+
+### ITGMania/SaveAppData/Upload/2026-12-12 00001.xml
+
+Replay/upload queue.
+
+```diff
+diff --git a/ITGMania/SaveAppData/Upload/2026-12-12 00001.xml b/ITGMania/SaveAppData/Upload/2026-12-12 00001.xml
+new file mode 100644
+index 0000000..c9f7b2d
+--- /dev/null
++++ b/ITGMania/SaveAppData/Upload/2026-12-12 00001.xml	
+@@ -0,0 +1,64 @@
++<?xml version="1.0" encoding="UTF-8" ?>
++
++<Stats>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<RecentSongScores>
++<HighScoreForASongAndSteps>
++<Song Dir='Songs/80s Greatest Hits Volume 1/It&apos;s Tricky/'/>
++<Steps Difficulty='Hard' StepsType='dance-single'/>
++<HighScore>
++<Name></Name>
++<Grade>Tier06</Grade>
++<Score>100</Score>
++<PercentDP>0.923100</PercentDP>
++<SurviveSeconds>148.036148</SurviveSeconds>
++<MaxCombo>394</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:30:34</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>2</Miss>
++<W5>0</W5>
++<W4>0</W4>
++<W3>26</W3>
++<W2>109</W2>
++<W1>422</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>16</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.949212</Stream>
++<Voltage>0.691322</Voltage>
++<Air>0.916667</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.923130</Chaos>
++<Notes>568.000000</Notes>
++<TapsAndHolds>557</TapsAndHolds>
++<Jumps>12</Jumps>
++<Holds>16</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++<Pad>33</Pad>
++<StageGuid>5a53ea7a-a516-4620-ac7d-04f4933392d0</StageGuid>
++<Guid>4671ef14-2b41-45d3-ae40-1a2140fe0aac</Guid>
++</HighScore>
++</HighScoreForASongAndSteps>
++</RecentSongScores>
++</Stats>
+```
+
+### ITGMania/SaveAppData/Upload/2026-12-12 00002.xml
+
+Replay/upload queue.
+
+```diff
+diff --git a/ITGMania/SaveAppData/Upload/2026-12-12 00002.xml b/ITGMania/SaveAppData/Upload/2026-12-12 00002.xml
+new file mode 100644
+index 0000000..f5b0b0c
+--- /dev/null
++++ b/ITGMania/SaveAppData/Upload/2026-12-12 00002.xml	
+@@ -0,0 +1,64 @@
++<?xml version="1.0" encoding="UTF-8" ?>
++
++<Stats>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<RecentSongScores>
++<HighScoreForASongAndSteps>
++<Song Dir='Songs/80s Greatest Hits Volume 1/Sledgehammer/'/>
++<Steps Difficulty='Hard' StepsType='dance-single'/>
++<HighScore>
++<Name></Name>
++<Grade>Tier04</Grade>
++<Score>50</Score>
++<PercentDP>0.965800</PercentDP>
++<SurviveSeconds>103.593132</SurviveSeconds>
++<MaxCombo>269</MaxCombo>
++<StageAward>SingleDigitW3</StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:33:17</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>0</Miss>
++<W5>0</W5>
++<W4>0</W4>
++<W3>3</W3>
++<W2>41</W2>
++<W1>204</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>45</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.985130</Stream>
++<Voltage>0.999726</Voltage>
++<Air>1.000000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.965870</Chaos>
++<Notes>268.000000</Notes>
++<TapsAndHolds>248</TapsAndHolds>
++<Jumps>21</Jumps>
++<Holds>45</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++<Pad>33</Pad>
++<StageGuid>7734fe7d-9b74-427e-ac16-d712ac4a4828</StageGuid>
++<Guid>c4ed34a0-269b-41dc-a7bf-eca5344f0b12</Guid>
++</HighScore>
++</HighScoreForASongAndSteps>
++</RecentSongScores>
++</Stats>
+```
+
+### ITGMania/SaveAppData/Upload/2026-12-12 00003.xml
+
+Replay/upload queue.
+
+```diff
+diff --git a/ITGMania/SaveAppData/Upload/2026-12-12 00003.xml b/ITGMania/SaveAppData/Upload/2026-12-12 00003.xml
+new file mode 100644
+index 0000000..69f86e4
+--- /dev/null
++++ b/ITGMania/SaveAppData/Upload/2026-12-12 00003.xml	
+@@ -0,0 +1,64 @@
++<?xml version="1.0" encoding="UTF-8" ?>
++
++<Stats>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<RecentSongScores>
++<HighScoreForASongAndSteps>
++<Song Dir='Songs/Ben Speirs&apos; SPEIRMIX/Hello/'/>
++<Steps Difficulty='Hard' StepsType='dance-single'/>
++<HighScore>
++<Name></Name>
++<Grade>Tier06</Grade>
++<Score>62</Score>
++<PercentDP>0.930000</PercentDP>
++<SurviveSeconds>114.802406</SurviveSeconds>
++<MaxCombo>238</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:47:04</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>0</Miss>
++<W5>1</W5>
++<W4>0</W4>
++<W3>9</W3>
++<W2>91</W2>
++<W1>246</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>22</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.966234</Stream>
++<Voltage>0.643169</Voltage>
++<Air>1.000000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.930081</Chaos>
++<Notes>383.000000</Notes>
++<TapsAndHolds>346</TapsAndHolds>
++<Jumps>38</Jumps>
++<Holds>22</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++<Pad>33</Pad>
++<StageGuid>56384dc7-3d0c-4d2e-a4f0-044fc0759ad9</StageGuid>
++<Guid>6e3e8e76-9fed-4b3b-a654-3d836d79c759</Guid>
++</HighScore>
++</HighScoreForASongAndSteps>
++</RecentSongScores>
++</Stats>
+```
+
+### ITGMania/SaveAppData/Upload/2026-12-12 00004.xml
+
+Replay/upload queue.
+
+```diff
+diff --git a/ITGMania/SaveAppData/Upload/2026-12-12 00004.xml b/ITGMania/SaveAppData/Upload/2026-12-12 00004.xml
+new file mode 100644
+index 0000000..a26dd69
+--- /dev/null
++++ b/ITGMania/SaveAppData/Upload/2026-12-12 00004.xml	
+@@ -0,0 +1,64 @@
++<?xml version="1.0" encoding="UTF-8" ?>
++
++<Stats>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<RecentSongScores>
++<HighScoreForASongAndSteps>
++<Song Dir='Songs/Ben Speirs&apos; SPEIRMIX/Mr Saxobeat/'/>
++<Steps Difficulty='Hard' StepsType='dance-single'/>
++<HighScore>
++<Name></Name>
++<Grade>Tier06</Grade>
++<Score>77</Score>
++<PercentDP>0.931500</PercentDP>
++<SurviveSeconds>116.631454</SurviveSeconds>
++<MaxCombo>262</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:50:43</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>0</Miss>
++<W5>0</W5>
++<W4>1</W4>
++<W3>17</W3>
++<W2>70</W2>
++<W1>278</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>2</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.946292</Stream>
++<Voltage>0.663988</Voltage>
++<Air>0.960000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.931522</Chaos>
++<Notes>390.000000</Notes>
++<TapsAndHolds>366</TapsAndHolds>
++<Jumps>25</Jumps>
++<Holds>2</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++<Pad>33</Pad>
++<StageGuid>60e5fc62-07d0-4a80-a03a-92d496440e0e</StageGuid>
++<Guid>06d50c02-7fcf-491f-aec5-5e43dc34e9a8</Guid>
++</HighScore>
++</HighScoreForASongAndSteps>
++</RecentSongScores>
++</Stats>
+```
+
+### ITGMania/SaveAppData/Upload/2026-12-12 00005.xml
+
+Replay/upload queue.
+
+```diff
+diff --git a/ITGMania/SaveAppData/Upload/2026-12-12 00005.xml b/ITGMania/SaveAppData/Upload/2026-12-12 00005.xml
+new file mode 100644
+index 0000000..efe7d28
+--- /dev/null
++++ b/ITGMania/SaveAppData/Upload/2026-12-12 00005.xml	
+@@ -0,0 +1,64 @@
++<?xml version="1.0" encoding="UTF-8" ?>
++
++<Stats>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<RecentSongScores>
++<HighScoreForASongAndSteps>
++<Song Dir='Songs/Ben Speirs&apos; SPEIRMIX/Your Girlfriend Sucks/'/>
++<Steps Difficulty='Hard' StepsType='dance-single'/>
++<HighScore>
++<Name></Name>
++<Grade>Tier08</Grade>
++<Score>73</Score>
++<PercentDP>0.863100</PercentDP>
++<SurviveSeconds>104.357681</SurviveSeconds>
++<MaxCombo>165</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 11:54:12</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>1</Miss>
++<W5>2</W5>
++<W4>3</W4>
++<W3>45</W3>
++<W2>101</W2>
++<W1>254</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>1</LetGo>
++<Held>24</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.875283</Stream>
++<Voltage>0.382548</Voltage>
++<Air>0.885714</Air>
++<Freeze>0.960000</Freeze>
++<Chaos>0.863109</Chaos>
++<Notes>437.000000</Notes>
++<TapsAndHolds>403</TapsAndHolds>
++<Jumps>34</Jumps>
++<Holds>24</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++<Pad>33</Pad>
++<StageGuid>5be296d8-6446-4ee6-a08c-97eb4172c206</StageGuid>
++<Guid>836fbeb0-0ba1-44d3-a70e-e4de8944a640</Guid>
++</HighScore>
++</HighScoreForASongAndSteps>
++</RecentSongScores>
++</Stats>
+```
+
+### ITGMania/SaveAppData/Upload/2026-12-12 00006.xml
+
+Replay/upload queue.
+
+```diff
+diff --git a/ITGMania/SaveAppData/Upload/2026-12-12 00006.xml b/ITGMania/SaveAppData/Upload/2026-12-12 00006.xml
+new file mode 100644
+index 0000000..5ab96aa
+--- /dev/null
++++ b/ITGMania/SaveAppData/Upload/2026-12-12 00006.xml	
+@@ -0,0 +1,64 @@
++<?xml version="1.0" encoding="UTF-8" ?>
++
++<Stats>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<RecentSongScores>
++<HighScoreForASongAndSteps>
++<Song Dir='Songs/Ben Speirs&apos; SPEIRMIX GALAXY/Bills/'/>
++<Steps Difficulty='Hard' StepsType='dance-single'/>
++<HighScore>
++<Name></Name>
++<Grade>Tier07</Grade>
++<Score>87</Score>
++<PercentDP>0.904200</PercentDP>
++<SurviveSeconds>132.861908</SurviveSeconds>
++<MaxCombo>193</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 12:07:58</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>1</Miss>
++<W5>1</W5>
++<W4>2</W4>
++<W3>25</W3>
++<W2>113</W2>
++<W1>310</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>20</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.937500</Stream>
++<Voltage>0.391529</Voltage>
++<Air>0.931818</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.904237</Chaos>
++<Notes>494.000000</Notes>
++<TapsAndHolds>451</TapsAndHolds>
++<Jumps>44</Jumps>
++<Holds>20</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++<Pad>33</Pad>
++<StageGuid>ee15726a-c160-49ba-a8a7-267ba875f60a</StageGuid>
++<Guid>ca00d943-75e6-4b17-adf7-766e1e097952</Guid>
++</HighScore>
++</HighScoreForASongAndSteps>
++</RecentSongScores>
++</Stats>
+```
+
+### ITGMania/SaveAppData/Upload/2026-12-12 00007.xml
+
+Replay/upload queue.
+
+```diff
+diff --git a/ITGMania/SaveAppData/Upload/2026-12-12 00007.xml b/ITGMania/SaveAppData/Upload/2026-12-12 00007.xml
+new file mode 100644
+index 0000000..1d01a6e
+--- /dev/null
++++ b/ITGMania/SaveAppData/Upload/2026-12-12 00007.xml	
+@@ -0,0 +1,64 @@
++<?xml version="1.0" encoding="UTF-8" ?>
++
++<Stats>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<RecentSongScores>
++<HighScoreForASongAndSteps>
++<Song Dir='Songs/Ben Speirs&apos; SPEIRMIX GALAXY/Cake By The Ocean/'/>
++<Steps Difficulty='Hard' StepsType='dance-single'/>
++<HighScore>
++<Name></Name>
++<Grade>Tier07</Grade>
++<Score>76</Score>
++<PercentDP>0.898900</PercentDP>
++<SurviveSeconds>131.674408</SurviveSeconds>
++<MaxCombo>192</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 12:14:04</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>2</Miss>
++<W5>0</W5>
++<W4>3</W4>
++<W3>26</W3>
++<W2>110</W2>
++<W1>314</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>14</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.932673</Stream>
++<Voltage>0.394850</Voltage>
++<Air>0.940000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.898934</Chaos>
++<Notes>503.000000</Notes>
++<TapsAndHolds>454</TapsAndHolds>
++<Jumps>50</Jumps>
++<Holds>14</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++<Pad>33</Pad>
++<StageGuid>dd2db639-f6f2-4e62-addd-a12b002ffe57</StageGuid>
++<Guid>5f1d71d7-0ef8-4b13-a5de-540f67fa78f6</Guid>
++</HighScore>
++</HighScoreForASongAndSteps>
++</RecentSongScores>
++</Stats>
+```
+
+### ITGMania/SaveAppData/Upload/2026-12-12 00008.xml
+
+Replay/upload queue.
+
+```diff
+diff --git a/ITGMania/SaveAppData/Upload/2026-12-12 00008.xml b/ITGMania/SaveAppData/Upload/2026-12-12 00008.xml
+new file mode 100644
+index 0000000..b04363c
+--- /dev/null
++++ b/ITGMania/SaveAppData/Upload/2026-12-12 00008.xml	
+@@ -0,0 +1,64 @@
++<?xml version="1.0" encoding="UTF-8" ?>
++
++<Stats>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<RecentSongScores>
++<HighScoreForASongAndSteps>
++<Song Dir='Songs/Ben Speirs&apos; SPEIRMIX GALAXY/Peanut Butter Jelly/'/>
++<Steps Difficulty='Hard' StepsType='dance-single'/>
++<HighScore>
++<Name></Name>
++<Grade>Tier05</Grade>
++<Score>85</Score>
++<PercentDP>0.947600</PercentDP>
++<SurviveSeconds>137.824829</SurviveSeconds>
++<MaxCombo>456</MaxCombo>
++<StageAward>FullComboW3</StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 12:23:19</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>0</Miss>
++<W5>0</W5>
++<W4>0</W4>
++<W3>16</W3>
++<W2>78</W2>
++<W1>352</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>35</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.964912</Stream>
++<Voltage>0.999730</Voltage>
++<Air>1.000000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.947609</Chaos>
++<Notes>456.000000</Notes>
++<TapsAndHolds>446</TapsAndHolds>
++<Jumps>10</Jumps>
++<Holds>35</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++<Pad>33</Pad>
++<StageGuid>15d3ffdc-b81c-41d1-a71a-a7352f68e5f0</StageGuid>
++<Guid>ad765675-0823-4f70-a8cb-8187b30359b1</Guid>
++</HighScore>
++</HighScoreForASongAndSteps>
++</RecentSongScores>
++</Stats>
+```
+
+### ITGMania/SaveAppData/Upload/2026-12-12 00009.xml
+
+Replay/upload queue.
+
+```diff
+diff --git a/ITGMania/SaveAppData/Upload/2026-12-12 00009.xml b/ITGMania/SaveAppData/Upload/2026-12-12 00009.xml
+new file mode 100644
+index 0000000..b0846ae
+--- /dev/null
++++ b/ITGMania/SaveAppData/Upload/2026-12-12 00009.xml	
+@@ -0,0 +1,64 @@
++<?xml version="1.0" encoding="UTF-8" ?>
++
++<Stats>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<RecentSongScores>
++<HighScoreForASongAndSteps>
++<Song Dir='Songs/State of Trance/The Lyran/'/>
++<Steps Difficulty='Easy' StepsType='dance-single'/>
++<HighScore>
++<Name></Name>
++<Grade>Tier06</Grade>
++<Score>281</Score>
++<PercentDP>0.934400</PercentDP>
++<SurviveSeconds>344.064636</SurviveSeconds>
++<MaxCombo>556</MaxCombo>
++<StageAward></StageAward>
++<PeakComboAward></PeakComboAward>
++<Modifiers>NoHideLights, C620, 15% Mini, FailImmediateContinue, Overhead, Default</Modifiers>
++<DateTime>2026-12-12 12:33:57</DateTime>
++<PlayerGuid>4ad3a19834ee56bd</PlayerGuid>
++<MachineGuid>403d15c592378cca</MachineGuid>
++<ProductID>1</ProductID>
++<TapNoteScores>
++<HitMine>0</HitMine>
++<AvoidMine>0</AvoidMine>
++<CheckpointMiss>0</CheckpointMiss>
++<Miss>6</Miss>
++<W5>1</W5>
++<W4>2</W4>
++<W3>25</W3>
++<W2>271</W2>
++<W1>1115</W1>
++<CheckpointHit>0</CheckpointHit>
++</TapNoteScores>
++<HoldNoteScores>
++<LetGo>0</LetGo>
++<Held>11</Held>
++<MissedHold>0</MissedHold>
++</HoldNoteScores>
++<RadarValues>
++<Stream>0.976056</Stream>
++<Voltage>0.387495</Voltage>
++<Air>0.000000</Air>
++<Freeze>1.000000</Freeze>
++<Chaos>0.934451</Chaos>
++<Notes>1413.000000</Notes>
++<TapsAndHolds>1413</TapsAndHolds>
++<Jumps>0</Jumps>
++<Holds>11</Holds>
++<Mines>0</Mines>
++<Hands>0</Hands>
++<Rolls>0</Rolls>
++<Lifts>0</Lifts>
++<Fakes>0</Fakes>
++</RadarValues>
++<LifeRemainingSeconds>0.000000</LifeRemainingSeconds>
++<Disqualified>0</Disqualified>
++<Pad>33</Pad>
++<StageGuid>89a650f1-69ee-4066-abb1-810d42ab7d28</StageGuid>
++<Guid>a6b39fda-393e-45c1-a847-52ac8ad9df8e</Guid>
++</HighScore>
++</HighScoreForASongAndSteps>
++</RecentSongScores>
++</Stats>
+```
 
